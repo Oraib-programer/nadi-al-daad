@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>مِنَصَّةُ نَادِي الضَّادِ — المَنْهَجُ الشَّهْرِيُّ</title>
+  <title>مِنَصَّةُ نَادِي الضَّادِ — تَعَلُّمُ اللُّغَةِ العَرَبِيَّةِ التَّفَاعُلِيَّةِ</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #F3F9F9;
+      --bg: #F0FDFA;
+      --bg-alt: #F8FAFC;
       --surface: #FFFFFF;
       --surface-soft: #F8FAFC;
       --text-main: #0F172A;
@@ -24,7 +25,7 @@
       --amber: #F59E0B;
       --amber-dark: #B45309;
       --amber-soft: #FEF3C7;
-      --coral: #F43F5E;
+      --coral: #FB7185;
       --coral-dark: #BE123C;
       --coral-soft: #FFE4E6;
       --sky: #0284C7;
@@ -56,25 +57,22 @@
       background:
         radial-gradient(circle at 8% 6%, rgba(13, 148, 136, 0.11), transparent 28%),
         radial-gradient(circle at 92% 8%, rgba(245, 158, 11, 0.09), transparent 26%),
-        var(--bg);
+        var(--bg-alt);
       color: var(--text-body);
       line-height: 1.75;
       min-height: 100vh;
       overflow-x: hidden;
     }
 
-    button, select {
+    button {
       font-family: inherit;
       cursor: pointer;
-    }
-
-    button {
       border: none;
       background: none;
       color: inherit;
     }
 
-    button:focus-visible, input:focus-visible, select:focus-visible {
+    button:focus-visible, input:focus-visible {
       outline: 3px solid var(--teal-light);
       outline-offset: 2px;
     }
@@ -123,7 +121,7 @@
       flex-shrink: 0;
     }
 
-    .brand-title { font-size: 1.32rem; font-weight: 800; color: var(--text-main); line-height: 1.25; }
+    .brand-title { font-size: 1.35rem; font-weight: 900; color: var(--text-main); line-height: 1.25; }
     .brand-subtitle { font-size: 0.84rem; font-weight: 700; color: var(--teal-dark); }
 
     .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
@@ -155,8 +153,7 @@
     .util-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(15, 23, 42, 0.08); }
 
     .btn-print { background: var(--teal-soft); color: var(--teal-dark); border: 1px solid #99F6E4; }
-    .btn-reset-week { background: var(--amber-soft); color: var(--amber-dark); border: 1px solid #FDE68A; }
-    .btn-reset-month { background: var(--coral-soft); color: var(--coral-dark); border: 1px solid #FECDD3; }
+    .btn-reset { background: var(--coral-soft); color: var(--coral-dark); border: 1px solid #FECDD3; }
     .btn-logout { background: #F1F5F9; color: var(--text-body); border: 1px solid #CBD5E1; }
 
     /* Hero */
@@ -184,8 +181,8 @@
     }
 
     .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; align-items: center; }
-    .hero-title { font-size: clamp(1.32rem, 2.4vw, 1.82rem); font-weight: 800; margin-bottom: 6px; }
-    .hero-desc { font-size: 0.95rem; color: #E6FFFA; max-width: 56ch; }
+    .hero-title { font-size: clamp(1.34rem, 2.4vw, 1.85rem); font-weight: 900; margin-bottom: 6px; }
+    .hero-desc { font-size: 0.96rem; color: #E6FFFA; max-width: 56ch; font-weight: 600; }
 
     .progress-box {
       background: rgba(255, 255, 255, 0.14);
@@ -226,13 +223,13 @@
 
     .week-tab:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
     .week-tab.active { border-color: var(--wk-color, var(--teal)); background: linear-gradient(180deg, var(--wk-bg, var(--teal-soft)) 0%, #FFFFFF 70%); box-shadow: 0 10px 22px rgba(15, 23, 42, 0.1); }
-    .week-tab.locked { background: #F1F5F9; border-style: dashed; border-color: #CBD5E1; opacity: 0.84; }
+    .week-tab.locked { background: #F1F5F9; border-style: dashed; border-color: #CBD5E1; opacity: 0.86; }
     .week-tab-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
     .week-num { font-size: 0.96rem; font-weight: 800; color: var(--text-main); }
     .week-status { font-size: 0.72rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; display: inline-flex; align-items: center; gap: 4px; background: var(--wk-bg, var(--teal-soft)); color: var(--wk-color, var(--teal-dark)); }
     .week-tab.locked .week-status { background: #E2E8F0; color: #475569; }
     .week-tab.completed .week-status { background: var(--emerald-soft); color: #065F46; }
-    .week-stage { font-size: 0.82rem; font-weight: 700; color: var(--text-body); }
+    .week-stage { font-size: 0.88rem; font-weight: 800; color: var(--text-main); }
     .week-sub { font-size: 0.74rem; font-weight: 600; color: var(--text-muted); }
 
     /* Days Bar */
@@ -293,7 +290,7 @@
 
     .goal-card { border-right: 6px solid var(--day-accent, var(--teal)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
     .goal-kicker { display: inline-flex; align-items: center; gap: 6px; background: var(--day-bg, var(--teal-soft)); color: var(--day-accent, var(--teal)); padding: 4px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 800; margin-bottom: 8px; }
-    .goal-title { font-size: 1.38rem; font-weight: 800; color: var(--text-main); margin-bottom: 4px; }
+    .goal-title { font-size: 1.38rem; font-weight: 900; color: var(--text-main); margin-bottom: 4px; }
     .time-pill { display: inline-flex; align-items: center; gap: 6px; background: var(--amber-soft); color: var(--amber-dark); border: 1px solid #FDE68A; border-radius: 14px; padding: 9px 15px; font-size: 0.88rem; font-weight: 800; white-space: nowrap; }
 
     .card-heading { display: flex; align-items: center; gap: 10px; font-size: 1.14rem; font-weight: 800; color: var(--text-main); margin-bottom: 14px; }
@@ -311,21 +308,20 @@
     .mini-card.indigo { background: #F5F3FF; border-color: #DDD6FE; }
     .mini-card.emerald { background: #ECFDF5; border-color: #A7F3D0; }
     .mini-card h4 { font-size: 0.96rem; font-weight: 800; color: var(--text-main); margin-bottom: 4px; }
-    .mini-card p { font-size: 0.9rem; }
+    .mini-card p { font-size: 0.92rem; }
 
     .reading-box {
       background: linear-gradient(180deg, #F0FDFA 0%, #FFFFFF 100%);
       border: 1px solid #99F6E4;
       border-radius: var(--radius-md);
       padding: 16px 20px;
-      font-size: 1.04rem;
+      font-size: 1.05rem;
       line-height: 2;
       color: var(--text-main);
       margin-top: 12px;
     }
 
-    .reading-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
-    .reading-title { font-weight: 800; color: var(--teal-dark); }
+    .reading-title { font-weight: 800; color: var(--teal-dark); margin-bottom: 6px; font-size: 1rem; }
 
     .rw-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
     .rw-item { border-radius: var(--radius-sm); padding: 10px 14px; font-size: 0.92rem; font-weight: 800; }
@@ -345,18 +341,17 @@
     .opt-btn { background: #FFFFFF; border: 2px solid var(--border); border-radius: 12px; padding: 11px 14px; text-align: right; font-size: 0.92rem; font-weight: 700; color: var(--text-main); transition: all var(--transition); }
     .opt-btn:hover:not(:disabled) { border-color: var(--day-accent, var(--teal)); background: var(--day-bg, var(--teal-soft)); }
     .opt-btn.correct { background: var(--emerald-soft); border-color: var(--emerald); color: #065F46; }
-    .opt-btn.wrong { background: var(--coral-soft); border-color: var(--coral); color: #9F1239; }
+    .opt-btn.wrong { background: var(--coral-soft); border-color: var(--coral-dark); color: #9F1239; }
 
     .fill-row { display: flex; flex-wrap: wrap; gap: 10px; }
     .fill-btn { background: #FFFFFF; border: 2px solid var(--border); border-radius: 999px; padding: 8px 18px; font-size: 0.94rem; font-weight: 800; color: var(--text-main); transition: all var(--transition); }
     .fill-btn:hover:not(:disabled) { border-color: var(--day-accent, var(--teal)); }
     .fill-btn.correct { background: var(--emerald-soft); border-color: var(--emerald); color: #065F46; }
-    .fill-btn.wrong { background: var(--coral-soft); border-color: var(--coral); color: #9F1239; }
+    .fill-btn.wrong { background: var(--coral-soft); border-color: var(--coral-dark); color: #9F1239; }
 
     .feedback { margin-top: 10px; padding: 10px 14px; border-radius: 12px; font-size: 0.88rem; font-weight: 700; display: flex; align-items: flex-start; gap: 8px; }
     .feedback.ok { background: var(--emerald-soft); color: #065F46; border: 1px solid #6EE7B7; }
     .feedback.err { background: var(--coral-soft); color: #9F1239; border: 1px solid #FDA4AF; }
-    .feedback.info { background: #F0F9FF; color: #075985; border: 1px solid #BAE6FD; }
 
     /* Sorting Game */
     .word-bank { background: #FFFFFF; border: 2px dashed #CBD5E1; border-radius: 14px; padding: 12px; min-height: 54px; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
@@ -373,7 +368,7 @@
 
     /* Score Banner */
     .score-banner { background: linear-gradient(135deg, #F5F3FF 0%, #EDE9FE 100%); border: 2px solid #C4B5FD; border-radius: var(--radius-md); padding: 15px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
-    .score-big { font-size: 1.55rem; font-weight: 800; color: var(--indigo-dark); }
+    .score-big { font-size: 1.55rem; font-weight: 900; color: var(--indigo-dark); }
 
     /* Completion Bar */
     .completion-bar { background: linear-gradient(135deg, #F0FDFA 0%, #FFFFFF 100%); border: 2px solid #99F6E4; border-radius: var(--radius); padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
@@ -383,7 +378,7 @@
 
     /* Weekend Hero */
     .weekend-hero { background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 60%, #F8FAFC 100%); border: 2px dashed #A5B4FC; border-radius: var(--radius); padding: 26px; text-align: center; margin-bottom: 18px; }
-    .weekend-hero h2 { font-size: 1.42rem; font-weight: 800; color: #3730A3; margin-bottom: 6px; }
+    .weekend-hero h2 { font-size: 1.42rem; font-weight: 900; color: #3730A3; margin-bottom: 6px; }
 
     /* Badges */
     .badges-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
@@ -395,120 +390,21 @@
     .badge-desc { font-size: 0.72rem; color: var(--text-muted); line-height: 1.35; }
     .badge-pill { font-size: 0.68rem; font-weight: 800; background: var(--emerald-soft); color: #065F46; padding: 1px 8px; border-radius: 999px; }
 
-    /* Audio Buttons & Settings */
-    .audio-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin-bottom: 10px; }
-
-    .audio-btn {
+    /* Shuffle Button */
+    .shuffle-btn {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 7px 12px;
+      padding: 7px 14px;
       border-radius: 11px;
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       font-weight: 800;
-      transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
-    }
-
-    .audio-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08); }
-    .audio-btn.listen { background: var(--indigo-soft); color: var(--indigo-dark); border: 1.5px solid #C4B5FD; }
-    .audio-btn.slow { background: var(--amber-soft); color: var(--amber-dark); border: 1.5px solid #FDE68A; }
-    .audio-btn.shuffle { background: var(--teal-soft); color: var(--teal-dark); border: 1.5px solid #99F6E4; }
-    .audio-btn.settings-toggle { background: #F1F5F9; color: var(--text-body); border: 1.5px solid #CBD5E1; }
-
-    .audio-btn.speaking {
-      background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%) !important;
-      color: #FFFFFF !important;
-      border-color: #4338CA !important;
-      animation: speakPulse 1.15s ease-in-out infinite;
-    }
-
-    @keyframes speakPulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.45); }
-      50% { box-shadow: 0 0 0 7px rgba(99, 102, 241, 0); }
-    }
-
-    .audio-settings-panel {
-      background: #F8FAFC;
-      border: 1px solid #CBD5E1;
-      border-radius: 14px;
-      padding: 12px;
-      margin-bottom: 10px;
-      display: none;
-      flex-direction: column;
-      gap: 9px;
-      text-align: right;
-    }
-
-    .audio-settings-panel.open { display: flex; }
-
-    .audio-settings-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--text-main);
-    }
-
-    .audio-select {
-      flex: 1;
-      min-width: 170px;
-      padding: 6px 10px;
-      border-radius: 9px;
-      border: 1.5px solid #CBD5E1;
-      background: #FFFFFF;
-      color: var(--text-main);
-      font-size: 0.8rem;
-      font-weight: 700;
-    }
-
-    .audio-mode-toggle {
-      display: inline-flex;
-      background: #E2E8F0;
-      padding: 3px;
-      border-radius: 10px;
-      gap: 3px;
-    }
-
-    .audio-mode-btn {
-      padding: 4px 10px;
-      border-radius: 8px;
-      font-size: 0.76rem;
-      font-weight: 800;
-      color: #475569;
-    }
-
-    .audio-mode-btn.active {
-      background: #FFFFFF;
+      background: var(--teal-soft);
       color: var(--teal-dark);
-      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+      border: 1.5px solid #99F6E4;
+      transition: transform var(--transition), box-shadow var(--transition);
     }
-
-    .audio-status-box {
-      margin-bottom: 10px;
-    }
-
-    .visual-syllables {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 6px;
-      margin-top: 8px;
-      padding-top: 8px;
-      border-top: 1px dashed #99F6E4;
-    }
-
-    .syllable-chip {
-      background: #FFFFFF;
-      border: 1.5px solid #5EEAD4;
-      color: #0F766E;
-      border-radius: 10px;
-      padding: 4px 10px;
-      font-size: 1rem;
-      font-weight: 800;
-    }
+    .shuffle-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08); }
 
     /* Footer */
     .site-footer {
@@ -527,7 +423,7 @@
 
     .footer-brand { display: inline-flex; align-items: center; gap: 12px; }
     .footer-brand-icon { width: 44px; height: 44px; border-radius: 14px; background: linear-gradient(135deg, #0D9488 0%, #14B8A6 100%); display: grid; place-items: center; box-shadow: 0 8px 16px rgba(13, 148, 136, 0.24); }
-    .footer-brand-title { font-size: 1.1rem; font-weight: 800; color: var(--text-main); text-align: right; line-height: 1.25; }
+    .footer-brand-title { font-size: 1.1rem; font-weight: 900; color: var(--text-main); text-align: right; line-height: 1.25; }
     .footer-brand-subtitle { font-size: 0.82rem; color: var(--text-muted); font-weight: 700; text-align: right; }
 
     .owner-pill {
@@ -562,24 +458,24 @@
     .login-card {
       background: #FFFFFF;
       width: 100%;
-      max-width: 560px;
+      max-width: 540px;
       border-radius: 24px;
       box-shadow: 0 24px 56px rgba(15, 23, 42, 0.14);
       border: 1px solid var(--border);
-      padding: 24px 22px;
+      padding: 26px 24px;
       margin: auto;
     }
 
-    .login-head { text-align: center; margin-bottom: 12px; }
+    .login-head { text-align: center; margin-bottom: 14px; }
     .login-logo { width: 52px; height: 52px; border-radius: 16px; background: linear-gradient(135deg, var(--teal) 0%, var(--teal-light) 100%); display: grid; place-items: center; margin: 0 auto 8px; box-shadow: 0 10px 22px rgba(13, 148, 136, 0.28); }
-    .login-title { font-size: 1.35rem; font-weight: 800; color: var(--text-main); }
-    .login-subtitle { font-size: 0.86rem; color: var(--text-body); font-weight: 600; }
+    .login-title { font-size: 1.4rem; font-weight: 900; color: var(--text-main); }
+    .login-subtitle { font-size: 0.88rem; color: var(--text-body); font-weight: 600; }
 
-    .login-field { margin-bottom: 11px; }
+    .login-field { margin-bottom: 12px; }
     .login-label { display: block; font-size: 0.84rem; font-weight: 800; color: var(--text-main); margin-bottom: 4px; }
     .login-input { width: 100%; padding: 10px 14px; border-radius: 13px; border: 2px solid var(--border); background: var(--surface-soft); font-family: inherit; font-size: 0.94rem; font-weight: 700; color: var(--text-main); }
 
-    .level-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin-bottom: 10px; }
+    .level-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
     .level-pills { display: inline-flex; background: #F1F5F9; padding: 4px; border-radius: 12px; gap: 4px; }
     .level-pill { padding: 6px 14px; border-radius: 9px; font-size: 0.82rem; font-weight: 800; color: var(--text-muted); }
     .level-pill.active { background: #FFFFFF; color: var(--teal-dark); box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08); }
@@ -588,33 +484,34 @@
       background: linear-gradient(135deg, #F0FDFA 0%, #FFFFFF 100%);
       border: 2px dashed var(--teal-light);
       border-radius: 18px;
-      padding: 14px 14px 12px;
+      padding: 16px 14px 14px;
       text-align: center;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       user-select: none;
       -webkit-user-select: none;
     }
 
-    .target-word { font-size: clamp(2rem, 5vw, 2.55rem); font-weight: 800; color: var(--teal-dark); line-height: 1.45; }
+    .target-word { font-size: clamp(2.1rem, 5vw, 2.7rem); font-weight: 900; color: var(--teal-dark); line-height: 1.45; }
 
-    .mastery-input { width: 100%; padding: 10px 14px; border-radius: 14px; border: 2.5px solid #CBD5E1; font-family: inherit; font-size: 1.32rem; font-weight: 800; text-align: center; color: var(--text-main); }
+    .mastery-input { width: 100%; padding: 11px 14px; border-radius: 14px; border: 2.5px solid #CBD5E1; font-family: inherit; font-size: 1.35rem; font-weight: 800; text-align: center; color: var(--text-main); }
     .mastery-input.success { border-color: var(--emerald); background: #ECFDF5; color: #065F46; }
 
-    .letter-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 9px 0; min-height: 38px; }
+    .letter-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 10px 0; min-height: 38px; }
     .letter-tile { width: 32px; height: 35px; border-radius: 9px; border: 2px solid #CBD5E1; background: #F8FAFC; color: #64748B; display: grid; place-items: center; font-size: 1rem; font-weight: 800; }
     .letter-tile.match { background: #D1FAE5; border-color: var(--emerald); color: #065F46; }
-    .letter-tile.mismatch { background: #FFE4E6; border-color: var(--coral); color: #9F1239; }
+    .letter-tile.mismatch { background: #FFE4E6; border-color: var(--coral-dark); color: #9F1239; }
     .letter-tile.extra { background: #FEF3C7; border-color: var(--amber); color: #92400E; }
 
     .login-submit { width: 100%; display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(135deg, var(--teal) 0%, var(--teal-light) 100%); color: #FFFFFF; padding: 12px 18px; border-radius: 14px; font-size: 1rem; font-weight: 800; box-shadow: 0 10px 22px rgba(13, 148, 136, 0.25); }
-    .login-copyright-strip { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border); text-align: center; font-size: 0.78rem; font-weight: 700; color: var(--text-muted); }
+    .login-copyright-strip { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--border); text-align: center; font-size: 0.78rem; font-weight: 700; color: var(--text-muted); }
 
     /* Modals & Toast */
     .modal-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 3000; }
     .modal-backdrop.open { display: flex; }
-    .modal-card { background: #FFFFFF; border-radius: 22px; max-width: 430px; width: 100%; padding: 24px; text-align: center; box-shadow: 0 24px 48px rgba(15, 23, 42, 0.22); }
+    .modal-card { background: #FFFFFF; border-radius: 22px; max-width: 440px; width: 100%; padding: 24px; text-align: center; box-shadow: 0 24px 48px rgba(15, 23, 42, 0.22); }
     .modal-actions { display: flex; justify-content: center; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
-    .btn-danger { background: var(--coral); color: #FFFFFF; padding: 10px 18px; border-radius: 12px; font-weight: 800; }
+    .btn-danger { background: var(--coral-dark); color: #FFFFFF; padding: 10px 18px; border-radius: 12px; font-weight: 800; }
+    .btn-amber { background: var(--amber); color: #451A03; padding: 10px 18px; border-radius: 12px; font-weight: 800; }
     .btn-teal { background: var(--teal); color: #FFFFFF; padding: 10px 18px; border-radius: 12px; font-weight: 800; }
     .btn-neutral { background: #F1F5F9; color: var(--text-main); padding: 10px 18px; border-radius: 12px; font-weight: 800; }
 
@@ -680,7 +577,7 @@
 
       <form id="loginForm" novalidate>
         <div class="login-field">
-          <label class="login-label" for="studentNameInput">اُكْتُبْ / اُكْتُبِي اسْمَكُمْ (لِلْتَّرْحِيبِ وَالتَّقْرِيرِ)</label>
+          <label class="login-label" for="studentNameInput">اكْتُبْ / اكْتُبِي اسْمَكُمْ (لِلْتَّرْحِيبِ وَالتَّقْرِيرِ)</label>
           <input type="text" id="studentNameInput" class="login-input" placeholder="مِثَالٌ: بَطَلُ الضَّادِ" maxlength="32" autocomplete="off" />
         </div>
 
@@ -690,58 +587,21 @@
             <button type="button" class="level-pill" data-level="medium">مُتَوَسِّطَةٌ</button>
             <button type="button" class="level-pill" data-level="hard">مُتَقَدِّمَةٌ</button>
           </div>
-        </div>
 
-        <!-- Enhanced Audio Controls Bar -->
-        <div class="audio-bar">
-          <button type="button" class="audio-btn listen" id="btnSpeakWord" aria-pressed="false">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
-            <span id="btnSpeakWordText">اسْتَمِعْ / اسْتَمِعِي</span>
-          </button>
-          <button type="button" class="audio-btn slow" id="btnSpeakSlow" aria-pressed="false">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-            <span>نُطْقٌ بَطِيءٌ</span>
-          </button>
-          <button type="button" class="audio-btn shuffle" id="btnShuffleWord">
+          <button type="button" class="shuffle-btn" id="btnShuffleWord">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
             <span>كَلِمَةٌ أُخْرَى</span>
           </button>
-          <button type="button" class="audio-btn settings-toggle" id="btnToggleAudioSettings" aria-expanded="false" aria-controls="audioSettingsPanel">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09c-.658.003-1.25.396-1.51 1z"></path></svg>
-            <span>إِعْدَادَاتُ الصَّوْتِ</span>
-          </button>
         </div>
-
-        <!-- Collapsible Audio Settings Strip -->
-        <div class="audio-settings-panel" id="audioSettingsPanel">
-          <div class="audio-settings-row">
-            <label for="voiceSelect">الصَّوْتُ العَرَبِيُّ:</label>
-            <select id="voiceSelect" class="audio-select">
-              <option value="">جَارٍ فَحْصُ الأَصْوَاتِ...</option>
-            </select>
-          </div>
-          <div class="audio-settings-row">
-            <span>طَرِيقَةُ النُّطْقِ:</span>
-            <div class="audio-mode-toggle" role="group" aria-label="وُضُوحُ التَّشْكِيلِ">
-              <button type="button" class="audio-mode-btn active" id="modeTashkeelOn">بِالتَّشْكِيلِ</button>
-              <button type="button" class="audio-mode-btn" id="modeTashkeelOff">نُطْقٌ مُبَسَّطٌ</button>
-            </div>
-            <button type="button" class="audio-btn listen" id="btnTestAudio">اخْتِبَارُ الصَّوْتِ</button>
-          </div>
-        </div>
-
-        <!-- Audio Live Status & Diagnostics -->
-        <div id="audioStatusBox" class="audio-status-box" role="alert" aria-live="polite"></div>
 
         <div class="target-card" id="targetWordCard">
           <div class="target-word" id="targetWordDisplay">مَدْرَسَةٌ</div>
-          <div style="font-size:0.8rem;font-weight:700;color:#0F766E;">اُكْتُبُوا الكَلِمَةَ بِدِقَّةٍ دُونَ نَسْخٍ أَوْ لَصْقٍ.</div>
-          <div id="visualSyllablesBox" class="visual-syllables" style="display:none;"></div>
+          <div style="font-size:0.82rem;font-weight:700;color:#0F766E;">اكْتُبُوا الكَلِمَةَ بِدِقَّةٍ دُونَ نَسْخٍ أَوْ لَصْقٍ.</div>
         </div>
 
         <div class="login-field">
           <label class="login-label" for="masteryInput">أَدْخِلُوا الكَلِمَةَ هُنَا:</label>
-          <input type="text" id="masteryInput" class="mastery-input" dir="rtl" lang="ar" placeholder="اُكْتُبُوا الكَلِمَةَ..." autocomplete="off" spellcheck="false" />
+          <input type="text" id="masteryInput" class="mastery-input" dir="rtl" lang="ar" placeholder="اكْتُبُوا الكَلِمَةَ..." autocomplete="off" spellcheck="false" />
         </div>
 
         <div class="letter-tiles" id="letterTiles"></div>
@@ -754,7 +614,7 @@
       </form>
 
       <div class="login-copyright-strip">
-        جَمِيعُ الحُقُوقِ مَحْفُوظَةٌ © <span class="js-copyright-year">٢٠٢٦</span> | إِعْدَادُ الأُسْتَاذَةِ إِسْلَام قريع
+        © <span class="js-copyright-year">٢٠٢٦</span> جَمِيعُ الحُقُوقِ مَحْفُوظَةٌ | إِعْدَادُ الأُسْتَاذَةِ إِسْلَام قريع
       </div>
     </div>
   </div>
@@ -768,16 +628,15 @@
         </div>
         <div>
           <h1 class="brand-title">نَادِي الضَّادِ</h1>
-          <p class="brand-subtitle">المَنْهَجُ الشَّهْرِيُّ لِلْأَبْطَالِ (الصَّفُّ الأَوَّلُ — الرَّابِعُ الأَسَاسِيُّ)</p>
+          <p class="brand-subtitle">مِنَصَّةُ تَعَلُّمِ اللُّغَةِ العَرَبِيَّةِ التَّفَاعُلِيَّةُ</p>
         </div>
       </div>
 
       <div class="header-actions">
         <span class="chip chip-student" id="headerStudentName">مَرْحَبًا، بَطَلَ الضَّادِ</span>
         <span class="chip chip-date" id="liveDateText">اليَوْمُ</span>
-        <button type="button" class="util-btn btn-print" id="btnPrint">طِبَاعَةُ مَلَخَّصِ الشَّهْرِ</button>
-        <button type="button" class="util-btn btn-reset-week" id="btnOpenResetWeek">إِعَادَةُ هٰذَا الأُسْبُوعِ</button>
-        <button type="button" class="util-btn btn-reset-month" id="btnOpenResetMonth">بَدْءُ شَهْرٍ جَدِيدٍ</button>
+        <button type="button" class="util-btn btn-print" id="btnPrint">طِبَاعَةُ مُلَخَّصِ الشَّهْرِ</button>
+        <button type="button" class="util-btn btn-reset" id="btnOpenReset">إِعَادَةُ التَّقَدُّمِ</button>
         <button type="button" class="util-btn btn-logout" id="btnLogout">تَسْجِيلُ الخُرُوجِ</button>
       </div>
     </header>
@@ -786,7 +645,7 @@
       <div class="hero-grid">
         <div>
           <h2 class="hero-title">أَهْلًا بِكُمْ أَبْطَالَ اللُّغَةِ العَرَبِيَّةِ!</h2>
-          <p class="hero-desc">أَرْبَعَةُ أَسَابِيعَ مُتَدَرِّجَةٌ دُونَ تَكْرَارٍ. أَكْمِلُوا ٥ أَيَّامٍ دِرَاسِيَّةٍ فِي كُلِّ أُسْبُوعٍ لِفَتْحِ الأُسْبُوعِ التَّالِي!</p>
+          <p class="hero-desc">رِحْلَةٌ مُمْتِعَةٌ مِنْ أَرْبَعِ مَرَاحِلَ مُتَدَرِّجَةٍ. أَكْمِلُوا ٥ أَيَّامٍ دِرَاسِيَّةٍ فِي كُلِّ أُسْبُوعٍ لِفَتْحِ الأُسْبُوعِ التَّالِي!</p>
         </div>
         <div class="progress-box">
           <div class="bar-row">
@@ -807,7 +666,7 @@
     </section>
 
     <section class="weeks-section" aria-label="التَّدَرُّجُ الأُسْبُوعِيُّ لِلشَّهْرِ">
-      <div class="section-mini-label">التَّدَرُّجُ الأُسْبُوعِيُّ لِلشَّهْرِ (يُفْتَحُ كُلُّ أُسْبُوعٍ بَعْدَ إِتْمَامِ ٥ أَيَّامٍ مِنَ السَّابِقِ):</div>
+      <div class="section-mini-label">مَرَاحِلُ التَّدَرُّجِ الأُسْبُوعِيِّ (يُفْتَحُ كُلُّ أُسْبُوعٍ بَعْدَ إِتْمَامِ ٥ أَيَّامٍ مِنَ السَّابِقِ):</div>
       <div class="weeks-grid" id="weeksGrid"></div>
     </section>
 
@@ -834,7 +693,7 @@
         </div>
         <div>
           <div class="footer-brand-title">نَادِي الضَّادِ</div>
-          <div class="footer-brand-subtitle">المِنَصَّةُ الشَّهْرِيَّةُ التَّفَاعُلِيَّةُ لِلُّغَةِ العَرَبِيَّةِ</div>
+          <div class="footer-brand-subtitle">مِنَصَّةُ تَعَلُّمِ اللُّغَةِ العَرَبِيَّةِ التَّفَاعُلِيَّةُ</div>
         </div>
       </div>
 
@@ -848,14 +707,15 @@
     </footer>
   </div>
 
-  <!-- Custom Reset Modal -->
-  <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true">
+  <!-- Custom Reset Options Modal -->
+  <div class="modal-backdrop" id="resetModal" role="dialog" aria-modal="true">
     <div class="modal-card">
-      <h3 style="font-size:1.22rem;font-weight:800;color:#0F172A;margin-bottom:8px;" id="confirmTitle">تَأْكِيدُ الإِجْرَاءِ</h3>
-      <p style="font-size:0.94rem;color:#475569;" id="confirmBody"></p>
+      <h3 style="font-size:1.22rem;font-weight:800;color:#0F172A;margin-bottom:8px;">إِعَادَةُ التَّقَدُّمِ</h3>
+      <p style="font-size:0.94rem;color:#475569;">اخْتَارُوا الإِجْرَاءَ المَطْلُوبَ:</p>
       <div class="modal-actions">
-        <button type="button" class="btn-danger" id="btnConfirmYes">نَعَمْ، تَأْكِيدٌ</button>
-        <button type="button" class="btn-neutral" id="btnConfirmNo">إِلْغَاءٌ</button>
+        <button type="button" class="btn-amber" id="btnResetWeekAction">إِعَادَةُ الأُسْبُوعِ الحَالِي</button>
+        <button type="button" class="btn-danger" id="btnResetMonthAction">بَدْءُ شَهْرٍ جَدِيدٍ</button>
+        <button type="button" class="btn-neutral" id="btnCloseResetModal">إِلْغَاءٌ</button>
       </div>
     </div>
   </div>
@@ -880,8 +740,6 @@
       'use strict';
 
       const STORAGE_KEY = 'nadiAlDad_v4_state';
-      const VOICE_PREF_KEY = 'nadiAlDad_voiceURI';
-      const TASHKEEL_PREF_KEY = 'nadiAlDad_useTashkeel';
 
       function toArNum(val) {
         return String(val).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; });
@@ -906,10 +764,11 @@
           isLoggedIn: false,
           studentName: '',
           loginFirstTry: false,
-          usedLoginWords: { easy: [], medium: [], hard: [] },
+          usedWords: { easy: [], medium: [], hard: [] },
           stars: 0,
           points: 0,
-          badges: [],
+          earnedBadges: [],
+          activeWeek: 1,
           weeks: {
             1: { completedDays: [], answers: {}, sorting: {}, thuScore: 0 },
             2: { completedDays: [], answers: {}, sorting: {}, thuScore: 0 },
@@ -926,7 +785,7 @@
           const parsed = JSON.parse(raw);
           const def = createDefaultState();
           return Object.assign(def, parsed, {
-            usedLoginWords: Object.assign(def.usedLoginWords, parsed.usedLoginWords || {}),
+            usedWords: Object.assign(def.usedWords, parsed.usedWords || {}),
             weeks: {
               1: Object.assign(def.weeks[1], (parsed.weeks && parsed.weeks[1]) || {}),
               2: Object.assign(def.weeks[2], (parsed.weeks && parsed.weeks[2]) || {}),
@@ -945,312 +804,11 @@
 
       let state = loadState();
       let todayIndex = new Date().getDay();
-      let activeWeek = 1;
+      let activeWeek = state.activeWeek && state.activeWeek >= 1 && state.activeWeek <= 4 ? state.activeWeek : 1;
       let activeDay = todayIndex;
       let lastDateKey = '';
       let selectedWord = {};
-      let pendingConfirmAction = null;
       let pendingUnlockWeek = null;
-
-      /* =====================================================================
-         PROFESSIONAL ARABIC SPEECH ENGINE (Web Speech API)
-         ===================================================================== */
-      const ArabicSpeechEngine = {
-        voices: [],
-        selectedVoiceURI: '',
-        useTashkeel: true,
-        isSpeaking: false,
-        activeButtonEl: null,
-        chunkTimer: null,
-        defaultLabelMap: new WeakMap(),
-
-        init: function () {
-          try {
-            this.selectedVoiceURI = localStorage.getItem(VOICE_PREF_KEY) || '';
-            const savedTash = localStorage.getItem(TASHKEEL_PREF_KEY);
-            if (savedTash !== null) this.useTashkeel = savedTash === 'true';
-          } catch (e) {}
-
-          if ('speechSynthesis' in window) {
-            this.refreshVoices();
-            window.speechSynthesis.addEventListener('voiceschanged', () => {
-              this.refreshVoices();
-            });
-          }
-          this.syncModeUI();
-        },
-
-        isArabicVoice: function (v) {
-          const lang = (v.lang || '').toLowerCase();
-          const name = (v.name || '');
-          return lang.startsWith('ar') ||
-            /arabic|العربية|zariyah|salma|hamed|shakir|sana|taim|naayf|tarik|laila|maged|mariam|zeina/i.test(name);
-        },
-
-        rankVoice: function (v) {
-          let score = 0;
-          const name = (v.name || '').toLowerCase();
-          const lang = (v.lang || '').toLowerCase();
-
-          if (/natural|neural|online|enhanced|premium|wavenet|studio/.test(name)) score += 100;
-          if (/google/.test(name)) score += 60;
-
-          if (lang === 'ar-sa') score += 30;
-          else if (lang === 'ar-001') score += 28;
-          else if (lang === 'ar-jo') score += 26;
-          else if (lang === 'ar-eg') score += 22;
-          else if (lang === 'ar-ae') score += 20;
-          else if (lang === 'ar-kw' || lang === 'ar-qa' || lang === 'ar-bh') score += 16;
-          else if (lang.startsWith('ar')) score += 10;
-
-          if (v.localService) score += 6;
-          if (v.default) score += 4;
-          return score;
-        },
-
-        refreshVoices: function () {
-          if (!('speechSynthesis' in window)) return [];
-          const raw = window.speechSynthesis.getVoices() || [];
-          const ar = raw.filter((v) => this.isArabicVoice(v));
-          ar.sort((a, b) => this.rankVoice(b) - this.rankVoice(a));
-          this.voices = ar;
-
-          const select = document.getElementById('voiceSelect');
-          if (select) {
-            if (ar.length === 0) {
-              select.innerHTML = '<option value="">لَا يُوجَدُ صَوْتٌ عَرَبِيٌّ مُثَبَّتٌ</option>';
-            } else {
-              select.innerHTML = ar.map((v) => {
-                const isBest = /natural|neural|online|google/i.test(v.name || '');
-                return '<option value="' + v.voiceURI + '">' + v.name + ' (' + v.lang + ')' + (isBest ? ' ★' : '') + '</option>';
-              }).join('');
-              const exists = ar.some((v) => v.voiceURI === this.selectedVoiceURI);
-              if (exists) {
-                select.value = this.selectedVoiceURI;
-              } else {
-                this.selectedVoiceURI = ar[0].voiceURI;
-                select.value = this.selectedVoiceURI;
-              }
-            }
-          }
-          return ar;
-        },
-
-        getBestVoice: function () {
-          const ar = this.voices.length ? this.voices : this.refreshVoices();
-          if (!ar.length) return null;
-          if (this.selectedVoiceURI) {
-            const match = ar.find((v) => v.voiceURI === this.selectedVoiceURI);
-            if (match) return match;
-          }
-          return ar[0];
-        },
-
-        setVoiceURI: function (uri) {
-          this.selectedVoiceURI = uri;
-          try { localStorage.setItem(VOICE_PREF_KEY, uri); } catch (e) {}
-        },
-
-        setUseTashkeel: function (val) {
-          this.useTashkeel = Boolean(val);
-          try { localStorage.setItem(TASHKEEL_PREF_KEY, String(this.useTashkeel)); } catch (e) {}
-          this.syncModeUI();
-        },
-
-        syncModeUI: function () {
-          const onBtn = document.getElementById('modeTashkeelOn');
-          const offBtn = document.getElementById('modeTashkeelOff');
-          if (onBtn && offBtn) {
-            onBtn.classList.toggle('active', this.useTashkeel);
-            offBtn.classList.toggle('active', !this.useTashkeel);
-          }
-        },
-
-        sanitizeTextForSpeech: function (text, useTashkeel) {
-          let s = String(text || '').normalize('NFC');
-          // Remove tatweel
-          s = s.replace(/\u0640/g, '');
-          // Friendly dagger-alif expansions for TTS voices
-          const map = {
-            'هٰذَا': 'هَذَا', 'هٰذِهِ': 'هَذِهِ', 'هٰذَانِ': 'هَذَانِ',
-            'لٰكِنَّ': 'لَكِنَّ', 'لٰكِنْ': 'لَكِنْ', 'ذٰلِكَ': 'ذَلِكَ',
-            'الرَّحْمٰن': 'الرَّحْمَان'
-          };
-          Object.keys(map).forEach((k) => {
-            s = s.split(k).join(map[k]);
-          });
-          if (!useTashkeel) {
-            s = s.replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]/g, '');
-          }
-          return s.trim();
-        },
-
-        showStatus: function (html, statusBoxId) {
-          const box = document.getElementById(statusBoxId || 'audioStatusBox');
-          if (box) box.innerHTML = html;
-        },
-
-        clearButtonState: function () {
-          if (this.activeButtonEl) {
-            this.activeButtonEl.classList.remove('speaking');
-            this.activeButtonEl.setAttribute('aria-pressed', 'false');
-            const orig = this.defaultLabelMap.get(this.activeButtonEl);
-            if (orig) {
-              const span = this.activeButtonEl.querySelector('span');
-              if (span) span.textContent = orig;
-            }
-          }
-          this.activeButtonEl = null;
-          this.isSpeaking = false;
-        },
-
-        stop: function () {
-          clearTimeout(this.chunkTimer);
-          this.chunkTimer = null;
-          if ('speechSynthesis' in window) {
-            try { window.speechSynthesis.cancel(); } catch (e) {}
-          }
-          window.__activeUtterance = null;
-          this.clearButtonState();
-        },
-
-        splitChunks: function (text) {
-          const clean = String(text || '').trim();
-          if (clean.length <= 130) return [clean];
-          return clean.split(/(?<=[.!؟،؛])\s+/).filter(Boolean);
-        },
-
-        speak: function (rawText, options) {
-          const opts = options || {};
-          const rate = typeof opts.rate === 'number' ? opts.rate : 0.86;
-          const btnEl = opts.buttonEl || null;
-          const statusBoxId = opts.statusBoxId || 'audioStatusBox';
-          const showFallback = opts.showVisualFallback || null;
-
-          // Toggle stop if re-clicking same active button
-          if (this.isSpeaking && btnEl && this.activeButtonEl === btnEl) {
-            this.stop();
-            this.showStatus('', statusBoxId);
-            return;
-          }
-
-          this.stop();
-
-          if (!('speechSynthesis' in window)) {
-            this.showStatus('<div class="feedback err">مِيزَةُ النُّطْقِ غَيْرُ مَدْعُومَةٍ فِي هٰذَا المُتَصَفِّحِ. يُرْجَى فَتْحُ المَلَفِّ عَبْرَ <strong>Microsoft Edge</strong> أَوْ <strong>Google Chrome</strong>.</div>', statusBoxId);
-            if (showFallback) showFallback();
-            return;
-          }
-
-          const synth = window.speechSynthesis;
-          const executeSpeak = () => {
-            const voice = this.getBestVoice();
-            if (!voice) {
-              this.showStatus(
-                '<div class="feedback err">لَا يُوجَدُ صَوْتٌ عَرَبِيٌّ مُثَبَّتٌ فِي هٰذَا المُتَصَفِّحِ أَوْ نِظَامِ التَّشْغِيلِ حَالِيًّا. جَرِّبُوا فَتْحَ المَلَفِّ فِي <strong>Microsoft Edge</strong>، أَوْ ثَبِّتُوا حِزْمَةَ الصَّوْتِ العَرَبِيِّ مِنْ إِعْدَادَاتِ الجِهَازِ (الوَقْتُ وَاللُّغَةُ ← الكَلَامُ).</div>',
-                statusBoxId
-              );
-              if (showFallback) showFallback();
-              return;
-            }
-
-            const prepared = this.sanitizeTextForSpeech(rawText, this.useTashkeel);
-            const chunks = this.splitChunks(prepared);
-            let idx = 0;
-
-            if (btnEl) {
-              const span = btnEl.querySelector('span');
-              if (span && !this.defaultLabelMap.has(btnEl)) {
-                this.defaultLabelMap.set(btnEl, span.textContent);
-              }
-              btnEl.classList.add('speaking');
-              btnEl.setAttribute('aria-pressed', 'true');
-              if (span) span.textContent = 'إِيقَافُ الصَّوْتِ';
-              this.activeButtonEl = btnEl;
-            }
-            this.isSpeaking = true;
-            this.showStatus('', statusBoxId);
-
-            const speakNextChunk = () => {
-              if (!this.isSpeaking || idx >= chunks.length) {
-                this.clearButtonState();
-                window.__activeUtterance = null;
-                return;
-              }
-              const chunk = chunks[idx];
-              idx += 1;
-
-              const utterance = new SpeechSynthesisUtterance(chunk);
-              utterance.voice = voice;
-              utterance.lang = voice.lang || 'ar-SA';
-              utterance.rate = rate;
-              utterance.pitch = 1.0;
-              utterance.volume = 1.0;
-              window.__activeUtterance = utterance;
-
-              utterance.onend = () => {
-                if (!this.isSpeaking) return;
-                if (idx < chunks.length) {
-                  this.chunkTimer = setTimeout(speakNextChunk, 120);
-                } else {
-                  this.clearButtonState();
-                  window.__activeUtterance = null;
-                }
-              };
-
-              utterance.onerror = (ev) => {
-                const err = ev && ev.error ? ev.error : '';
-                if (err === 'canceled' || err === 'interrupted') {
-                  return; // Intentional cancel/restart — never show error
-                }
-                this.clearButtonState();
-                window.__activeUtterance = null;
-                let msg = 'تَعَذَّرَ تَشْغِيلُ الصَّوْتِ حَالِيًّا. يُرْجَى التَّأَكُّدُ مِنْ رَفْعِ صَوْتِ الجِهَازِ وَعَدَمِ كَتْمِ التَّبْوِيبِ، أَوْ تَحْمِيلُ مَلَفِّ index.html وَفَتْحُهُ مُبَاشَرَةً خَارِجَ نَافِذَةِ المُعَايَنَةِ.';
-                if (err === 'not-allowed') {
-                  msg = 'حَظَرَ المُتَصَفِّحُ تَشْغِيلَ الصَّوْتِ دَاخِلَ نَافِذَةِ المُعَايَنَةِ. حَمِّلُوا المَلَفَّ وَافْتَحُوهُ مُبَاشَرَةً فِي Microsoft Edge أَوْ Chrome.';
-                } else if (err === 'audio-busy') {
-                  msg = 'خِدْمَةُ الصَّوْتِ مَشْغُولَةٌ حَالِيًّا. اِنْتَظِرُوا ثَانِيَةً ثُمَّ أَعِيدُوا المَحَاوَلَةَ.';
-                }
-                this.showStatus('<div class="feedback err">' + msg + '</div>', statusBoxId);
-                if (showFallback) showFallback();
-              };
-
-              try {
-                if (synth.paused) synth.resume();
-                synth.speak(utterance);
-              } catch (e) {
-                this.clearButtonState();
-                this.showStatus('<div class="feedback err">حَدَثَ خَطَأٌ أَثْنَاءَ النُّطْقِ. جَرِّبُوا فَتْحَ المَلَفِّ مُبَاشَرَةً فِي Microsoft Edge.</div>', statusBoxId);
-                if (showFallback) showFallback();
-              }
-            };
-
-            try { synth.cancel(); } catch (e) {}
-            setTimeout(() => {
-              try { if (synth.paused) synth.resume(); } catch (e) {}
-              speakNextChunk();
-            }, 80);
-          };
-
-          if (synth.getVoices().length === 0) {
-            this.showStatus('<div class="feedback info">جَارٍ تَجْهِيزُ الصَّوْتِ العَرَبِيِّ...</div>', statusBoxId);
-            let done = false;
-            const onReady = () => {
-              if (done) return;
-              done = true;
-              executeSpeak();
-            };
-            synth.addEventListener('voiceschanged', onReady, { once: true });
-            setTimeout(() => {
-              if (done) return;
-              done = true;
-              executeSpeak();
-            }, 1500);
-          } else {
-            executeSpeak();
-          }
-        }
-      };
 
       const ICONS = {
         book: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>',
@@ -1262,8 +820,7 @@
         sun: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line></svg>',
         lock: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>',
         check: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>',
-        star: '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>',
-        speaker: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>'
+        star: '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>'
       };
 
       const DAY_META = [
@@ -1277,23 +834,23 @@
       ];
 
       const WEEK_META = {
-        1: { num: 1, label: 'الأُسْبُوعُ ١', stage: 'المَرْحَلَةُ الاِبْتِدَائِيَّةُ', sub: 'البِدَايَةُ المُمْتِعَةُ (الصَّفَّانِ ١–٢)', color: '#0284C7', bg: '#E0F2FE' },
-        2: { num: 2, label: 'الأُسْبُوعُ ٢', stage: 'المَرْحَلَةُ المُتَوَسِّطَةُ', sub: 'تَطْوِيرُ المَهَارَاتِ (الثَّانِي–الثَّالِثُ)', color: '#0D9488', bg: '#CCFBF1' },
-        3: { num: 3, label: 'الأُسْبُوعُ ٣', stage: 'المَرْحَلَةُ الأَصْعَبُ', sub: 'تَحَدِّي الأَبْطَالِ (الصَّفُّ الثَّالِثُ)', color: '#D97706', bg: '#FEF3C7' },
-        4: { num: 4, label: 'الأُسْبُوعُ ٤', stage: 'المَرْحَلَةُ النِّهَائِيَّةُ', sub: 'الإِتْقَانُ وَالتَّمَيُّزُ (الصَّفُّ الرَّابِعُ)', color: '#6366F1', bg: '#EDE9FE' }
+        1: { num: 1, label: 'الأُسْبُوعُ الأَوَّلُ', stage: 'مَرْحَلَةُ التَّأْسِيسِ', sub: 'بِنَاءُ القَوَاعِدِ الأَسَاسِيَّةِ', color: '#0284C7', bg: '#E0F2FE' },
+        2: { num: 2, label: 'الأُسْبُوعُ الثَّانِي', stage: 'مَرْحَلَةُ التَّوَسُّعِ', sub: 'تَنْوِيعُ المَهَارَاتِ وَالتَّطْبِيقُ', color: '#0D9488', bg: '#CCFBF1' },
+        3: { num: 3, label: 'الأُسْبُوعُ الثَّالِثُ', stage: 'مَرْحَلَةُ الإِتْقَانِ', sub: 'تَعْمِيقُ الفَهْمِ وَالدِّقَّةِ', color: '#D97706', bg: '#FEF3C7' },
+        4: { num: 4, label: 'الأُسْبُوعُ الرَّابِعُ', stage: 'مَرْحَلَةُ التَّمَيُّزِ', sub: 'التَّحَدِّي وَالتَّعْبِيرُ المُتَكَامِلُ', color: '#6366F1', bg: '#EDE9FE' }
       };
 
       const BADGES = [
-        { id: 'login_master', title: 'مُتْقِنُ كَلِمَةِ الدُّخُولِ', desc: 'أَوَّلُ مُحَاوَلَةٍ صَحِيحَةٍ', icon: ICONS.pen },
         { id: 'starter_star', title: 'نَجْمُ البِدَايَةِ', desc: 'إِتْمَامُ أَوَّلِ دَرْسٍ', icon: ICONS.star },
-        { id: 'spelling_ace', title: 'صَائِدُ الإِمْلَاءِ', desc: 'دَرْسَا الإِثْنَيْنِ فِي أُسْبُوعَيْنِ', icon: ICONS.pen },
-        { id: 'grammar_hero', title: 'بَطَلُ النَّحْوِ', desc: '٣ دُرُوسِ ثُلَاثَاءَ', icon: ICONS.blocks },
-        { id: 'vocab_star', title: 'رَافِدُ المُفْرَدَاتِ', desc: '٣ دُرُوسِ أَرْبِعَاءَ', icon: ICONS.spark },
-        { id: 'week1_champ', title: 'فَارِسُ الأُسْبُوعِ الأَوَّلِ', desc: 'إِتْمَامُ ٥/٥', icon: ICONS.trophy },
-        { id: 'week2_champ', title: 'نَابِغَةُ الأُسْبُوعِ الثَّانِي', desc: 'إِتْمَامُ ٥/٥', icon: ICONS.trophy },
-        { id: 'week3_champ', title: 'مُتَقَدِّمُ الأُسْبُوعِ الثَّالِثِ', desc: 'إِتْمَامُ ٥/٥', icon: ICONS.trophy },
-        { id: 'quiz_genius', title: 'بَطَلُ التَّحَدِّي الشَّهْرِيِّ', desc: 'العَلَامَةُ الكَامِلَةُ بِتَحَدِّي خَمِيسٍ', icon: ICONS.spark },
-        { id: 'month_legend', title: 'خَبِيرُ لُغَةِ الضَّادِ', desc: 'إِتْمَامُ ٢٠/٢٠ دَرْسًا', icon: ICONS.trophy }
+        { id: 'login_master', title: 'مُتْقِنُ كَلِمَةِ الدُّخُولِ', desc: 'إِتْقَانُ الكَلِمَةِ مِنْ أَوَّلِ مُحَاوَلَةٍ', icon: ICONS.pen },
+        { id: 'spelling_ace', title: 'مُتْقِنُ الإِمْلَاءِ', desc: 'إِتْمَامُ دُرُوسِ الإِثْنَيْنِ', icon: ICONS.pen },
+        { id: 'challenge_hero', title: 'بَطَلُ التَّحَدِّي الأُسْبُوعِيِّ', desc: 'اجْتِيَازُ تَحَدِّي الخَمِيسِ', icon: ICONS.trophy },
+        { id: 'reading_star', title: 'قَارِئٌ مُبْدِعٌ', desc: 'إِتْمَامُ دُرُوسِ القِرَاءَةِ', icon: ICONS.book },
+        { id: 'grammar_hero', title: 'مُهَنْدِسُ الجُمَلِ', desc: 'إِتْمَامُ دُرُوسِ النَّحْوِ', icon: ICONS.blocks },
+        { id: 'vocab_star', title: 'صَانِعُ التَّعْبِيرِ', desc: 'إِتْمَامُ دُرُوسِ المُفْرَدَاتِ', icon: ICONS.spark },
+        { id: 'week1_champ', title: 'عَبْقَرِيُّ التَّأْسِيسِ', desc: 'إِنْهَاءُ الأُسْبُوعِ الأَوَّلِ', icon: ICONS.trophy },
+        { id: 'week3_champ', title: 'فَارِسُ الإِتْقَانِ', desc: 'إِنْهَاءُ الأُسْبُوعِ الثَّالِثِ', icon: ICONS.trophy },
+        { id: 'month_legend', title: 'بَطَلُ نَادِي الضَّادِ', desc: 'إِنْهَاءُ الشَّهْرِ الكَامِلِ (٢٠ دَرْسًا)', icon: ICONS.trophy }
       ];
 
       /* 76 Distinct Vocalized Arabic Words */
@@ -1327,60 +884,59 @@
         ]
       };
 
-      /* Full 4-Week × 7-Day Non-Repeating Curriculum */
+      /* Complete 4-Week × 7-Day Non-Repeating Curriculum */
       const CURRICULUM = {
         1: {
           0: {
-            title: 'الحَرَكَاتُ القَصِيرَةُ وَالسُّكُونُ',
-            goal: 'نُمَيِّزُ الفَتْحَةَ وَالضَّمَّةَ وَالكَسْرَةَ وَالسُّكُونَ وَنَفْهَمُ قِصَّةَ رَامِي.',
+            title: 'مَخَارِجُ الحُرُوفِ وَالحَرَكَاتُ القَصِيرَةُ وَالسُّكُونُ',
+            goal: 'نُمَيِّزُ الفَتْحَةَ وَالضَّمَّةَ وَالكَسْرَةَ وَالسُّكُونَ وَنَفْهَمُ نَصَّ القِرَاءَةِ.',
             time: '١٠ دَقَائِقَ',
-            readText: 'خَرَجَ رَامِي مَعَ أُخْتِهِ إِلَى الحَدِيقَةِ. رَأَى فَرَاشَةً صَغِيرَةً تَطِيرُ فَوْقَ الزُّهُورِ، فَفَرِحَ كَثِيرًا وَرَسَمَهَا فِي دَفْتَرِهِ.',
-            lesson: '<div class="grid-4"><div class="mini-card teal"><h4>الفَتْحَةُ (ـَ)</h4><p>كَتَبَ، جَلَسَ</p></div><div class="mini-card amber"><h4>الضَّمَّةُ (ـُ)</h4><p>كُتُبٌ، تُفَّاحٌ</p></div><div class="mini-card sky"><h4>الكَسْرَةُ (ـِ)</h4><p>بِنْتٌ، عِلْمٌ</p></div><div class="mini-card coral"><h4>السُّكُونُ (ـْ)</h4><p>شَمْسٌ، بَيْتٌ</p></div></div><div class="reading-box"><div class="reading-head"><span class="reading-title">«يَوْمُ رَامِي فِي الحَدِيقَةِ»</span><button type="button" class="audio-btn listen" id="btnReadPassage">' + ICONS.speaker + '<span>اسْتَمِعْ إِلَى النَّصِّ</span></button></div><div id="passageAudioStatus"></div>خَرَجَ رَامِي مَعَ أُخْتِهِ إِلَى الحَدِيقَةِ. رَأَى فَرَاشَةً صَغِيرَةً تَطِيرُ فَوْقَ الزُّهُورِ، فَفَرِحَ كَثِيرًا وَرَسَمَهَا فِي دَفْتَرِهِ.</div>',
+            lesson: '<div class="grid-4"><div class="mini-card teal"><h4>الفَتْحَةُ (ـَ)</h4><p>كَتَبَ، جَلَسَ، سَمِعَ</p></div><div class="mini-card amber"><h4>الضَّمَّةُ (ـُ)</h4><p>كُتُبٌ، تُفَّاحٌ، عُلَبٌ</p></div><div class="mini-card sky"><h4>الكَسْرَةُ (ـِ)</h4><p>بِنْتٌ، عِلْمٌ، قِطَّةٌ</p></div><div class="mini-card coral"><h4>السُّكُونُ (ـْ)</h4><p>شَمْسٌ، بَيْتٌ، نَهْرٌ</p></div></div><div class="reading-box"><div class="reading-title">«نُزْهَةٌ فِي الحَدِيقَةِ»</div>خَرَجَ رَامِي مَعَ أُخْتِهِ سَلْمَى إِلَى الحَدِيقَةِ فِي الصَّبَاحِ. رَأَى فَرَاشَةً جَمِيلَةً تَطِيرُ فَوْقَ الزُّهُورِ المُلَوَّنَةِ، فَفَرِحَ كَثِيرًا وَرَسَمَهَا فِي دَفْتَرِهِ الصَّغِيرِ.</div>',
             qs: [
-              { id: 'w1d0q1', type: 'mcq', p: 'أَيْنَ خَرَجَ رَامِي مَعَ أُخْتِهِ؟', opts: ['إِلَى المَلْعَبِ', 'إِلَى الحَدِيقَةِ', 'إِلَى السُّوقِ'], ans: 1, exp: 'ذَكَرَتِ القِصَّةُ أَنَّهُ خَرَجَ إِلَى الحَدِيقَةِ.' },
-              { id: 'w1d0q2', type: 'fill', p: 'فِي كَلِمَةِ (بَيْتٌ)، حَرْفُ اليَاءِ حَرَكَتُهُ (____).', opts: ['فَتْحَةٌ', 'سُكُونٌ', 'ضَمَّةٌ'], ans: 1, exp: 'نَنْطِقُ اليَاءَ سَاكِنَةً (يْ).' }
+              { id: 'w1d0q1', type: 'mcq', p: 'أَيْنَ خَرَجَ رَامِي مَعَ أُخْتِهِ؟', opts: ['إِلَى المَلْعَبِ', 'إِلَى الحَدِيقَةِ', 'إِلَى السُّوقِ'], ans: 1, exp: 'ذَكَرَ النَّصُّ أَنَّهُمَا خَرَجَا إِلَى الحَدِيقَةِ.' },
+              { id: 'w1d0q2', type: 'fill', p: 'فِي كَلِمَةِ (بَيْتٌ)، حَرْفُ اليَاءِ حَرَكَتُهُ (____).', opts: ['فَتْحَةٌ', 'سُكُونٌ', 'ضَمَّةٌ'], ans: 1, exp: 'تُنْطَقُ اليَاءُ سَاكِنَةً (يْ).' }
             ],
-            sort: { title: 'صَنِّفُوا الكَلِمَاتِ حَسَبَ حَرَكَةِ الحَرْفِ الأَوَّلِ:', buckets: [{ id: 'f', l: 'فَتْحَةٌ' }, { id: 'd', l: 'ضَمَّةٌ' }, { id: 'k', l: 'كَسْرَةٌ' }], items: [{ w: 'سَمَكٌ', b: 'f' }, { w: 'قَلَمٌ', b: 'f' }, { w: 'كُرَةٌ', b: 'd' }, { w: 'تُوتٌ', b: 'd' }, { w: 'عِنَبٌ', b: 'k' }, { w: 'قِطَّةٌ', b: 'k' }] }
+            sort: { title: 'صَنِّفُوا الكَلِمَاتِ حَسَبَ حَرَكَةِ الحَرْفِ الأَوَّلِ:', buckets: [{ id: 'f', l: 'فَتْحَةٌ (ـَ)' }, { id: 'd', l: 'ضَمَّةٌ (ـُ)' }, { id: 'k', l: 'كَسْرَةٌ (ـِ)' }], items: [{ w: 'سَمَكٌ', b: 'f' }, { w: 'قَلَمٌ', b: 'f' }, { w: 'كُرَةٌ', b: 'd' }, { w: 'تُوتٌ', b: 'd' }, { w: 'عِنَبٌ', b: 'k' }, { w: 'قِطَّةٌ', b: 'k' }] }
           },
           1: {
-            title: 'اللَّامُ الشَّمْسِيَّةُ وَاللَّامُ القَمَرِيَّةُ',
-            goal: 'نُفَرِّقُ بَيْنَ اللَّامِ الشَّمْسِيَّةِ (لَا تُنْطَقُ) وَاللَّامِ القَمَرِيَّةِ (تُنْطَقُ).',
+            title: 'هَمْزَتَا الوَصْلِ وَالقَطْعِ + التَّاءُ + اللَّامُ الشَّمْسِيَّةُ وَالقَمَرِيَّةُ',
+            goal: 'نُتْقِنُ كِتَابَةَ الهَمَزَاتِ البَسِيطَةِ وَالتَّاءِ المَرْبُوطَةِ وَالمَفْتُوحَةِ وَاللَّامِ.',
             time: '١٢ دَقِيقَةً',
-            lesson: '<div class="grid-2"><div class="mini-card amber"><h4>اللَّامُ الشَّمْسِيَّةُ</h4><p>تُكْتَبُ وَلَا تُنْطَقُ وَبَعْدَهَا شَدَّةٌ: <strong>الشَّمْسُ، التُّفَّاحُ، النَّحْلُ</strong></p></div><div class="mini-card sky"><h4>اللَّامُ القَمَرِيَّةُ</h4><p>تُكْتَبُ وَتُنْطَقُ وَفَوْقَهَا سُكُونٌ: <strong>القَمَرُ، البَابُ، الكِتَابُ</strong></p></div></div><div class="rw-grid"><div class="rw-item ok">✅ السَّمَاءُ صَافِيَةٌ.</div><div class="rw-item bad">❌ اسَّمَاءُ صَافِيَةٌ.</div></div>',
+            lesson: '<div class="grid-3"><div class="mini-card amber"><h4>الوَصْلُ وَالقَطْعُ</h4><p>قَطْعٌ: <strong>أَحْمَدُ، إِبْرَاهِيمُ</strong><br/>وَصْلٌ: <strong>اِبْتَسَمَ، اِسْمٌ</strong></p></div><div class="mini-card teal"><h4>ة / ت / هـ</h4><p>مَرْبُوطَةٌ: <strong>مَدْرَسَةٌ</strong><br/>مَفْتُوحَةٌ: <strong>بَيْتٌ</strong> • هَاءٌ: <strong>مِيَاهٌ</strong></p></div><div class="mini-card sky"><h4>الشَّمْسِيَّةُ وَالقَمَرِيَّةُ</h4><p>شَمْسِيَّةٌ: <strong>الشَّمْسُ</strong><br/>قَمَرِيَّةٌ: <strong>القَمَرُ</strong></p></div></div><div class="rw-grid"><div class="rw-item ok">✅ السَّمَاءُ صَافِيَةٌ.</div><div class="rw-item bad">❌ اسَّمَاءُ صَافِيَةٌ.</div></div>',
             qs: [
-              { id: 'w1d1q1', type: 'mcq', p: 'أَيُّ كَلِمَةٍ فِيهَا لَامٌ قَمَرِيَّةٌ؟', opts: ['النَّهْرُ', 'القَلَمُ', 'الشَّجَرَةُ'], ans: 1, exp: 'اللَّامُ فِي (القَلَمُ) سَاكِنَةٌ وَتُنْطَقُ.' },
-              { id: 'w1d1q2', type: 'fill', p: 'اللَّامُ الشَّمْسِيَّةُ تُكْتَبُ وَ(____) تُنْطَقُ.', opts: ['لَا', 'دَائِمًا'], ans: 0, exp: 'نَنْتَقِلُ مُبَاشَرَةً إِلَى الحَرْفِ المُشَدَّدِ بَعْدَهَا.' }
+              { id: 'w1d1q1', type: 'mcq', p: 'أَيُّ كَلِمَةٍ تَحْتَوِي لَامًا قَمَرِيَّةً؟', opts: ['النَّهْرُ', 'القَلَمُ', 'الشَّجَرَةُ'], ans: 1, exp: 'اللَّامُ فِي (القَلَمُ) سَاكِنَةٌ وَتُنْطَقُ بِوُضُوحٍ.' },
+              { id: 'w1d1q2', type: 'fill', p: 'كَلِمَةُ (شَجَرَ____) تَنْتَهِي بِتَاءٍ مَرْبُوطَةٍ.', opts: ['ةٌ', 'تٌ'], ans: 0, exp: 'تُنْطَقُ هَاءً عِنْدَ الوَقْفِ وَتَاءً مَعَ الحَرَكَةِ.' }
             ],
             sort: { title: 'صَنِّفُوا الكَلِمَاتِ إِلَى شَمْسِيَّةٍ وَقَمَرِيَّةٍ:', buckets: [{ id: 's', l: 'لَامٌ شَمْسِيَّةٌ' }, { id: 'm', l: 'لَامٌ قَمَرِيَّةٌ' }], items: [{ w: 'السَّمَكُ', b: 's' }, { w: 'الطَّيْرُ', b: 's' }, { w: 'النَّجْمُ', b: 's' }, { w: 'الحِصَانُ', b: 'm' }, { w: 'الجَبَلُ', b: 'm' }, { w: 'الوَرْدُ', b: 'm' }] }
           },
           2: {
-            title: 'أَقْسَامُ الكَلِمَةِ (اسْمٌ، فِعْلٌ، حَرْفٌ)',
-            goal: 'نُمَيِّزُ بَيْنَ الِاسْمِ وَالفِعْلِ وَالحَرْفِ فِي الجُمْلَةِ.',
+            title: 'أَقْسَامُ الكَلِمَةِ وَالجُمْلَةُ الاِسْمِيَّةُ وَالفِعْلِيَّةُ',
+            goal: 'نُمَيِّزُ الِاسْمَ وَالفِعْلَ وَالحَرْفَ، وَنُفَرِّقُ بَيْنَ الجُمْلَةِ الاِسْمِيَّةِ وَالفِعْلِيَّةِ.',
             time: '١٢ دَقِيقَةً',
-            lesson: '<div class="grid-3"><div class="mini-card sky"><h4>الِاسْمُ</h4><p>يَدُلُّ عَلَى إِنْسَانٍ أَوْ حَيَوَانٍ أَوْ نَبَاتٍ أَوْ شَيْءٍ: <strong>وَلَدٌ، أَسَدٌ، وَرْدٌ</strong></p></div><div class="mini-card emerald"><h4>الفِعْلُ</h4><p>يَدُلُّ عَلَى عَمَلٍ نَقُومُ بِهِ: <strong>لَعِبَ، يَرْسُمُ، اِقْرَأْ</strong></p></div><div class="mini-card amber"><h4>الحَرْفُ</h4><p>يَرْبِطُ الكَلِمَاتِ: <strong>فِي، مِنْ، إِلَى، عَلَى</strong></p></div></div>',
+            lesson: '<div class="grid-3"><div class="mini-card sky"><h4>الِاسْمُ</h4><p>إِنْسَانٌ، حَيَوَانٌ، نَبَاتٌ، شَيْءٌ: <strong>وَلَدٌ، أَسَدٌ، وَرْدٌ</strong></p></div><div class="mini-card emerald"><h4>الفِعْلُ</h4><p>يَدُلُّ عَلَى عَمَلٍ: <strong>لَعِبَ، يَرْسُمُ، اقْرَأْ</strong></p></div><div class="mini-card amber"><h4>الحَرْفُ</h4><p>يَرْبِطُ الكَلِمَاتِ: <strong>فِي، مِنْ، إِلَى، عَلَى</strong></p></div></div><div class="tip-box">الجُمْلَةُ الاِسْمِيَّةُ تَبْدَأُ بِاسْمٍ (<strong>الشَّمْسُ مُشْرِقَةٌ</strong>)، وَالفِعْلِيَّةُ تَبْدَأُ بِفِعْلٍ (<strong>أَشْرَقَتِ الشَّمْسُ</strong>).</div>',
             qs: [
-              { id: 'w1d2q1', type: 'mcq', p: 'كَلِمَةُ (يَسْبَحُ) هِيَ:', opts: ['اِسْمٌ', 'فِعْلٌ', 'حَرْفٌ'], ans: 1, exp: 'لِأَنَّهَا تَدُلُّ عَلَى عَمَلٍ (السِّبَاحَةِ).' },
-              { id: 'w1d2q2', type: 'fill', p: 'وَضَعَ رَامِي الكِتَابَ (____) الطَّاوِلَةِ.', opts: ['عَلَى', 'يَجْرِي', 'بَابٌ'], ans: 0, exp: '(عَلَى) حَرْفٌ يَرْبِطُ الجُمْلَةَ.' }
+              { id: 'w1d2q1', type: 'mcq', p: 'كَلِمَةُ (يَسْبَحُ) هِيَ:', opts: ['اِسْمٌ', 'فِعْلٌ', 'حَرْفٌ'], ans: 1, exp: 'تَدُلُّ عَلَى عَمَلٍ (السِّبَاحَةِ) فَهِيَ فِعْلٌ.' },
+              { id: 'w1d2q2', type: 'fill', p: 'وَضَعْتُ الكِتَابَ (____) الطَّاوِلَةِ.', opts: ['عَلَى', 'يَجْرِي', 'بَابٌ'], ans: 0, exp: '(عَلَى) حَرْفُ جَرٍّ يَرْبِطُ أَجْزَاءَ الجُمْلَةِ.' }
             ],
             sort: { title: 'صَنِّفُوا الكَلِمَاتِ إِلَى اسْمٍ وَفِعْلٍ وَحَرْفٍ:', buckets: [{ id: 'n', l: 'اِسْمٌ' }, { id: 'v', l: 'فِعْلٌ' }, { id: 'p', l: 'حَرْفٌ' }], items: [{ w: 'عَسَلٌ', b: 'n' }, { w: 'بَحْرٌ', b: 'n' }, { w: 'قَفَزَ', b: 'v' }, { w: 'نَأْكُلُ', b: 'v' }, { w: 'مِنْ', b: 'p' }, { w: 'فِي', b: 'p' }] }
           },
           3: {
-            title: 'الكَلِمَةُ وَضِدُّهَا + المُفْرَدُ وَالمُثَنَّى',
-            goal: 'نَتَعَرَّفُ الأَضْدَادَ وَنُحَوِّلُ المُفْرَدَ إِلَى مُثَنًّى بَسِيطٍ.',
+            title: 'المُتَرَادِفَاتُ وَالأَضْدَادُ + المُفْرَدُ وَالمُثَنَّى وَالجَمْعُ',
+            goal: 'نُثْرِي حَصِيلَتَنَا اللُّغَوِيَّةَ وَنَبْنِي جُمْلَةً مُتَرَابِطَةً.',
             time: '١٠ دَقَائِقَ',
-            lesson: '<div class="grid-2"><div class="mini-card coral"><h4>الضِّدُّ (العَكْسُ)</h4><p>كَبِيرٌ × صَغِيرٌ • سَعِيدٌ × حَزِينٌ • طَوِيلٌ × قَصِيرٌ • قَرِيبٌ × بَعِيدٌ</p></div><div class="mini-card teal"><h4>المُفْرَدُ وَالمُثَنَّى</h4><p>بَابٌ → بَابَانِ • قَلَمٌ → قَلَمَانِ • أُسْرَةٌ → أُسْرَتَانِ</p></div></div><div class="tip-box">تَعْبِيرٌ بَسِيطٌ: <strong>أَنَا أُحِبُّ أُسْرَتِي وَأُسَاعِدُ فِي تَرْتِيبِ بَيْتِنَا الجَمِيلِ.</strong></div>',
+            lesson: '<div class="grid-2"><div class="mini-card coral"><h4>المُتَرَادِفُ وَالضِّدُّ</h4><p><strong>سَعِيدٌ = مَسْرُورٌ</strong> (مُتَرَادِفٌ)<br/><strong>كَبِيرٌ × صَغِيرٌ</strong> (ضِدٌّ)</p></div><div class="mini-card teal"><h4>المُفْرَدُ ← المُثَنَّى ← الجَمْعُ</h4><p>قَلَمٌ ← قَلَمَانِ ← أَقْلَامٌ<br/>كِتَابٌ ← كِتَابَانِ ← كُتُبٌ</p></div></div><div class="tip-box">جُمْلَةٌ مُتَرَابِطَةٌ: <strong>أَنَا أُحِبُّ أُسْرَتِي وَأُسَاعِدُ فِي تَرْتِيبِ بَيْتِنَا الجَمِيلِ.</strong></div>',
             qs: [
-              { id: 'w1d3q1', type: 'mcq', p: 'مَا ضِدُّ كَلِمَةِ (نَظِيفٌ)؟', opts: ['جَمِيلٌ', 'وَسِخٌ', 'جَدِيدٌ'], ans: 1, exp: 'العَكْسُ الصَّحِيحُ لِنَظِيفٍ هُوَ وَسِخٌ.' },
-              { id: 'w1d3q2', type: 'fill', p: 'فِي الحَدِيقَةِ (____) كَبِيرَتَانِ.', opts: ['شَجَرَةٌ', 'شَجَرَتَانِ'], ans: 1, exp: 'نَخْتَارُ المُثَنَّى (شَجَرَتَانِ) لِأَنَّنَا نَتَحَدَّثُ عَنِ اثْنَتَيْنِ.' },
-              { id: 'w1d3q3', type: 'mcq', p: 'أَيُّ جُمْلَةٍ تُعَبِّرُ عَنْ حُبِّ الأُسْرَةِ؟', opts: ['أُسَاعِدُ أُمِّي وَأَبِي بِحُبٍّ.', 'أَرْمِي الأَلْعَابَ عَلَى الأَرْضِ.'], ans: 0, exp: 'الجُمْلَةُ الأُولَى سَلِيمَةٌ وَتُعَبِّرُ عَنِ التَّعَاوُنِ.' }
+              { id: 'w1d3q1', type: 'mcq', p: 'مَا ضِدُّ كَلِمَةِ (نَظِيفٌ)؟', opts: ['جَمِيلٌ', 'وَسِخٌ', 'جَدِيدٌ'], ans: 1, exp: 'عَكْسُ نَظِيفٍ هُوَ وَسِخٌ.' },
+              { id: 'w1d3q2', type: 'fill', p: 'فِي الحَدِيقَةِ (____) كَبِيرَتَانِ.', opts: ['شَجَرَةٌ', 'شَجَرَتَانِ'], ans: 1, exp: 'نَخْتَارُ المُثَنَّى (شَجَرَتَانِ) لِلدَّلَالَةِ عَلَى اثْنَتَيْنِ.' },
+              { id: 'w1d3q3', type: 'mcq', p: 'أَيُّ جُمْلَةٍ تُعَبِّرُ عَنِ التَّعَاوُنِ؟', opts: ['أُسَاعِدُ أُسْرَتِي بِحُبٍّ.', 'أَرْمِي الأَوْرَاقَ عَلَى الأَرْضِ.'], ans: 0, exp: 'الجُمْلَةُ الأُولَى تَدُلُّ عَلَى المُسَاعَدَةِ وَالأَدَبِ.' }
             ]
           },
           4: {
-            title: 'التَّحَدِّي الأُسْبُوعِيُّ الأَوَّلُ',
-            goal: 'نُثْبِتُ إِتْقَانَ مَهَارَاتِ الأُسْبُوعِ ١ لِفَتْحِ الأُسْبُوعِ ٢!',
+            title: 'التَّحَدِّي الأُسْبُوعِيُّ — مَرْحَلَةُ التَّأْسِيسِ',
+            goal: 'نُثْبِتُ إِتْقَانَ مَهَارَاتِ الأُسْبُوعِ الأَوَّلِ لِفَتْحِ مَرْحَلَةِ التَّوَسُّعِ!',
             time: '١٥ دَقِيقَةً',
             isChallenge: true,
-            lesson: '<div class="grid-4"><div class="mini-card teal"><h4>الأَحَد</h4><p>الحَرَكَاتُ وَالسُّكُونُ</p></div><div class="mini-card amber"><h4>الإِثْنَيْن</h4><p>اللَّامُ الشَّمْسِيَّةُ وَالقَمَرِيَّةُ</p></div><div class="mini-card sky"><h4>الثُّلَاثَاء</h4><p>اسْمٌ / فِعْلٌ / حَرْفٌ</p></div><div class="mini-card coral"><h4>الأَرْبِعَاء</h4><p>الضِّدُّ وَالمُثَنَّى</p></div></div>',
+            lesson: '<div class="grid-4"><div class="mini-card teal"><h4>الأَحَد</h4><p>الحَرَكَاتُ وَالسُّكُونُ</p></div><div class="mini-card amber"><h4>الإِثْنَيْن</h4><p>الهَمَزَاتُ وَالتَّاءُ وَاللَّامُ</p></div><div class="mini-card sky"><h4>الثُّلَاثَاء</h4><p>الأَقْسَامُ وَالجُمْلَةُ</p></div><div class="mini-card coral"><h4>الأَرْبِعَاء</h4><p>الأَضْدَادُ وَالعَدَدُ</p></div></div>',
             qs: [
               { id: 'w1d4q1', type: 'mcq', p: 'أَيُّ كَلِمَةٍ تَبْدَأُ بِضَمَّةٍ؟', opts: ['دُمَى', 'دَفْتَرٌ', 'دِيكٌ'], ans: 0, exp: 'الدَّالُ فِي (دُمَى) مَضْمُومَةٌ.' },
               { id: 'w1d4q2', type: 'mcq', p: 'أَيُّ كَلِمَةٍ فِيهَا لَامٌ شَمْسِيَّةٌ؟', opts: ['البَيْتُ', 'الرَّبِيعُ', 'العِنَبُ'], ans: 1, exp: 'الرَّاءُ مُشَدَّدَةٌ فَاللَّامُ شَمْسِيَّةٌ.' },
@@ -1390,166 +946,163 @@
             ]
           },
           5: { isWeekend: true, kind: 'fri', title: 'لُغْزُ الجُمُعَةِ #١', text: 'أَكْتُبُ الحُرُوفَ وَأَرْسُمُ، وَلَا أَتَكَلَّمُ أَبَدًا — مَنْ أَنَا؟', answer: 'القَلَمُ! ✏️' },
-          6: { isWeekend: true, kind: 'sat', title: 'حِكْمَةُ السَّبْتِ #١', text: '«مَنْ جَدَّ وَجَدَ، وَمَنْ زَرَعَ حَصَدَ»', exp: 'المَعْنَى: مَنْ يَجْتَهِدُ فِي دُرُوسِهِ يَنَالُ النَّجَاحَ وَيَفْرَحُ بِثَمَرَةِ تَعَبِهِ.' }
+          6: { isWeekend: true, kind: 'sat', title: 'حِكْمَةُ السَّبْتِ #١', text: '«مَنْ جَدَّ وَجَدَ، وَمَنْ زَرَعَ حَصَدَ»', exp: 'المَعْنَى: مَنْ يَجْتَهِدُ فِي تَعَلُّمِهِ يَنَالُ النَّجَاحَ وَيَفْرَحُ بِثَمَرَةِ تَعَبِهِ.' }
         },
 
         2: {
           0: {
-            title: 'المَدُودُ الثَّلَاثَةُ وَالتَّنْوِينُ',
-            goal: 'نُمَيِّزُ المَدَّ بِالأَلِفِ وَالوَاوِ وَاليَاءِ وَنَقْرَأُ التَّنْوِينَ بِإِتْقَانٍ.',
+            title: 'المَدُودُ الثَّلَاثَةُ وَالتَّنْوِينُ وَالشَّدَّةُ',
+            goal: 'نُمَيِّزُ أَنْوَاعَ المَدِّ وَالتَّنْوِينِ وَنُحَدِّدُ السَّبَبَ وَالنَّتِيجَةَ.',
             time: '١٢ دَقِيقَةً',
-            readText: 'تَطِيرُ نَحْلَةٌ صَغِيرَةٌ فِي الصَّبَاحِ بَحْثًا عَنْ رَحِيقِ الأَزْهَارِ. تَجْمَعُ الرَّحِيقَ بِهِمَّةٍ، ثُمَّ تَعُودُ إِلَى الخَلِيَّةِ لِتَصْنَعَ عَسَلًا شَهِيًّا.',
-            lesson: '<div class="grid-3"><div class="mini-card teal"><h4>مَدٌّ بِالأَلِفِ</h4><p>قَـ<strong>ـا</strong>لَ، بَـ<strong>ـا</strong>بٌ، نَـ<strong>ـا</strong>مَ</p></div><div class="mini-card sky"><h4>مَدٌّ بِالوَاوِ</h4><p>نُـ<strong>ـو</strong>رٌ، فُـ<strong>ـو</strong>لٌ، سُـ<strong>ـو</strong>قٌ</p></div><div class="mini-card amber"><h4>مَدٌّ بِاليَاءِ</h4><p>فِـ<strong>ـي</strong>لٌ، تِـ<strong>ـي</strong>نٌ، سَعِـ<strong>ـي</strong>دٌ</p></div></div><div class="reading-box"><div class="reading-head"><span class="reading-title">«النَّحْلَةُ النَّشِيطَةُ»</span><button type="button" class="audio-btn listen" id="btnReadPassage">' + ICONS.speaker + '<span>اسْتَمِعْ إِلَى النَّصِّ</span></button></div><div id="passageAudioStatus"></div>تَطِيرُ نَحْلَةٌ صَغِيرَةٌ فِي الصَّبَاحِ بَحْثًا عَنْ رَحِيقِ الأَزْهَارِ. تَجْمَعُ الرَّحِيقَ بِهِمَّةٍ، ثُمَّ تَعُودُ إِلَى الخَلِيَّةِ لِتَصْنَعَ عَسَلًا شَهِيًّا.</div>',
+            lesson: '<div class="grid-3"><div class="mini-card teal"><h4>مَدٌّ بِالأَلِفِ</h4><p>قَـ<strong>ـا</strong>لَ، بَـ<strong>ـا</strong>بٌ، نَـ<strong>ـا</strong>مَ</p></div><div class="mini-card sky"><h4>مَدٌّ بِالوَاوِ</h4><p>نُـ<strong>ـو</strong>رٌ، فُـ<strong>ـو</strong>لٌ، سُـ<strong>ـو</strong>قٌ</p></div><div class="mini-card amber"><h4>مَدٌّ بِاليَاءِ</h4><p>فِـ<strong>ـي</strong>لٌ، تِـ<strong>ـي</strong>نٌ، سَعِـ<strong>ـي</strong>دٌ</p></div></div><div class="reading-box"><div class="reading-title">«النَّحْلَةُ النَّشِيطَةُ»</div>تَطِيرُ نَحْلَةٌ صَغِيرَةٌ فِي الصَّبَاحِ بَحْثًا عَنْ رَحِيقِ الأَزْهَارِ. تَجْمَعُ الرَّحِيقَ بِهِمَّةٍ، فَتَعُودُ إِلَى الخَلِيَّةِ لِتَصْنَعَ عَسَلًا شَهِيًّا.</div>',
             qs: [
-              { id: 'w2d0q1', type: 'mcq', p: 'مَاذَا تَصْنَعُ النَّحْلَةُ مِنَ الرَّحِيقِ؟', opts: ['حَلِيبًا', 'عَسَلًا شَهِيًّا', 'عَصِيرًا'], ans: 1, exp: 'النَّحْلَةُ تَصْنَعُ العَسَلَ الشَّهِيَّ.' },
+              { id: 'w2d0q1', type: 'mcq', p: 'لِمَاذَا تَطِيرُ النَّحْلَةُ فِي الصَّبَاحِ؟', opts: ['بَحْثًا عَنِ الرَّحِيقِ', 'بَحْثًا عَنِ الرَّمْلِ'], ans: 0, exp: 'السَّبَبُ هُوَ جَمْعُ رَحِيقِ الأَزْهَارِ.' },
               { id: 'w2d0q2', type: 'fill', p: 'كَلِمَةُ (شَهِيًّا) تَنْتَهِي بِتَنْوِينِ (____).', opts: ['فَتْحٍ', 'ضَمٍّ', 'كَسْرٍ'], ans: 0, exp: 'التَّنْوِينُ بِالفَتْحِ (ـً) يَأْتِي مَعَ أَلِفٍ.' }
             ],
             sort: { title: 'صَنِّفُوا الكَلِمَاتِ حَسَبَ نَوْعِ المَدِّ:', buckets: [{ id: 'a', l: 'مَدٌّ بِالأَلِفِ' }, { id: 'w', l: 'مَدٌّ بِالوَاوِ' }, { id: 'y', l: 'مَدٌّ بِاليَاءِ' }], items: [{ w: 'كِتَابٌ', b: 'a' }, { w: 'غَابَةٌ', b: 'a' }, { w: 'عُصْفُورٌ', b: 'w' }, { w: 'غُيُومٌ', b: 'w' }, { w: 'طَبِيبٌ', b: 'y' }, { w: 'سَرِيرٌ', b: 'y' }] }
           },
           1: {
-            title: 'التَّاءُ المَرْبُوطَةُ وَالمَفْتُوحَةُ وَالهَاءُ + الشَّدَّةُ',
-            goal: 'نُفَرِّقُ بَيْنَ (ة / ت / هـ) فِي آخِرِ الكَلِمَةِ وَنَتَعَرَّفُ الشَّدَّةَ.',
+            title: 'الهَمْزَةُ المُتَوَسِّطَةُ وَالأَلِفُ اللَّيِّنَةُ وَعَلَامَاتُ التَّرْقِيمِ',
+            goal: 'نَتَعَرَّفُ أَقْوَى الحَرَكَاتِ وَنُفَرِّقُ بَيْنَ (ا) وَ(ى) فِي آخِرِ الفِعْلِ.',
             time: '١٤ دَقِيقَةً',
-            lesson: '<div class="rw-grid"><div class="rw-item ok">✅ حَدِيقَةٌ جَمِيلَةٌ (ة)</div><div class="rw-item bad">❌ حَدِيقَتٌ جَمِيلَتٌ</div><div class="rw-item ok">✅ بِنْتٌ / بَيْتٌ (ت)</div><div class="rw-item bad">❌ بِنْةٌ / بَيْةٌ</div></div><div class="tip-box">الشَّدَّةُ (ـّ) تَعْنِي حَرْفًا مُضَاعَفًا: <strong>مُعَلِّمٌ، سَيَّارَةٌ، رُمَّانٌ</strong>.</div>',
+            lesson: '<div class="grid-3"><div class="mini-card amber"><h4>الهَمْزَةُ المُتَوَسِّطَةُ</h4><p>الكَسْرَةُ أَقْوَى ← <strong>بِئْرٌ</strong><br/>الضَّمَّةُ ← <strong>مُؤْمِنٌ</strong> • الفَتْحَةُ ← <strong>سَأَلَ</strong></p></div><div class="mini-card sky"><h4>الأَلِفُ اللَّيِّنَةُ</h4><p>يَدْعُو ← <strong>دَعَا</strong> (ا)<br/>يَرْمِي ← <strong>رَمَى</strong> (ى)</p></div><div class="mini-card teal"><h4>عَلَامَاتُ التَّرْقِيمِ</h4><p>( . ) لِلْجُمْلَةِ • ( ؟ ) لِلسُّؤَالِ • ( ! ) لِلتَّعَجُّبِ</p></div></div>',
             qs: [
-              { id: 'w2d1q1', type: 'mcq', p: 'أَيُّ كَلِمَةٍ تَنْتَهِي بِتَاءٍ مَرْبُوطَةٍ؟', opts: ['مَدْرَسَةٌ', 'صَوْتٌ', 'مِيَاهٌ'], ans: 0, exp: 'عِنْدَ الوَقْفِ نَنْطِقُهَا هَاءً وَعِنْدَ الحَرَكَةِ تَاءً.' },
-              { id: 'w2d1q2', type: 'fill', p: 'مَا أَجْمَلَ (____) الفَرَاشَةِ!', opts: ['أَلْوَانَ', 'رَسْمَتَ'], ans: 0, exp: 'المَعْنَى الصَّحِيحُ أَلْوَانُ الفَرَاشَةِ.' }
+              { id: 'w2d1q1', type: 'mcq', p: 'أَيُّ كَلِمَةٍ كُتِبَتْ هَمْزَتُهَا بِشَكْلٍ صَحِيحٍ؟', opts: ['بِئْرٌ', 'بَأْرٌ', 'بُؤْرٌ'], ans: 0, exp: 'الكَسْرَةُ أَقْوَى الحَرَكَاتِ فَتُكْتَبُ عَلَى نَبْرَةٍ.' },
+              { id: 'w2d1q2', type: 'fill', p: 'كَلِمَةُ (دَعَا) تَنْتَهِي بِأَلِفٍ (____) لِأَنَّ مُضَارِعَهَا يَدْعُو.', opts: ['قَائِمَةٍ (ا)', 'مَقْصُورَةٍ (ى)'], ans: 0, exp: 'إِذَا كَانَ أَصْلُ الأَلِفِ وَاوًا كُتِبَتْ قَائِمَةً (ا).' }
             ],
-            sort: { title: 'صَنِّفُوا الكَلِمَاتِ حَسَبَ الحَرْفِ الأَخِيرِ:', buckets: [{ id: 'tm', l: 'تَاءٌ مَرْبُوطَةٌ (ة)' }, { id: 'tf', l: 'تَاءٌ مَفْتُوحَةٌ (ت)' }, { id: 'h', l: 'هَاءٌ (هـ)' }], items: [{ w: 'نَخْلَةٌ', b: 'tm' }, { w: 'مِسْطَرَةٌ', b: 'tm' }, { w: 'تُوتٌ', b: 'tf' }, { w: 'بَيْتٌ', b: 'tf' }, { w: 'وَجْهٌ', b: 'h' }, { w: 'فَوَاكِهُ', b: 'h' }] }
+            sort: { title: 'صَنِّفُوا الكَلِمَاتِ حَسَبَ الأَلِفِ فِي آخِرِهَا:', buckets: [{ id: 'alif', l: 'أَلِفٌ قَائِمَةٌ (ا)' }, { id: 'maq', l: 'أَلِفٌ مَقْصُورَةٌ (ى)' }], items: [{ w: 'دَعَا', b: 'alif' }, { w: 'سَمَا', b: 'alif' }, { w: 'نَمَا', b: 'alif' }, { w: 'رَمَى', b: 'maq' }, { w: 'مَشَى', b: 'maq' }, { w: 'بَنَى', b: 'maq' }] }
           },
           2: {
-            title: 'الجُمْلَةُ الاِسْمِيَّةُ وَالجُمْلَةُ الفِعْلِيَّةُ',
-            goal: 'نُمَيِّزُ الجُمْلَةَ الاِسْمِيَّةَ (مُبْتَدَأٌ وَخَبَرٌ) وَالفِعْلِيَّةَ (فِعْلٌ وَفَاعِلٌ).',
+            title: 'المُبْتَدَأُ وَالخَبَرُ + أَزْمِنَةُ الفِعْلِ + الفَاعِلُ وَالمَفْعُولُ بِهِ',
+            goal: 'نُمَيِّزُ أَزْمِنَةَ الفِعْلِ وَأَرْكَانَ الجُمْلَتَيْنِ الاِسْمِيَّةِ وَالفِعْلِيَّةِ.',
             time: '١٣ دَقِيقَةً',
-            lesson: '<div class="grid-2"><div class="mini-card sky"><h4>الجُمْلَةُ الاِسْمِيَّةُ</h4><p>تَبْدَأُ بِاسْمٍ: <strong>العِلْمُ</strong> (مُبْتَدَأٌ) + <strong>نُورٌ</strong> (خَبَرٌ)</p></div><div class="mini-card emerald"><h4>الجُمْلَةُ الفِعْلِيَّةُ</h4><p>تَبْدَأُ بِفِعْلٍ: <strong>تَطِيرُ</strong> (فِعْلٌ) + <strong>الحَمَامَةُ</strong> (فَاعِلٌ)</p></div></div>',
+            lesson: '<div class="grid-3"><div class="mini-card sky"><h4>المُبْتَدَأُ وَالخَبَرُ</h4><p><strong>العِلْمُ</strong> (مُبْتَدَأٌ) <strong>نُورٌ</strong> (خَبَرٌ)</p></div><div class="mini-card emerald"><h4>أَزْمِنَةُ الفِعْلِ</h4><p>مَاضٍ: <strong>كَتَبَ</strong> • مُضَارِعٌ: <strong>يَكْتُبُ</strong> • أَمْرٌ: <strong>اكْتُبْ</strong></p></div><div class="mini-card amber"><h4>الفَاعِلُ وَالمَفْعُولُ</h4><p>قَرَأَ <strong>الطَّالِبُ</strong> (فَاعِلٌ) <strong>القِصَّةَ</strong> (مَفْعُولٌ بِهِ)</p></div></div>',
             qs: [
-              { id: 'w2d2q1', type: 'mcq', p: 'جُمْلَةُ (السَّمَاءُ مُمْطِرَةٌ) هِيَ:', opts: ['اِسْمِيَّةٌ', 'فِعْلِيَّةٌ'], ans: 0, exp: 'لِأَنَّهَا تَبْدَأُ بِاسْمٍ (السَّمَاءُ).' },
-              { id: 'w2d2q2', type: 'fill', p: 'فِي جُمْلَةِ (لَعِبَ الطِّفْلُ)، كَلِمَةُ (الطِّفْلُ) هِيَ (____).', opts: ['فَاعِلٌ', 'خَبَرٌ'], ans: 0, exp: 'هُوَ مَنْ قَامَ بِفِعْلِ اللَّعِبِ.' }
+              { id: 'w2d2q1', type: 'mcq', p: 'كَلِمَةُ (ارْسُمْ) هِيَ فِعْلُ:', opts: ['مَاضٍ', 'مُضَارِعٌ', 'أَمْرٌ'], ans: 2, exp: 'تَدُلُّ عَلَى طَلَبِ القِيَامِ بِالرَّسْمِ.' },
+              { id: 'w2d2q2', type: 'fill', p: 'فِي جُمْلَةِ (أَكَلَ الوَلَدُ التُّفَّاحَةَ)، المَفْعُولُ بِهِ هُوَ (____).', opts: ['الوَلَدُ', 'التُّفَّاحَةَ'], ans: 1, exp: 'لِأَنَّ الفِعْلَ وَقَعَ عَلَى التُّفَّاحَةِ.' }
             ],
-            sort: { title: 'صَنِّفُوا الجُمَلَ إِلَى اسْمِيَّةٍ وَفِعْلِيَّةٍ:', buckets: [{ id: 'n', l: 'جُمْلَةٌ اِسْمِيَّةٌ' }, { id: 'v', l: 'جُمْلَةٌ فِعْلِيَّةٌ' }], items: [{ w: 'البَحْرُ هَادِئٌ', b: 'n' }, { w: 'الفَرَاشَةُ مُلَوَّنَةٌ', b: 'n' }, { w: 'يَزْرَعُ الفَلَّاحُ', b: 'v' }, { w: 'أَشْرَقَتِ الشَّمْسُ', b: 'v' }] }
+            sort: { title: 'صَنِّفُوا الأَفْعَالَ حَسَبَ الزَّمَنِ:', buckets: [{ id: 'p', l: 'مَاضٍ' }, { id: 'pr', l: 'مُضَارِعٌ' }, { id: 'im', l: 'أَمْرٌ' }], items: [{ w: 'لَعِبَ', b: 'p' }, { w: 'ذَهَبَ', b: 'p' }, { w: 'يَقْرَأُ', b: 'pr' }, { w: 'تَطِيرُ', b: 'pr' }, { w: 'اسْمَعْ', b: 'im' }, { w: 'اجْتَهِدْ', b: 'im' }] }
           },
           3: {
-            title: 'المُتَرَادِفَاتُ وَالجُمُوعُ وَأَدَوَاتُ الرَّبْطِ',
-            goal: 'نُوَظِّفُ المُتَرَادِفَاتِ وَأَدَوَاتِ الرَّبْطِ (وَ، ثُمَّ، فَـ) فِي قِصَّةٍ قَصِيرَةٍ.',
+            title: 'جَمْعُ التَّكْسِيرِ وَالجُمُوعُ السَّالِمَةُ + أَدَوَاتُ الرَّبْطِ الزَّمَنِيَّةُ',
+            goal: 'نُفَرِّقُ بَيْنَ أَنْوَاعِ الجُمُوعِ وَنُرَتِّبُ أَحْدَاثَ فِقْرَةٍ زَمَنِيَّةٍ.',
             time: '١٢ دَقِيقَةً',
-            lesson: '<div class="grid-2"><div class="mini-card teal"><h4>المُتَرَادِفَاتُ</h4><p>سَعِيدٌ = مَسْرُورٌ • سَاعَدَ = عَاوَنَ • ذَهَبَ = اِنْطَلَقَ</p></div><div class="mini-card amber"><h4>الجَمْعُ</h4><p>تِلْمِيذٌ ← تِلْمِيذَانِ ← تَلَامِيذُ • عُصْفُورٌ ← عُصْفُورَانِ ← عَصَافِيرُ</p></div></div><div class="reading-box"><div class="reading-title">«رِحْلَةُ المَدْرَسَةِ»</div>رَكِبَ الطُّلَّابُ الحَافِلَةَ <strong>فَـ</strong>جَلَسُوا بِهُدُوءٍ، <strong>وَ</strong>شَاهَدُوا الأَشْجَارَ، <strong>ثُمَّ</strong> وَصَلُوا إِلَى المَتْحَفِ.</div>',
+            lesson: '<div class="grid-3"><div class="mini-card teal"><h4>مُذَكَّرٌ سَالِمٌ</h4><p>مُعَلِّمٌ ← <strong>مُعَلِّمُونَ</strong></p></div><div class="mini-card coral"><h4>مُؤَنَّثٌ سَالِمٌ</h4><p>مُعَلِّمَةٌ ← <strong>مُعَلِّمَاتٌ</strong></p></div><div class="mini-card amber"><h4>جَمْعُ تَكْسِيرٍ</h4><p>كِتَابٌ ← <strong>كُتُبٌ</strong></p></div></div><div class="reading-box"><div class="reading-title">«رِحْلَةٌ مُمْتِعَةٌ»</div>صَعِدْنَا الحَافِلَةَ صَبَاحًا، <strong>ثُمَّ</strong> شَاهَدْنَا الجِبَالَ الخَضْرَاءَ، <strong>وَبَعْدَ ذٰلِكَ</strong> وَصَلْنَا إِلَى المَتْحَفِ.</div>',
             qs: [
-              { id: 'w2d3q1', type: 'mcq', p: 'مَا مُرَادِفُ كَلِمَةِ (مَسْرُورٌ)؟', opts: ['حَزِينٌ', 'فَرِحٌ', 'غَاضِبٌ'], ans: 1, exp: 'مَسْرُورٌ وَفَرِحٌ لَهُمَا المَعْنَى نَفْسُهُ.' },
-              { id: 'w2d3q2', type: 'fill', p: 'تَنَاوَلْتُ فَطُورِي (____) ذَهَبْتُ إِلَى المَدْرَسَةِ.', opts: ['ثُمَّ', 'عَلَى'], ans: 0, exp: '(ثُمَّ) تُفِيدُ التَّرْتِيبَ مَعَ وَقْتٍ قَصِيرٍ.' },
-              { id: 'w2d3q3', type: 'mcq', p: 'مَا جَمْعُ كَلِمَةِ (صَدِيقٌ)؟', opts: ['صَدِيقَانِ', 'أَصْدِقَاءُ'], ans: 1, exp: 'أَصْدِقَاءُ تَدُلُّ عَلَى ثَلَاثَةٍ فَأَكْثَرَ.' }
+              { id: 'w2d3q1', type: 'mcq', p: 'كَلِمَةُ (مُهَنْدِسُونَ) هِيَ:', opts: ['جَمْعُ مُذَكَّرٍ سَالِمٌ', 'جَمْعُ تَكْسِيرٍ'], ans: 0, exp: 'تَنْتَهِي بِـ (ونَ) وَتَدُلُّ عَلَى جَمْعِ الذُّكُورِ.' },
+              { id: 'w2d3q2', type: 'fill', p: 'تَنَاوَلْتُ فَطُورِي (____) ذَهَبْتُ إِلَى المَدْرَسَةِ.', opts: ['ثُمَّ', 'فِي'], ans: 0, exp: '(ثُمَّ) تُفِيدُ التَّرْتِيبَ الزَّمَنِيَّ.' },
+              { id: 'w2d3q3', type: 'mcq', p: 'أَيُّ كَلِمَةٍ جَمْعُ تَكْسِيرٍ؟', opts: ['طَبِيبَاتٌ', 'أَقْلَامٌ', 'مُزَارِعُونَ'], ans: 1, exp: 'تَغَيَّرَتْ صُورَةُ المُفْرَدِ (قَلَمٌ ← أَقْلَامٌ).' }
             ]
           },
           4: {
-            title: 'التَّحَدِّي الأُسْبُوعِيُّ الثَّانِي',
-            goal: 'نُثْبِتُ إِتْقَانَ الأُسْبُوعِ ٢ لِفَتْحِ الأُسْبُوعِ ٣!',
+            title: 'التَّحَدِّي الأُسْبُوعِيُّ — مَرْحَلَةُ التَّوَسُّعِ',
+            goal: 'نُثْبِتُ إِتْقَانَ الأُسْبُوعِ الثَّانِي لِفَتْحِ مَرْحَلَةِ الإِتْقَانِ!',
             time: '١٥ دَقِيقَةً',
             isChallenge: true,
-            lesson: '<div class="grid-4"><div class="mini-card teal"><h4>الأَحَد</h4><p>المَدُودُ وَالتَّنْوِينُ</p></div><div class="mini-card amber"><h4>الإِثْنَيْن</h4><p>ة / ت / هـ وَالشَّدَّةُ</p></div><div class="mini-card sky"><h4>الثُّلَاثَاء</h4><p>الاِسْمِيَّةُ وَالفِعْلِيَّةُ</p></div><div class="mini-card coral"><h4>الأَرْبِعَاء</h4><p>المُتَرَادِفُ وَالجَمْعُ</p></div></div>',
+            lesson: '<div class="grid-4"><div class="mini-card teal"><h4>الأَحَد</h4><p>المَدُودُ وَالتَّنْوِينُ</p></div><div class="mini-card amber"><h4>الإِثْنَيْن</h4><p>الهَمْزَةُ وَالأَلِفُ اللَّيِّنَةُ</p></div><div class="mini-card sky"><h4>الثُّلَاثَاء</h4><p>أَزْمِنَةُ الفِعْلِ وَالأَرْكَانُ</p></div><div class="mini-card coral"><h4>الأَرْبِعَاء</h4><p>الجُمُوعُ وَالرَّبْطُ</p></div></div>',
             qs: [
-              { id: 'w2d4q1', type: 'mcq', p: 'أَيُّ كَلِمَةٍ تَحْتَوِي مَدًّا بِاليَاءِ؟', opts: ['نُورٌ', 'حَكِيمٌ', 'دَارٌ'], ans: 1, exp: 'الكَافُ مَكْسُورَةٌ وَبَعْدَهَا يَاءٌ سَاكِنَةٌ.' },
-              { id: 'w2d4q2', type: 'mcq', p: 'الكَلِمَةُ المَضْبُوطَةُ بِشَدَّةٍ هِيَ:', opts: ['سَيَّارَةٌ', 'سَمَكَةٌ', 'وَرَقٌ'], ans: 0, exp: 'اليَاءُ مُشَدَّدَةٌ فِي (سَيَّارَةٌ).' },
-              { id: 'w2d4q3', type: 'mcq', p: 'جُمْلَةُ (يَكْتُبُ سَمِيرٌ) هِيَ:', opts: ['فِعْلِيَّةٌ', 'اِسْمِيَّةٌ'], ans: 0, exp: 'تَبْدَأُ بِفِعْلٍ (يَكْتُبُ).' },
-              { id: 'w2d4q4', type: 'mcq', p: 'مُرَادِفُ كَلِمَةِ (بَدِيعٌ):', opts: ['جَمِيلٌ', 'قَبِيحٌ', 'سَهْلٌ'], ans: 0, exp: 'بَدِيعٌ تَعْنِي جَمِيلًا جِدًّا.' },
-              { id: 'w2d4q5', type: 'fill', p: 'نَقُولُ: مِيَاهٌ — آخِرُهَا (____).', opts: ['هَاءٌ (هـ)', 'تَاءٌ مَفْتُوحَةٌ (ت)'], ans: 0, exp: 'تُنْطَقُ هَاءً فِي الوَقْفِ وَالوَصْلِ.' }
+              { id: 'w2d4q1', type: 'mcq', p: 'أَيُّ كَلِمَةٍ تَحْتَوِي مَدًّا بِاليَاءِ؟', opts: ['نُورٌ', 'حَكِيمٌ', 'دَارٌ'], ans: 1, exp: 'الكَافُ مَكْسُورَةٌ وَبَعْدَهَا يَاءُ مَدٍّ.' },
+              { id: 'w2d4q2', type: 'mcq', p: 'فِعْلُ (مَشَى) مُضَارِعُهُ (يَمْشِي)، لِذَا يُكْتَبُ بِـ:', opts: ['أَلِفٍ مَقْصُورَةٍ (ى)', 'أَلِفٍ قَائِمَةٍ (ا)'], ans: 0, exp: 'الأَصْلُ يَاءٌ فَتُكْتَبُ (ى).' },
+              { id: 'w2d4q3', type: 'mcq', p: 'فِي جُمْلَةِ (يَكْتُبُ سَمِيرٌ الدَّرْسَ)، الفَاعِلُ هُوَ:', opts: ['سَمِيرٌ', 'الدَّرْسَ'], ans: 0, exp: 'سَمِيرٌ هُوَ مَنْ قَامَ بِالكِتَابَةِ.' },
+              { id: 'w2d4q4', type: 'mcq', p: 'جَمْعُ (طَالِبَةٌ) هُوَ:', opts: ['طَالِبَاتٌ', 'طُلَّابٌ'], ans: 0, exp: 'جَمْعُ مُؤَنَّثٍ سَالِمٌ بِزِيَادَةِ (ات).' },
+              { id: 'w2d4q5', type: 'fill', p: 'مَا أَجْمَلَ الرَّبِيعَ (____)', opts: ['!', '؟'], ans: 0, exp: 'نَضَعُ عَلَامَةَ التَّعَجُّبِ (!) فِي نِهَايَةِ أُسْلُوبِ التَّعَجُّبِ.' }
             ]
           },
           5: { isWeekend: true, kind: 'fri', title: 'لُغْزُ الجُمُعَةِ #٢', text: 'أَحْمِلُ السُّفُنَ الكَبِيرَةَ، وَلَا أَسْتَطِيعُ أَنْ أَحْمِلَ مِسْمَارًا صَغِيرًا!', answer: 'البَحْرُ! 🌊' },
-          6: { isWeekend: true, kind: 'sat', title: 'حِكْمَةُ السَّبْتِ #٢', text: '«العِلْمُ نُورٌ يُضِيءُ طَرِيقَ الإِنْسَانِ»', exp: 'المَعْنَى: كُلَّمَا تَعَلَّمْنَا أَكْثَرَ، اسْتَطَعْنَا أَنْ نَفْهَمَ العَالَمَ وَنُسَاعِدَ الآخَرِينَ.' }
+          6: { isWeekend: true, kind: 'sat', title: 'حِكْمَةُ السَّبْتِ #٢', text: '«العِلْمُ نُورٌ يُضِيءُ طَرِيقَ الإِنْسَانِ»', exp: 'المَعْنَى: كُلَّمَا تَعَلَّمْنَا أَكْثَرَ، فَهِمْنَا العَالَمَ وَسَاعَدْنَا الآخَرِينَ.' }
         },
 
         3: {
           0: {
-            title: 'الفِكْرَةُ الرَّئِيسَةُ وَالسَّبَبُ وَالحَقِيقَةُ',
-            goal: 'نَسْتَخْرِجُ الفِكْرَةَ الرَّئِيسَةَ وَنُمَيِّزُ الحَقِيقَةَ مِنَ الرَّأْيِ.',
+            title: 'الفِكْرَةُ الرَّئِيسَةُ وَالتَّمْيِيزُ بَيْنَ الحَقِيقَةِ وَالرَّأْيِ',
+            goal: 'نَسْتَخْلِجُ الفِكْرَةَ الرَّئِيسَةَ وَالفَرْعِيَّةَ وَنُفَرِّقُ بَيْنَ الحَقِيقَةِ وَالرَّأْيِ.',
             time: '١٤ دَقِيقَةً',
-            readText: 'شَجَرَةُ الزَّيْتُونِ دَائِمَةُ الخُضْرَةِ، وَتُعَمِّرُ سِنِينَ طَوِيلَةً. يَقْطِفُ الفَلَّاحُونَ ثِمَارَهَا فِي الخَرِيفِ لِأَنَّهَا نَضِجَتْ، وَيَصْنَعُونَ مِنْهَا زَيْتًا صِحِّيًّا. أَرَى أَنَّهَا أَجْمَلُ شَجَرَةٍ فِي البُسْتَانِ!',
-            lesson: '<div class="reading-box"><div class="reading-head"><span class="reading-title">«شَجَرَةُ الزَّيْتُونِ المُبَارَكَةِ»</span><button type="button" class="audio-btn listen" id="btnReadPassage">' + ICONS.speaker + '<span>اسْتَمِعْ إِلَى النَّصِّ</span></button></div><div id="passageAudioStatus"></div>شَجَرَةُ الزَّيْتُونِ دَائِمَةُ الخُضْرَةِ، وَتُعَمِّرُ سِنِينَ طَوِيلَةً. يَقْطِفُ الفَلَّاحُونَ ثِمَارَهَا فِي الخَرِيفِ لِأَنَّهَا نَضِجَتْ، وَيَصْنَعُونَ مِنْهَا زَيْتًا صِحِّيًّا. أَرَى أَنَّهَا أَجْمَلُ شَجَرَةٍ فِي البُسْتَانِ!</div><div class="grid-2" style="margin-top:10px;"><div class="mini-card teal"><h4>حَقِيقَةٌ</h4><p>شَجَرَةُ الزَّيْتُونِ دَائِمَةُ الخُضْرَةِ.</p></div><div class="mini-card amber"><h4>رَأْيٌ</h4><p>أَرَى أَنَّهَا أَجْمَلُ شَجَرَةٍ فِي البُسْتَانِ.</p></div></div>',
+            lesson: '<div class="reading-box"><div class="reading-title">«شَجَرَةُ الزَّيْتُونِ المُبَارَكَةِ»</div>شَجَرَةُ الزَّيْتُونِ دَائِمَةُ الخُضْرَةِ، وَتُعَمِّرُ سِنِينَ طَوِيلَةً. يَقْطِفُ الفَلَّاحُونَ ثِمَارَهَا فِي الخَرِيفِ لِأَنَّهَا نَضِجَتْ، وَيَصْنَعُونَ مِنْهَا زَيْتًا صِحِّيًّا. أَرَى أَنَّهَا أَجْمَلُ شَجَرَةٍ فِي البُسْتَانِ!</div><div class="grid-2" style="margin-top:10px;"><div class="mini-card teal"><h4>حَقِيقَةٌ</h4><p>شَجَرَةُ الزَّيْتُونِ دَائِمَةُ الخُضْرَةِ.</p></div><div class="mini-card amber"><h4>رَأْيٌ</h4><p>أَرَى أَنَّهَا أَجْمَلُ شَجَرَةٍ فِي البُسْتَانِ.</p></div></div>',
             qs: [
-              { id: 'w3d0q1', type: 'mcq', p: 'لِمَاذَا يَقْطِفُ الفَلَّاحُونَ الثِّمَارَ فِي الخَرِيفِ؟', opts: ['لِأَنَّهَا نَضِجَتْ', 'لِأَنَّ الطَّقْسَ بَارِدٌ'], ans: 0, exp: 'هٰذَا هُوَ السَّبَبُ المَذْكُورُ فِي النَّصِّ.' },
-              { id: 'w3d0q2', type: 'mcq', p: 'عِبَارَةُ (الزَّيْتُونُ أَلَذُّ ثَمَرَةٍ) هِيَ:', opts: ['حَقِيقَةٌ', 'رَأْيٌ'], ans: 1, exp: 'يَخْتَلِفُ الذَّوْقُ مِنْ شَخْصٍ لِآخَرَ.' },
-              { id: 'w3d0q3', type: 'fill', p: 'الفِكْرَةُ الرَّئِيسَةُ لِلنَّصِّ هِيَ (____).', opts: ['شَجَرَةُ الزَّيْتُونِ وَفَوَائِدُهَا', 'طُيُورُ البُسْتَانِ'], ans: 0, exp: 'كُلُّ الجُمَلِ تَتَحَدَّثُ عَنْ شَجَرَةِ الزَّيْتُونِ.' }
+              { id: 'w3d0q1', type: 'mcq', p: 'عِبَارَةُ (الزَّيْتُونُ أَجْمَلُ شَجَرَةٍ) هِيَ:', opts: ['حَقِيقَةٌ', 'رَأْيٌ'], ans: 1, exp: 'التَّفْضِيلُ الجَمَالِيُّ يَخْتَلِفُ مِنْ شَخْصٍ لِآخَرَ.' },
+              { id: 'w3d0q2', type: 'fill', p: 'الفِكْرَةُ الرَّئِيسَةُ لِلنَّصِّ هِيَ (____).', opts: ['شَجَرَةُ الزَّيْتُونِ وَفَوَائِدُهَا', 'طُيُورُ البُسْتَانِ'], ans: 0, exp: 'كُلُّ الجُمَلِ تَتَحَدَّثُ عَنْ شَجَرَةِ الزَّيْتُونِ.' },
+              { id: 'w3d0q3', type: 'mcq', p: 'مَتَى يَقْطِفُ الفَلَّاحُونَ ثِمَارَ الزَّيْتُونِ؟', opts: ['فِي الصَّيْفِ', 'فِي الخَرِيفِ'], ans: 1, exp: 'ذَكَرَ النَّصُّ أَنَّ القِطَافَ يَكُونُ فِي الخَرِيفِ.' }
             ]
           },
           1: {
-            title: 'هَمْزَتَا الوَصْلِ وَالقَطْعِ + عَلَامَاتُ التَّرْقِيمِ',
-            goal: 'نُمَيِّزُ (ا) الوَصْلِ مِن (أَ/إِ) القَطْعِ وَنَضَعُ عَلَامَاتِ التَّرْقِيمِ بِدِقَّةٍ.',
+            title: 'الهَمْزَةُ المُتَطَرِّفَةُ + حُرُوفٌ تُنْطَقُ وَلَا تُكْتَبُ + أَلِفُ التَّفْرِيقِ',
+            goal: 'نُتْقِنُ الهَمْزَةَ المُتَطَرِّفَةَ وَالكَلِمَاتِ المَشْهُورَةَ الَّتِي تَخْتَفِي فِيهَا الأَلِفُ كِتَابَةً.',
             time: '١٥ دَقِيقَةً',
-            lesson: '<div class="rw-grid"><div class="rw-item ok">✅ أَحْمَدُ، إِبْرَاهِيمُ (قَطْعٌ)</div><div class="rw-item ok">✅ اِبْتَسَمَ، اِسْمَعْ (وَصْلٌ)</div><div class="rw-item ok">✅ هَلْ قَرَأْتَ؟</div><div class="rw-item ok">✅ مَا أَجْمَلَ الرَّبِيعَ!</div></div>',
+            lesson: '<div class="grid-3"><div class="mini-card amber"><h4>الهَمْزَةُ المُتَطَرِّفَةُ</h4><p>قَبْلَهَا سَاكِنٌ: <strong>سَمَاءٌ، ضَوْءٌ</strong><br/>قَبْلَهَا مَكْسُورٌ: <strong>شَاطِئٌ</strong></p></div><div class="mini-card teal"><h4>تُنْطَقُ وَلَا تُكْتَبُ</h4><p><strong>هٰذَا، هٰذِهِ، لٰكِنَّ، ذٰلِكَ</strong></p></div><div class="mini-card sky"><h4>أَلِفُ التَّفْرِيقِ</h4><p>تَأْتِي بَعْدَ وَاوِ الجَمَاعَةِ: <strong>كَتَبُوا، لَعِبُوا</strong></p></div></div><div class="rw-grid"><div class="rw-item ok">✅ هٰذَا الكِتَابُ مُفِيدٌ</div><div class="rw-item bad">❌ هاذا الكِتَابُ مُفِيدٌ</div></div>',
             qs: [
-              { id: 'w3d1q1', type: 'fill', p: 'كَمْ كِتَابًا قَرَأْتَ هٰذَا الأُسْبُوعَ (____)', opts: ['؟', '.', '!'], ans: 0, exp: 'نَضَعُ (؟) فِي نِهَايَةِ السُّؤَالِ.' },
-              { id: 'w3d1q2', type: 'mcq', p: 'أَيُّ كَلِمَةٍ تَبْدَأُ بِهَمْزَةِ قَطْعٍ؟', opts: ['اِسْتَقْبَلَ', 'أُنْشُودَةٌ', 'اِنْطَلَقَ'], ans: 1, exp: 'تُكْتَبُ الهَمْزَةُ فَوْقَ الأَلِفِ وَتُنْطَقُ دَائِمًا.' }
+              { id: 'w3d1q1', type: 'mcq', p: 'أَيُّ كَلِمَةٍ كُتِبَتْ بِالشَّكْلِ الصَّحِيحِ؟', opts: ['لٰكِنَّ', 'لاكن', 'لآكن'], ans: 0, exp: 'فِي (لٰكِنَّ) تُنْطَقُ الأَلِفُ وَلَا تُكْتَبُ.' },
+              { id: 'w3d1q2', type: 'fill', p: 'الطُّلَّابُ (____) الدَّرْسَ بِفَرَحٍ.', opts: ['كَتَبُوا', 'كَتَبُو'], ans: 0, exp: 'نَضَعُ أَلِفَ التَّفْرِيقِ بَعْدَ وَاوِ الجَمَاعَةِ.' }
             ],
-            sort: { title: 'صَنِّفُوا الكَلِمَاتِ إِلَى وَصْلٍ وَقَطْعٍ:', buckets: [{ id: 'w', l: 'هَمْزَةُ وَصْلٍ (ا)' }, { id: 'q', l: 'هَمْزَةُ قَطْعٍ (أَ/إِ/أُ)' }], items: [{ w: 'اِبْتِسَامَةٌ', b: 'w' }, { w: 'اِسْتِقْبَالٌ', b: 'w' }, { w: 'اِبْنٌ', b: 'w' }, { w: 'إِجَازَةٌ', b: 'q' }, { w: 'أَصْدِقَاءُ', b: 'q' }, { w: 'أَسَدٌ', b: 'q' }] }
+            sort: { title: 'صَنِّفُوا الكَلِمَاتِ:', buckets: [{ id: 't', l: 'هَمْزَةٌ مُتَطَرِّفَةٌ' }, { id: 'h', l: 'تُنْطَقُ وَلَا تُكْتَبُ' }], items: [{ w: 'شَاطِئٌ', b: 't' }, { w: 'لُؤْلُؤٌ', b: 't' }, { w: 'سَمَاءٌ', b: 't' }, { w: 'هٰذَا', b: 'h' }, { w: 'ذٰلِكَ', b: 'h' }, { w: 'لٰكِنَّ', b: 'h' }] }
           },
           2: {
-            title: 'حُرُوفُ الجَرِّ وَأَدَوَاتُ الاِسْتِفْهَامِ',
-            goal: 'نَخْتَارُ حَرْفَ الجَرِّ وَأَدَاةَ الاِسْتِفْهَامِ المُنَاسِبَتَيْنِ لِلسِّيَاقِ.',
+            title: 'الجَارُّ وَالمَجْرُورُ + النَّعْتُ + المُضَافُ إِلَيْهِ + النَّفْيُ وَالاِسْتِفْهَامُ',
+            goal: 'نُوَظِّفُ تَرَاكِيبَ الجُمْلَةِ وَأَدَوَاتِ النَّفْيِ وَالاِسْتِفْهَامِ بِدِقَّةٍ.',
             time: '١٤ دَقِيقَةً',
-            lesson: '<div class="grid-2"><div class="mini-card sky"><h4>حُرُوفُ الجَرِّ</h4><p>مِنْ، إِلَى، عَنْ، عَلَى، فِي، بِـ، كَـ، لِـ — وَيَأْتِي بَعْدَهَا <strong>اِسْمٌ مَجْرُورٌ</strong>.</p></div><div class="mini-card amber"><h4>أَدَوَاتُ الاِسْتِفْهَامِ</h4><p>مَنْ (عَاقِلٌ)، مَا (غَيْرُ عَاقِلٍ)، أَيْنَ (مَكَانٌ)، مَتَى (زَمَانٌ)، كَيْفَ (حَالٌ)، لِمَاذَا (سَبَبٌ).</p></div></div>',
+            lesson: '<div class="grid-2"><div class="mini-card sky"><h4>الجَارُّ وَالمَجْرُورُ وَالنَّعْتُ</h4><p>قَرَأْتُ <strong>فِي</strong> المَكْتَبَةِ قِصَّةً <strong>شَيِّقَةً</strong>.</p></div><div class="mini-card amber"><h4>النَّفْيُ وَالاِسْتِفْهَامُ</h4><p>نَفْيٌ: <strong>لَا، لَمْ، لَنْ</strong> • اسْتِفْهَامٌ: <strong>أَيْنَ، مَتَى، كَيْفَ</strong></p></div></div>',
             qs: [
-              { id: 'w3d2q1', type: 'fill', p: '(____) تَسْكُنُ يَا صَدِيقِي؟', opts: ['أَيْنَ', 'مَتَى', 'مَنْ'], ans: 0, exp: '(أَيْنَ) نَسْأَلُ بِهَا عَنِ المَكَانِ.' },
-              { id: 'w3d2q2', type: 'mcq', p: 'فِي جُمْلَةِ (ذَهَبْتُ إِلَى المَكْتَبَةِ)، كَلِمَةُ (المَكْتَبَةِ) هِيَ:', opts: ['اِسْمٌ مَجْرُورٌ', 'فِعْلٌ'], ans: 0, exp: 'لِأَنَّهَا جَاءَتْ بَعْدَ حَرْفِ الجَرِّ (إِلَى).' }
+              { id: 'w3d2q1', type: 'fill', p: '(____) تُحَافِظُونَ عَلَى نَظَافَةِ المَدْرَسَةِ؟', opts: ['كَيْفَ', 'لَمْ'], ans: 0, exp: '(كَيْفَ) أَدَاةُ اسْتِفْهَامٍ عَنِ الطَّرِيقَةِ وَالحَالِ.' },
+              { id: 'w3d2q2', type: 'mcq', p: 'فِي جُمْلَةِ (قَرَأْتُ كِتَابًا مُفِيدًا)، النَّعْتُ هُوَ:', opts: ['كِتَابًا', 'مُفِيدًا'], ans: 1, exp: '(مُفِيدًا) تَصِفُ الكِتَابَ.' }
             ],
-            sort: { title: 'صَنِّفُوا الأَدَوَاتِ:', buckets: [{ id: 'j', l: 'حُرُوفُ جَرٍّ' }, { id: 's', l: 'أَدَوَاتُ اِسْتِفْهَامٍ' }], items: [{ w: 'عَنْ', b: 'j' }, { w: 'إِلَى', b: 'j' }, { w: 'عَلَى', b: 'j' }, { w: 'لِمَاذَا', b: 's' }, { w: 'مَتَى', b: 's' }, { w: 'كَيْفَ', b: 's' }] }
+            sort: { title: 'صَنِّفُوا الأَدَوَاتِ:', buckets: [{ id: 'j', l: 'حُرُوفُ جَرٍّ' }, { id: 'n', l: 'أَدَوَاتُ نَفْيٍ' }, { id: 's', l: 'اسْتِفْهَامٌ' }], items: [{ w: 'عَنْ', b: 'j' }, { w: 'إِلَى', b: 'j' }, { w: 'لَمْ', b: 'n' }, { w: 'لَنْ', b: 'n' }, { w: 'مَتَى', b: 's' }, { w: 'أَيْنَ', b: 's' }] }
           },
           3: {
-            title: 'عَائِلَةُ الكَلِمَةِ وَالتَّعْبِيرُ عَنِ النَّظَافَةِ',
-            goal: 'نَشْتَقُّ كَلِمَاتٍ مِنْ أَصْلٍ وَاحِدٍ وَنَبْنِي فِقْرَةً مِنْ ٣ جُمَلٍ.',
+            title: 'الجَذْرُ وَعَائِلَةُ الكَلِمَةِ + التَّشْبِيهُ + فِقْرَةٌ تَعْلِيلِيَّةٌ',
+            goal: 'نَشْتَقُّ الكَلِمَاتِ مِنَ الجَذْرِ وَنَسْتَخْدِمُ التَّشْبِيهَ البَسِيطَ وَأُسْلُوبَ التَّعْلِيلِ.',
             time: '١٣ دَقِيقَةً',
-            lesson: '<div class="mini-card teal"><h4>عَائِلَةُ كَلِمَةِ (كَتَبَ)</h4><p><strong>كَاتِبٌ • كِتَابٌ • مَكْتَبٌ • مَكْتَبَةٌ • كِتَابَةٌ</strong></p></div><div class="reading-box"><div class="reading-title">فِقْرَةٌ عَنِ النَّظَافَةِ</div>أَغْسِلُ يَدَيَّ بِالمَاءِ وَالصَّابُونِ قَبْلَ الطَّعَامِ. أُحَافِظُ عَلَى نَظَافَةِ صَفِّي وَسَاحَةِ المَدْرَسَةِ. النَّظَافَةُ تَحْمِي صِحَّتَنَا وَتَجْعَلُ مَدْرَسَتَنَا جَمِيلَةً.</div>',
+            lesson: '<div class="grid-2"><div class="mini-card teal"><h4>عَائِلَةُ (كَتَبَ)</h4><p>كَاتِبٌ • كِتَابٌ • مَكْتَبٌ • مَكْتَبَةٌ • كِتَابَةٌ</p></div><div class="mini-card coral"><h4>التَّشْبِيهُ البَسِيطُ</h4><p><strong>القَلَمُ كَالمِفْتَاحِ</strong> يَفْتَحُ لَنَا أَبْوَابَ المَعْرِفَةِ.</p></div></div>',
             qs: [
-              { id: 'w3d3q1', type: 'mcq', p: 'أَيُّ كَلِمَةٍ تَنْتَمِي لِعَائِلَةِ (لَعِبَ)؟', opts: ['مَلْعَبٌ', 'مَطْبَخٌ', 'مَدْرَسَةٌ'], ans: 0, exp: '(مَلْعَبٌ) مِنْ نَفْسِ حُرُوفِ (لَعِبَ).' },
-              { id: 'w3d3q2', type: 'fill', p: 'كَلِمَةُ (مُعَلِّمٌ) تَنْتَمِي لِعَائِلَةِ الفِعْلِ (____).', opts: ['عَلِمَ', 'زَرَعَ'], ans: 0, exp: 'حُرُوفُهَا الأَصْلِيَّةُ (ع - ل - م).' },
-              { id: 'w3d3q3', type: 'mcq', p: 'اخْتَارُوا الجُمْلَةَ الأَفْضَلَ لِخِتَامِ فِقْرَةِ النَّظَافَةِ:', opts: ['لِذٰلِكَ أَتَعَاوَنُ مَعَ زُمَلَائِي لِإِبْقَاءِ مَدْرَسَتِنَا نَظِيفَةً.', 'لَا أُحِبُّ تَرْتِيبَ المَقْعَدِ.'], ans: 0, exp: 'خَاتِمَةٌ إِيجَابِيَّةٌ مُتَرَابِطَةٌ مَعَ الفِقْرَةِ.' }
+              { id: 'w3d3q1', type: 'mcq', p: 'أَيُّ كَلِمَةٍ تَنْتَمِي لِجَذْرِ (سَبَحَ)؟', opts: ['مَسْبَحٌ', 'مِفْتَاحٌ', 'مَدْرَسَةٌ'], ans: 0, exp: 'تَشْتَرِكُ فِي الحُرُوفِ الأَصْلِيَّةِ (س - ب - ح).' },
+              { id: 'w3d3q2', type: 'fill', p: 'أَحْبَبْتُ القِرَاءَةَ (____) تَزِيدُ مَعْرِفَتِي.', opts: ['لِأَنَّهَا', 'لٰكِنَّ'], ans: 0, exp: '(لِأَنَّهَا) أَدَاةُ تَعْلِيلٍ تُبَيِّنُ السَّبَبَ.' },
+              { id: 'w3d3q3', type: 'mcq', p: 'فِي جُمْلَةِ (الطِّفْلُ كَالزَّهْرَةِ)، أَدَاةُ التَّشْبِيهِ هِيَ:', opts: ['الكَافُ (كـ)', 'الطِّفْلُ'], ans: 0, exp: 'الكَافُ تُسْتَخْدَمُ لِلتَّشْبِيهِ.' }
             ]
           },
           4: {
-            title: 'التَّحَدِّي الأُسْبُوعِيُّ الثَّالِثُ',
-            goal: 'نُثْبِتُ إِتْقَانَ الأُسْبُوعِ ٣ لِفَتْحِ المَرْحَلَةِ النِّهَائِيَّةِ!',
+            title: 'التَّحَدِّي الأُسْبُوعِيُّ — مَرْحَلَةُ الإِتْقَانِ',
+            goal: 'نُثْبِتُ إِتْقَانَ الأُسْبُوعِ الثَّالِثِ لِفَتْحِ مَرْحَلَةِ التَّمَيُّزِ!',
             time: '١٥ دَقِيقَةً',
             isChallenge: true,
-            lesson: '<div class="grid-4"><div class="mini-card teal"><h4>الأَحَد</h4><p>الفِكْرَةُ وَالحَقِيقَةُ</p></div><div class="mini-card amber"><h4>الإِثْنَيْن</h4><p>الوَصْلُ وَالقَطْعُ</p></div><div class="mini-card sky"><h4>الثُّلَاثَاء</h4><p>الجَرُّ وَالاِسْتِفْهَامُ</p></div><div class="mini-card coral"><h4>الأَرْبِعَاء</h4><p>عَائِلَةُ الكَلِمَةِ</p></div></div>',
+            lesson: '<div class="grid-4"><div class="mini-card teal"><h4>الأَحَد</h4><p>الفِكْرَةُ وَالحَقِيقَةُ</p></div><div class="mini-card amber"><h4>الإِثْنَيْن</h4><p>المُتَطَرِّفَةُ وَالتَّفْرِيقُ</p></div><div class="mini-card sky"><h4>الثُّلَاثَاء</h4><p>الجَرُّ وَالنَّعْتُ وَالنَّفْيُ</p></div><div class="mini-card coral"><h4>الأَرْبِعَاء</h4><p>الجَذْرُ وَالتَّشْبِيهُ</p></div></div>',
             qs: [
-              { id: 'w3d4q1', type: 'mcq', p: 'أَيُّ جُمْلَةٍ هِيَ حَقِيقَةٌ عِلْمِيَّةٌ؟', opts: ['الشَّمْسُ تُشْرِقُ صَبَاحًا.', 'اللَّوْنُ الأَزْرَقُ أَجْمَلُ لَوْنٍ.'], ans: 0, exp: 'شُرُوقُ الشَّمْسِ حَقِيقَةٌ ثَابِتَةٌ.' },
-              { id: 'w3d4q2', type: 'mcq', p: 'أَيُّ كَلِمَةٍ تَبْدَأُ بِهَمْزَةِ وَصْلٍ؟', opts: ['إِبْرَاهِيمُ', 'اِسْمُ', 'أُمٌّ'], ans: 1, exp: 'كَلِمَةُ (اِسْمُ) هَمْزَتُهَا وَصْلٌ.' },
+              { id: 'w3d4q1', type: 'mcq', p: 'أَيُّ جُمْلَةٍ حَقِيقَةٌ ثَابِتَةٌ؟', opts: ['الشَّمْسُ تُشْرِقُ صَبَاحًا.', 'اللَّوْنُ الأَزْرَقُ أَجْمَلُ لَوْنٍ.'], ans: 0, exp: 'شُرُوقُ الشَّمْسِ حَقِيقَةٌ عِلْمِيَّةٌ.' },
+              { id: 'w3d4q2', type: 'mcq', p: 'الكَلِمَةُ الصَّحِيحَةُ هِيَ:', opts: ['ذٰلِكَ', 'ذالك'], ans: 0, exp: 'تُنْطَقُ الأَلِفُ وَلَا تُكْتَبُ فِي (ذٰلِكَ).' },
               { id: 'w3d4q3', type: 'fill', p: 'أَلْعَبُ (____) الحَدِيقَةِ بِفَرَحٍ.', opts: ['فِي', 'مَتَى'], ans: 0, exp: '(فِي) حَرْفُ جَرٍّ مُنَاسِبٌ.' },
-              { id: 'w3d4q4', type: 'mcq', p: 'أَيُّ كَلِمَةٍ مِنْ عَائِلَةِ (سَبَحَ)؟', opts: ['مَسْبَحٌ', 'مِفْتَاحٌ', 'مَرْكَبٌ'], ans: 0, exp: '(مَسْبَحٌ) تَحْمِلُ حُرُوفَ (س - ب - ح).' },
-              { id: 'w3d4q5', type: 'fill', p: '(____) جَاءَ مَعَكَ إِلَى الحَفْلِ؟', opts: ['مَنْ', 'أَيْنَ'], ans: 0, exp: 'نَسْأَلُ عَنِ الشَّخْصِ العَاقِلِ بِـ (مَنْ).' }
+              { id: 'w3d4q4', type: 'mcq', p: 'أَيُّ كَلِمَةٍ مِنْ عَائِلَةِ (عَلِمَ)؟', opts: ['مُعَلِّمٌ', 'مَطْبَخٌ'], ans: 0, exp: 'تَحْمِلُ الجَذْرَ (ع - ل - م).' },
+              { id: 'w3d4q5', type: 'fill', p: 'النُّجُومُ (____) فِي السَّمَاءِ.', opts: ['لَامِعَةٌ', 'لَامِعٍ'], ans: 0, exp: 'النَّعْتُ وَالخَبَرُ يُطَابِقَانِ المَعْنَى.' }
             ]
           },
           5: { isWeekend: true, kind: 'fri', title: 'لُغْزُ الجُمُعَةِ #٣', text: 'أَنَا صَدِيقٌ صَامِتٌ، أُخْبِرُكُمْ بِأَجْمَلِ القِصَصِ وَالمَعْلُومَاتِ، وَلَا أَنْطِقُ بِحَرْفٍ!', answer: 'الكِتَابُ! 📚' },
-          6: { isWeekend: true, kind: 'sat', title: 'مَثَلُ السَّبْتِ #٣', text: '«لَا تُؤَجِّلْ عَمَلَ اليَوْمِ إِلَى الغَدِ»', exp: 'كَلِّفْ نَفْسَكَ بِإِنْهَاءِ وَاجِبِكَ اليَوْمَ، حَتَّى تَرْتَاحَ غَدًا وَتَلْعَبَ بِفَرَحٍ!' }
+          6: { isWeekend: true, kind: 'sat', title: 'مَثَلُ السَّبْتِ #٣', text: '«لَا تُؤَجِّلْ عَمَلَ اليَوْمِ إِلَى الغَدِ»', exp: 'المَعْنَى: إِنْجَازُ العَمَلِ فِي وَقْتِهِ يَمْنَحُ الرَّاحَةَ وَالنَّجَاحَ.' }
         },
 
         4: {
           0: {
-            title: 'مَعْنَى الكَلِمَةِ مِنَ السِّيَاقِ وَتَرْتِيبُ الأَحْدَاثِ',
-            goal: 'نَفْهَمُ الكَلِمَاتِ الجَدِيدَةَ مِنَ الجُمْلَةِ وَنَسْتَخْرِجُ العِبْرَةَ.',
+            title: 'دَلَالَةُ الأَلْفَاظِ مِنَ السِّيَاقِ وَتَلْخِيصُ العِبْرَةِ',
+            goal: 'نَسْتَنْتِجُ مَعْنَى الكَلِمَاتِ الجَدِيدَةِ مِنَ السِّيَاقِ وَنُلَخِّصُ العِبْرَةَ.',
             time: '١٥ دَقِيقَةً',
-            readText: 'وَجَدَ عُمَرُ عُصْفُورًا صَغِيرًا قَدْ وَهَنَ جَنَاحُهُ. حَمَلَهُ بِرِفْقٍ إِلَى بَيْتِهِ، وَقَدَّمَ لَهُ المَاءَ وَالحَبَّ حَتَّى شُفِيَ، ثُمَّ أَطْلَقَهُ يَطِيرُ بِسَعَادَةٍ فِي السَّمَاءِ.',
-            lesson: '<div class="reading-box"><div class="reading-head"><span class="reading-title">«عُمَرُ وَالعُصْفُورُ الجَرِيحُ»</span><button type="button" class="audio-btn listen" id="btnReadPassage">' + ICONS.speaker + '<span>اسْتَمِعْ إِلَى النَّصِّ</span></button></div><div id="passageAudioStatus"></div>وَجَدَ عُمَرُ عُصْفُورًا صَغِيرًا قَدْ <strong>وَهَنَ</strong> جَنَاحُهُ. حَمَلَهُ بِرِفْقٍ إِلَى بَيْتِهِ، وَقَدَّمَ لَهُ المَاءَ وَالحَبَّ حَتَّى <strong>شُفِيَ</strong>، ثُمَّ أَطْلَقَهُ يَطِيرُ بِسَعَادَةٍ فِي السَّمَاءِ.</div>',
+            lesson: '<div class="reading-box"><div class="reading-title">«عُمَرُ وَالعُصْفُورُ الجَرِيحُ»</div>وَجَدَ عُمَرُ عُصْفُورًا صَغِيرًا قَدْ <strong>وَهَنَ</strong> جَنَاحُهُ. حَمَلَهُ بِرِفْقٍ إِلَى بَيْتِهِ، وَقَدَّمَ لَهُ المَاءَ وَالحَبَّ حَتَّى شُفِيَ، ثُمَّ أَطْلَقَهُ يَطِيرُ بِسَعَادَةٍ فِي السَّمَاءِ.</div>',
             qs: [
-              { id: 'w4d0q1', type: 'mcq', p: 'مَا مَعْنَى كَلِمَةِ (وَهَنَ) فِي القِصَّةِ؟', opts: ['قَوِيَ', 'ضَعُفَ', 'طَارَ'], ans: 1, exp: 'السِّيَاقُ (جَرِيحٌ / قَدَّمَ لَهُ المَاءَ) يَدُلُّ أَنَّ وَهَنَ = ضَعُفَ.' },
-              { id: 'w4d0q2', type: 'mcq', p: 'مَا الحَدَثُ الأَخِيرُ فِي القِصَّةِ؟', opts: ['أَطْلَقَ العُصْفُورَ فِي السَّمَاءِ', 'وَجَدَ العُصْفُورَ'], ans: 0, exp: 'أَطْلَقَهُ بَعْدَ أَنْ شُفِيَ.' },
-              { id: 'w4d0q3', type: 'fill', p: 'العِبْرَةُ مِنَ القِصَّةِ هِيَ (____) بِالحَيَوَانَاتِ.', opts: ['الرِّفْقُ', 'القَسْوَةُ'], ans: 0, exp: 'عُمَرُ عَالَجَ العُصْفُورَ بِرِفْقٍ.' }
+              { id: 'w4d0q1', type: 'mcq', p: 'مَا مَعْنَى كَلِمَةِ (وَهَنَ) فِي القِصَّةِ؟', opts: ['قَوِيَ', 'ضَعُفَ', 'طَارَ'], ans: 1, exp: 'السِّيَاقُ يَدُلُّ عَلَى أَنَّ وَهَنَ تَعْنِي ضَعُفَ.' },
+              { id: 'w4d0q2', type: 'mcq', p: 'مَا الحَدَثُ الأَخِيرُ فِي القِصَّةِ؟', opts: ['أَطْلَقَ العُصْفُورَ فِي السَّمَاءِ', 'وَجَدَ العُصْفُورَ'], ans: 0, exp: 'أَطْلَقَهُ بَعْدَ أَنْ تَعَافَى.' },
+              { id: 'w4d0q3', type: 'fill', p: 'العِبْرَةُ مِنَ القِصَّةِ هِيَ (____) بِالحَيَوَانَاتِ.', opts: ['الرِّفْقُ', 'القَسْوَةُ'], ans: 0, exp: 'تَعَامَلَ عُمَرُ مَعَ العُصْفُورِ بِرَحْمَةٍ.' }
             ]
           },
           1: {
-            title: 'الهَمْزَةُ المُتَوَسِّطَةُ وَالمُتَطَرِّفَةُ وَالأَلِفُ اللَّيِّنَةُ',
-            goal: 'نَصِيدُ الأَخْطَاءَ الإِمْلَائِيَّةَ فِي الهَمَزَاتِ وَالأَلِفِ اللَّيِّنَةِ.',
+            title: 'صَائِدُ الأَخْطَاءِ الإِمْلَائِيَّةِ وَالتَّنْصِيصُ وَالنُّقْطَتَانِ',
+            goal: 'نُصَحِّحُ الهَمَزَاتِ وَالتَّاءَ وَاللَّامَ وَنَسْتَخْدِمُ النُّقْطَتَيْنِ وَالتَّنْصِيصَ.',
             time: '١٥ دَقِيقَةً',
-            lesson: '<div class="grid-3"><div class="mini-card amber"><h4>مُتَوَسِّطَةٌ</h4><p>سَأَلَ • بِئْرٌ • مُؤْمِنٌ</p></div><div class="mini-card sky"><h4>مُتَطَرِّفَةٌ</h4><p>سَمَاءٌ • شَاطِئٌ • لُؤْلُؤٌ</p></div><div class="mini-card teal"><h4>أَلِفٌ لَيِّنَةٌ</h4><p>دَعَا (يَدْعُو) • رَمَى (يَرْمِي)</p></div></div><div class="rw-grid"><div class="rw-item ok">✅ شَاطِئٌ جَمِيلٌ</div><div class="rw-item bad">❌ شَاطِءٌ جَمِيلٌ</div></div>',
+            lesson: '<div class="rw-grid"><div class="rw-item ok">✅ قَالَ المُعَلِّمُ: «العِلْمُ نُورٌ.»</div><div class="rw-item bad">❌ قَالَ المُعَلِّمُ العلم نور</div><div class="rw-item ok">✅ شَاطِئٌ جَمِيلٌ</div><div class="rw-item bad">❌ شَاطِءٌ جَمِيلٌ</div></div>',
             qs: [
-              { id: 'w4d1q1', type: 'mcq', p: 'أَيُّ كَلِمَةٍ كُتِبَتْ هَمْزَتُهَا بِشَكْلٍ صَحِيحٍ؟', opts: ['بِئْرٌ', 'بَأْرٌ', 'بُؤْرٌ'], ans: 0, exp: 'الكَسْرَةُ أَقْوَى الحَرَكَاتِ فَتُكْتَبُ عَلَى نَبْرَةٍ.' },
-              { id: 'w4d1q2', type: 'fill', p: 'كَلِمَةُ (دَعَا) تَنْتَهِي بِأَلِفٍ (____) لِأَنَّ مُضَارِعَهَا يَدْعُو.', opts: ['قَائِمَةٍ (ا)', 'مَقْصُورَةٍ (ى)'], ans: 0, exp: 'الأَلِفُ الَّتِي أَصْلُهَا وَاوٌ تُكْتَبُ قَائِمَةً (ا).' }
+              { id: 'w4d1q1', type: 'mcq', p: 'أَيُّ جُمْلَةٍ كُتِبَتْ بِدِقَّةٍ إِمْلَائِيَّةٍ وَتَرْقِيمِيَّةٍ؟', opts: ['قَالَتْ أُمِّي: «اجْتَهِدُوا.»', 'قالت أمي أجتهدوا'], ans: 0, exp: 'تَتَضَمَّنُ النُّقْطَتَيْنِ وَالتَّنْصِيصَ وَالهَمْزَةَ الصَّحِيحَةَ.' },
+              { id: 'w4d1q2', type: 'fill', p: 'بَعْدَ فِعْلِ القَوْلِ (قَالَ) نَضَعُ (____).', opts: ['نُقْطَتَيْنِ (:)', 'عَلَامَةَ سُؤَالٍ (؟)'], ans: 0, exp: 'تُوضَعُ النُّقْطَتَانِ قَبْلَ الكَلَامِ المَقُولِ.' }
             ],
-            sort: { title: 'صَنِّفُوا الكَلِمَاتِ:', buckets: [{ id: 'm', l: 'هَمْزَةٌ مُتَوَسِّطَةٌ' }, { id: 't', l: 'هَمْزَةٌ مُتَطَرِّفَةٌ' }], items: [{ w: 'سَأَلَ', b: 'm' }, { w: 'مُؤْمِنٌ', b: 'm' }, { w: 'فَأْسٌ', b: 'm' }, { w: 'سَمَاءٌ', b: 't' }, { w: 'لُؤْلُؤٌ', b: 't' }, { w: 'شَاطِئٌ', b: 't' }] }
+            sort: { title: 'صَنِّفُوا الكَلِمَاتِ:', buckets: [{ id: 'ok', l: 'كِتَابَةٌ صَحِيحَةٌ' }, { id: 'bad', l: 'كِتَابَةٌ خَاطِئَةٌ' }], items: [{ w: 'شَاطِئٌ', b: 'ok' }, { w: 'هٰذِهِ', b: 'ok' }, { w: 'مَدْرَسَةٌ', b: 'ok' }, { w: 'شَاطِءٌ', b: 'bad' }, { w: 'هاذه', b: 'bad' }, { w: 'مدرستٌ', b: 'bad' }] }
           },
           2: {
-            title: 'أَسْمَاءُ الإِشَارَةِ + الضَّمَائِرُ + المَوْصُولَةُ',
-            goal: 'نَسْتَخْدِمُ هٰذَا/هٰذِهِ وَأَنَا/نَحْنُ وَالَّذِي/الَّتِي بِإِتْقَانٍ.',
+            title: 'الضَّمَائِرُ وَأَسْمَاءُ الإِشَارَةِ وَالمَوْصُولَةُ + كَانَ وَإِنَّ',
+            goal: 'نُوَظِّفُ الأَدَوَاتِ النَّحْوِيَّةَ وَنَتَعَرَّفُ مَدْخَلًا مُبَسَّطًا لِـ (كَانَ) وَ(إِنَّ).',
             time: '١٥ دَقِيقَةً',
-            lesson: '<div class="grid-3"><div class="mini-card sky"><h4>الإِشَارَةُ</h4><p>هٰذَا، هٰذِهِ، هٰذَانِ، هَاتَانِ، هٰؤُلَاءِ</p></div><div class="mini-card teal"><h4>الضَّمَائِرُ</h4><p>أَنَا، نَحْنُ، أَنْتَ، أَنْتِ، هُوَ، هِيَ</p></div><div class="mini-card indigo"><h4>المَوْصُولَةُ</h4><p>الَّذِي، الَّتِي، الَّذِينَ</p></div></div>',
+            lesson: '<div class="grid-3"><div class="mini-card sky"><h4>الإِشَارَةُ</h4><p>هٰذَا، هٰذِهِ، هٰذَانِ، هٰؤُلَاءِ</p></div><div class="mini-card teal"><h4>الضَّمَائِرُ وَالمَوْصُولَةُ</h4><p>أَنَا، نَحْنُ، هُوَ • الَّذِي، الَّتِي</p></div><div class="mini-card indigo"><h4>كَانَ وَإِنَّ</h4><p><strong>كَانَ الجَوُّ مُعْتَدِلًا</strong><br/><strong>إِنَّ العِلْمَ نَافِعٌ</strong></p></div></div>',
             qs: [
               { id: 'w4d2q1', type: 'fill', p: '(____) هُمْ أَبْطَالُ القِرَاءَةِ.', opts: ['هٰؤُلَاءِ', 'هٰذَا'], ans: 0, exp: '(هٰؤُلَاءِ) لِجَمْعِ العَاقِلِ.' },
               { id: 'w4d2q2', type: 'fill', p: 'الطَّالِبَةُ (____) نَجَحَتْ مُجْتَهِدَةٌ.', opts: ['الَّتِي', 'الَّذِي'], ans: 0, exp: '(الَّتِي) لِلْمُفْرَدَةِ المُؤَنَّثَةِ.' }
@@ -1557,33 +1110,33 @@
             sort: { title: 'صَنِّفُوا الكَلِمَاتِ:', buckets: [{ id: 'ish', l: 'إِشَارَةٌ' }, { id: 'dm', l: 'ضَمَائِرُ' }, { id: 'mw', l: 'مَوْصُولَةٌ' }], items: [{ w: 'هٰذَانِ', b: 'ish' }, { w: 'هَاتَانِ', b: 'ish' }, { w: 'نَحْنُ', b: 'dm' }, { w: 'أَنْتِ', b: 'dm' }, { w: 'الَّذِي', b: 'mw' }, { w: 'الَّذِينَ', b: 'mw' }] }
           },
           3: {
-            title: 'الصِّفَةُ (النَّعْتُ) وَبِنَاءُ قِصَّةٍ قَصِيرَةٍ',
-            goal: 'نُغْنِي جُمَلَنَا بِالصِّفَاتِ وَنُكَوِّنُ قِصَّةً (مُقَدِّمَةً، حَدَثًا، خَاتِمَةً).',
+            title: 'الفُرُوقُ الدَّلَالِيَّةُ وَبِنَاءُ نَصٍّ مُتَكَامِلٍ',
+            goal: 'نُفَرِّقُ بَيْنَ مَعَانِي الأَلْفَاظِ الدَّقِيقَةِ وَنَبْنِي نَصًّا مِنْ مُقَدِّمَةٍ وَعَرْضٍ وَخَاتِمَةٍ.',
             time: '١٤ دَقِيقَةً',
-            lesson: '<div class="reading-box"><div class="reading-title">«التَّعَاوُنُ فِي المَدْرَسَةِ»</div><strong>مُقَدِّمَةٌ:</strong> فِي صَبَاحٍ <u>مُشْرِقٍ</u>، قَرَّرَ طُلَّابُ الصَّفِّ تَنْظِيفَ الحَدِيقَةِ.<br/><strong>حَدَثٌ:</strong> تَعَاوَنَ الجَمِيعُ بِهِمَّةٍ <u>عَالِيَةٍ</u> لِجَمْعِ الأَوْرَاقِ وَسَقْيِ الأَزْهَارِ.<br/><strong>خَاتِمَةٌ:</strong> أَصْبَحَتِ الحَدِيقَةُ <u>جَمِيلَةً</u> وَفَرِحَ الجَمِيعُ بِإِنْجَازِهِمْ!</div>',
+            lesson: '<div class="reading-box"><div class="reading-title">«التَّعَاوُنُ يُثْمِرُ النَّجَاحَ»</div><strong>مُقَدِّمَةٌ:</strong> فِي صَبَاحٍ مُشْرِقٍ، اجْتَمَعَ الفَرِيقُ لِتَنْسِيقِ الحَدِيقَةِ.<br/><strong>عَرْضٌ:</strong> بَدَأَ الجَمِيعُ بِهِمَّةٍ؛ <strong>فَمِنْهُمْ</strong> مَنْ غَرَسَ الشَّتْلَاتِ، <strong>وَمِنْهُمْ</strong> مَنْ سَقَى الأَزْهَارَ.<br/><strong>خَاتِمَةٌ:</strong> <strong>وَهٰكَذَا</strong> أَصْبَحَتِ الحَدِيقَةُ زَاهِيَةً بِفَضْلِ التَّعَاوُنِ.</div>',
             qs: [
-              { id: 'w4d3q1', type: 'mcq', p: 'فِي جُمْلَةِ (قَرَأْتُ كِتَابًا مُفِيدًا)، الصِّفَةُ هِيَ:', opts: ['كِتَابًا', 'مُفِيدًا'], ans: 1, exp: '(مُفِيدًا) تَصِفُ الكِتَابَ.' },
-              { id: 'w4d3q2', type: 'fill', p: 'اشْتَرَيْتُ وَرْدَةً (____).', opts: ['حَمْرَاءَ', 'سَرِيعًا'], ans: 0, exp: 'الصِّفَةُ المُنَاسِبَةُ لِلْوَرْدَةِ (حَمْرَاءَ).' },
-              { id: 'w4d3q3', type: 'mcq', p: 'مِنْ أَجْزَاءِ القِصَّةِ القَصِيرَةِ:', opts: ['مُقَدِّمَةٌ وَحَدَثٌ وَخَاتِمَةٌ', 'أَرْقَامٌ فَقَطْ'], ans: 0, exp: 'هٰذَا هُوَ البِنَاءُ السَّلِيمُ لِلْقِصَّةِ.' }
+              { id: 'w4d3q1', type: 'mcq', p: 'أَدَاةُ الرَّبْطِ المُنَاسِبَةُ لِخَتْمِ النَّصِّ هِيَ:', opts: ['وَهٰكَذَا', 'قَبْلَ أَنْ'], ans: 0, exp: '(وَهٰكَذَا) تُلَخِّصُ النَّتِيجَةَ فِي الخَاتِمَةِ.' },
+              { id: 'w4d3q2', type: 'fill', p: 'يَتَكَوَّنُ النَّصُّ المُتَكَامِلُ مِنْ مُقَدِّمَةٍ وَ(____) وَخَاتِمَةٍ.', opts: ['عَرْضٍ', 'قَائِمَةِ أَرْقَامٍ'], ans: 0, exp: 'هٰذَا هُوَ التَّنْظِيمُ المَنْطِقِيُّ لِلنَّصِّ.' },
+              { id: 'w4d3q3', type: 'mcq', p: 'مَعْنَى كَلِمَةِ (زَاهِيَةً) فِي النَّصِّ:', opts: ['مُشْرِقَةٌ وَجَمِيلَةٌ', 'ذَابِلَةٌ'], ans: 0, exp: 'السِّيَاقُ يَدُلُّ عَلَى الجَمَالِ وَالإِشْرَاقِ.' }
             ]
           },
           4: {
-            title: 'التَّحَدِّي الشَّهْرِيُّ الكَبِيرُ (الأُسْبُوعُ ٤)',
-            goal: 'اِخْتِبَارُ التَّمَيُّزِ الشَّهْرِيِّ لِنَيْلِ شَارَةِ الشَّرَفِ!',
+            title: 'التَّحَدِّي الشَّهْرِيُّ الكَبِيرُ — مَرْحَلَةُ التَّمَيُّزِ',
+            goal: 'اِخْتِبَارٌ خِتَامِيٌّ شَامِلٌ لِفَتْحِ وِسَامِ بَطَلِ نَادِي الضَّادِ!',
             time: '٢٠ دَقِيقَةً',
             isChallenge: true,
-            lesson: '<div class="grid-4"><div class="mini-card sky"><h4>الأُسْبُوعُ ١</h4><p>الحَرَكَاتُ وَاللَّامُ وَالأَقْسَامُ</p></div><div class="mini-card teal"><h4>الأُسْبُوعُ ٢</h4><p>المَدُودُ وَالتَّاءُ وَالجُمَلُ</p></div><div class="mini-card amber"><h4>الأُسْبُوعُ ٣</h4><p>الوَصْلُ وَالجَرُّ وَالعَائِلَةُ</p></div><div class="mini-card indigo"><h4>الأُسْبُوعُ ٤</h4><p>الهَمَزَاتُ وَالإِشَارَةُ وَالنَّعْتُ</p></div></div>',
+            lesson: '<div class="grid-4"><div class="mini-card sky"><h4>التَّأْسِيسُ</h4><p>الحَرَكَاتُ وَاللَّامُ وَالأَقْسَامُ</p></div><div class="mini-card teal"><h4>التَّوَسُّعُ</h4><p>المَدُودُ وَالمُتَوَسِّطَةُ وَالأَزْمِنَةُ</p></div><div class="mini-card amber"><h4>الإِتْقَانُ</h4><p>المُتَطَرِّفَةُ وَالجَرُّ وَالجَذْرُ</p></div><div class="mini-card indigo"><h4>التَّمَيُّزُ</h4><p>صَائِدُ الأَخْطَاءِ وَالإِشَارَةُ وَالنَّصُّ</p></div></div>',
             qs: [
               { id: 'w4d4q1', type: 'mcq', p: 'كَلِمَةُ (السَّلَامُ) تَحْتَوِي:', opts: ['لَامًا شَمْسِيَّةً', 'لَامًا قَمَرِيَّةً'], ans: 0, exp: 'السِّينُ مُشَدَّدَةٌ فَاللَّامُ شَمْسِيَّةٌ.' },
               { id: 'w4d4q2', type: 'mcq', p: 'جُمْلَةُ (المُعَلِّمُ مُخْلِصٌ) هِيَ:', opts: ['اِسْمِيَّةٌ', 'فِعْلِيَّةٌ'], ans: 0, exp: 'تَبْدَأُ بِاسْمٍ (المُعَلِّمُ).' },
               { id: 'w4d4q3', type: 'mcq', p: 'أَيُّ كَلِمَةٍ تَبْدَأُ بِهَمْزَةِ قَطْعٍ؟', opts: ['اِسْتَمَعَ', 'أَكَلَ', 'اِبْتَسَمَ'], ans: 1, exp: '(أَكَلَ) هَمْزَتُهَا قَطْعٌ.' },
-              { id: 'w4d4q4', type: 'mcq', p: 'كَلِمَةُ (رَمَى) مُضَارِعُهَا (يَرْمِي) لِذَا تَنْتَهِي بِـ:', opts: ['أَلِفٍ مَقْصُورَةٍ (ى)', 'أَلِفٍ قَائِمَةٍ (ا)'], ans: 0, exp: 'الأَصْلُ يَاءٌ فَتُكْتَبُ (ى).' },
+              { id: 'w4d4q4', type: 'mcq', p: 'كَلِمَةُ (رَمَى) مُضَارِعُهَا (يَرْمِي)، لِذَا تَنْتَهِي بِـ:', opts: ['أَلِفٍ مَقْصُورَةٍ (ى)', 'أَلِفٍ قَائِمَةٍ (ا)'], ans: 0, exp: 'الأَصْلُ يَاءٌ فَتُكْتَبُ (ى).' },
               { id: 'w4d4q5', type: 'fill', p: 'الفَتَى (____) سَاعَدَ الجَدَّةَ شُجَاعٌ.', opts: ['الَّذِي', 'الَّتِي'], ans: 0, exp: '(الَّذِي) لِلْمُفْرَدِ المُذَكَّرِ.' },
-              { id: 'w4d4q6', type: 'fill', p: 'فِي جُمْلَةِ (قَرَأَتْ مَرْيَمُ قِصَّةً رَائِعَةً)، الصِّفَةُ هِيَ (____).', opts: ['رَائِعَةً', 'مَرْيَمُ'], ans: 0, exp: '(رَائِعَةً) تَصِفُ القِصَّةَ.' }
+              { id: 'w4d4q6', type: 'fill', p: 'إِنَّ (____) نَافِعٌ.', opts: ['العِلْمَ', 'العِلْمُ'], ans: 0, exp: '(إِنَّ) تَنْصِبُ المُرْكَنَ الأَوَّلَ (اِسْمَهَا).' }
             ]
           },
           5: { isWeekend: true, kind: 'fri', title: 'لُغْزُ الجُمُعَةِ الخِتَامِيُّ #٤', text: 'مَا الشَّيْءُ الَّذِي كُلَّمَا أَخَذْتَ مِنْهُ كَبُرَ؟', answer: 'الحُفْرَةُ! 🕳️' },
-          6: { isWeekend: true, kind: 'sat', title: 'اِحْتِفَالِيَّةُ خِتَامِ الشَّهْرِ', text: '«لُغَةُ الضَّادِ هِيَ جَمَالُ بَيَانِنَا وَمِفْتَاحُ عُلُومِنَا»', exp: 'أَحْسَنْتُمْ يَا أَبْطَالَ نَادِي الضَّادِ! نُبَارِكُ لَكُمْ هٰذَا الإِنْجَازَ الرَّائِعَ مَعَ تَحِيَّاتِ الأُسْتَاذَةِ إِسْلَام قريع.' }
+          6: { isWeekend: true, kind: 'sat', title: 'أَبْيَاتٌ فِي جَمَالِ اللُّغَةِ العَرَبِيَّةِ #٤', text: '«أَنَا البَحْرُ فِي أَحْشَائِهِ الدُّرُّ كَامِنٌ — فَهَلْ سَأَلُوا الغَوَّاصَ عَنْ صَدَفَاتِي»', exp: 'بَيْتٌ شَهِيرٌ يُشَبِّهُ اللُّغَةَ العَرَبِيَّةَ بِالبَحْرِ المَلِيءِ بِاللَّآلِئِ وَالمَعَانِي الجَمِيلَةِ.' }
         }
       };
 
@@ -1611,7 +1164,7 @@
         const ctx = canvas.getContext('2d');
         canvas.width = window.innerWidth;
         canvas.height = window.innerHeight;
-        const colors = ['#0D9488', '#14B8A6', '#F59E0B', '#F43F5E', '#6366F1', '#0284C7'];
+        const colors = ['#0D9488', '#14B8A6', '#F59E0B', '#FB7185', '#6366F1', '#0284C7'];
         const items = Array.from({ length: 75 }, function () {
           return { x: Math.random() * canvas.width, y: -10 - Math.random() * 60, s: 5 + Math.random() * 5, dx: -2 + Math.random() * 4, dy: 2.5 + Math.random() * 3.8, c: colors[Math.floor(Math.random() * colors.length)] };
         });
@@ -1643,29 +1196,28 @@
 
       function checkBadges() {
         function grant(id, title) {
-          if (state.badges.indexOf(id) === -1) {
-            state.badges.push(id);
+          if (state.earnedBadges.indexOf(id) === -1) {
+            state.earnedBadges.push(id);
             showToast('فَتَحْتُمْ وِسَامَ: ' + title + ' 🏅');
           }
         }
         const total = getTotalCompletedDays();
+        const sunCount = [1, 2, 3, 4].filter(function (w) { return state.weeks[w].completedDays.indexOf(0) !== -1; }).length;
         const monCount = [1, 2, 3, 4].filter(function (w) { return state.weeks[w].completedDays.indexOf(1) !== -1; }).length;
         const tueCount = [1, 2, 3, 4].filter(function (w) { return state.weeks[w].completedDays.indexOf(2) !== -1; }).length;
         const wedCount = [1, 2, 3, 4].filter(function (w) { return state.weeks[w].completedDays.indexOf(3) !== -1; }).length;
-        const fullQuiz = [1, 2, 3, 4].some(function (w) {
-          return state.weeks[w].thuScore >= CURRICULUM[w][4].qs.length;
-        });
+        const thuPassed = [1, 2, 3, 4].some(function (w) { return state.weeks[w].thuScore >= Math.ceil(CURRICULUM[w][4].qs.length * 0.6); });
 
-        if (state.loginFirstTry) grant('login_master', 'مُتْقِنُ كَلِمَةِ الدُّخُولِ');
         if (total >= 1) grant('starter_star', 'نَجْمُ البِدَايَةِ');
-        if (monCount >= 2) grant('spelling_ace', 'صَائِدُ الإِمْلَاءِ');
-        if (tueCount >= 3) grant('grammar_hero', 'بَطَلُ النَّحْوِ');
-        if (wedCount >= 3) grant('vocab_star', 'رَافِدُ المُفْرَدَاتِ');
-        if (state.weeks[1].completedDays.length >= 5) grant('week1_champ', 'فَارِسُ الأُسْبُوعِ الأَوَّلِ');
-        if (state.weeks[2].completedDays.length >= 5) grant('week2_champ', 'نَابِغَةُ الأُسْبُوعِ الثَّانِي');
-        if (state.weeks[3].completedDays.length >= 5) grant('week3_champ', 'مُتَقَدِّمُ الأُسْبُوعِ الثَّالِثِ');
-        if (fullQuiz) grant('quiz_genius', 'بَطَلُ التَّحَدِّي الشَّهْرِيِّ');
-        if (total >= 20) grant('month_legend', 'خَبِيرُ لُغَةِ الضَّادِ');
+        if (state.loginFirstTry) grant('login_master', 'مُتْقِنُ كَلِمَةِ الدُّخُولِ');
+        if (monCount >= 1) grant('spelling_ace', 'مُتْقِنُ الإِمْلَاءِ');
+        if (thuPassed) grant('challenge_hero', 'بَطَلُ التَّحَدِّي الأُسْبُوعِيِّ');
+        if (sunCount >= 1) grant('reading_star', 'قَارِئٌ مُبْدِعٌ');
+        if (tueCount >= 1) grant('grammar_hero', 'مُهَنْدِسُ الجُمَلِ');
+        if (wedCount >= 1) grant('vocab_star', 'صَانِعُ التَّعْبِيرِ');
+        if (state.weeks[1].completedDays.length >= 5) grant('week1_champ', 'عَبْقَرِيُّ التَّأْسِيسِ');
+        if (state.weeks[3].completedDays.length >= 5) grant('week3_champ', 'فَارِسُ الإِتْقَانِ');
+        if (total >= 20) grant('month_legend', 'بَطَلُ نَادِي الضَّادِ');
         saveState();
       }
 
@@ -1685,7 +1237,7 @@
 
         document.getElementById('statStars').textContent = toArNum(state.stars);
         document.getElementById('statPoints').textContent = toArNum(state.points);
-        document.getElementById('statBadges').textContent = toArNum(state.badges.length) + '/١٠';
+        document.getElementById('statBadges').textContent = toArNum(state.earnedBadges.length) + '/١٠';
 
         const nm = state.studentName && state.studentName.trim() ? state.studentName.trim() : 'بَطَلَ الضَّادِ';
         document.getElementById('headerStudentName').textContent = 'مَرْحَبًا، ' + nm;
@@ -1700,7 +1252,7 @@
           const isComp = done >= 5;
           const isAct = wk === activeWeek;
           let badge = toArNum(done) + '/٥';
-          if (!unlocked) badge = ICONS.lock + ' مُقْفَلٌ — ' + toArNum(state.weeks[wk - 1].completedDays.length) + '/٥';
+          if (!unlocked) badge = ICONS.lock + ' مُقْفَلٌ — ' + toArNum(5 - state.weeks[wk - 1].completedDays.length) + ' مُتَبَقٍّ';
           else if (isComp) badge = 'مُكْتَمِلٌ ✓';
           return (
             '<button type="button" class="week-tab ' + (!unlocked ? 'locked ' : '') + (isComp ? 'completed ' : '') + (isAct ? 'active' : '') + '"' +
@@ -1719,8 +1271,9 @@
               showToast('أَكْمِلُوا ' + toArNum(rem) + ' أَيَّامٍ مُتَبَقِّيَةٍ فِي ' + WEEK_META[wk - 1].label + ' لِفَتْحِ ' + WEEK_META[wk].label + '!');
               return;
             }
-            ArabicSpeechEngine.stop();
             activeWeek = wk;
+            state.activeWeek = wk;
+            saveState();
             renderSummary();
             renderWeeksBar();
             renderDaysBar();
@@ -1739,7 +1292,7 @@
           return (
             '<button type="button" class="day-tab ' + (d.isWeekend ? 'weekend ' : '') + (isAct ? 'active' : '') + '"' +
             ' style="--day-accent:' + d.accent + ';--day-bg:' + d.bg + ';" data-day="' + d.id + '">' +
-            (isToday ? '<span class="today-pill">اليَوْم</span>' : '') +
+            (isToday ? '<span class="today-pill">اليَوْمُ</span>' : '') +
             (isDone && !d.isWeekend ? '<span class="done-badge">' + ICONS.check + '</span>' : '') +
             '<span class="day-icon">' + d.icon + '</span>' +
             '<span class="day-name">' + d.name + '</span>' +
@@ -1749,7 +1302,6 @@
         }).join('');
         grid.querySelectorAll('.day-tab').forEach(function (btn) {
           btn.addEventListener('click', function () {
-            ArabicSpeechEngine.stop();
             activeDay = Number(btn.dataset.day);
             renderDaysBar();
             renderDayContent();
@@ -1759,7 +1311,7 @@
 
       function renderBadges() {
         document.getElementById('badgesGrid').innerHTML = BADGES.map(function (b) {
-          const ok = state.badges.indexOf(b.id) !== -1;
+          const ok = state.earnedBadges.indexOf(b.id) !== -1;
           return (
             '<div class="badge-card ' + (ok ? 'unlocked' : '') + '">' +
             '<div class="badge-icon">' + b.icon + '</div>' +
@@ -1782,7 +1334,7 @@
           box.innerHTML =
             '<div class="weekend-hero">' +
             '<h2>' + WEEK_META[activeWeek].label + ' — ' + (isFri ? 'جُمُعَةٌ مُبَارَكَةٌ!' : 'سَبْتٌ هَادِئٌ!') + '</h2>' +
-            '<p>إِجَازَةُ نِهَايَةِ الأُسْبُوعِ — لَا تُوجَدُ دُرُوسٌ إِلْزَامِيَّةٌ، اِسْتَمْتِعُوا بِنَشَاطٍ إِثْرَائِيٍّ لَطِيفٍ.</p></div>' +
+            '<p>إِجَازَةُ نِهَايَةِ الأُسْبُوعِ — لَا تُوجَدُ دُرُوسٌ إِلْزَامِيَّةٌ، اسْتَمْتِعُوا بِنَشَاطٍ إِثْرَائِيٍّ لَطِيفٍ.</p></div>' +
             '<section class="card"><h2 class="card-heading">مُلَخَّصُ إِنْجَازِ ' + WEEK_META[activeWeek].label + '</h2>' +
             '<div class="grid-4">' +
             '<div class="mini-card teal"><h4>أَيَّامُ الأُسْبُوعِ</h4><p><strong>' + toArNum(wState.completedDays.length) + ' / ٥</strong></p></div>' +
@@ -1865,7 +1417,7 @@
         box.innerHTML =
           '<div style="--day-accent:' + dm.accent + ';--day-bg:' + dm.bg + ';">' +
           '<section class="card goal-card"><div>' +
-          '<span class="goal-kicker">' + WEEK_META[activeWeek].label + ' • يَوْمُ ' + dm.name + '</span>' +
+          '<span class="goal-kicker">' + WEEK_META[activeWeek].stage + ' • يَوْمُ ' + dm.name + '</span>' +
           '<h2 class="goal-title">' + wkData.title + '</h2><p>' + wkData.goal + '</p></div>' +
           '<div class="time-pill">الوَقْتُ المُقَدَّرُ: ' + wkData.time + '</div></section>' +
           '<section class="card"><h2 class="card-heading"><span class="heading-icon">' + dm.icon + '</span><span>الشَّرْحُ المُبَسَّطُ</span></h2>' + wkData.lesson + '</section>' +
@@ -1875,17 +1427,6 @@
           '<button type="button" class="btn-complete ' + (isDone ? 'done' : '') + '" id="btnCompleteDay">' + (isDone ? 'تَمَّ الإِنْجَازُ ✓' : 'أَنْهَيْتُ دَرْسَ اليَوْمِ') + '</button>' +
           '<button type="button" class="btn-next" id="btnNextDay">الاِنْتِقَالُ إِلَى ' + nextDay.name + ' ←</button>' +
           '</div></div></div>';
-
-        const readBtn = document.getElementById('btnReadPassage');
-        if (readBtn && wkData.readText) {
-          readBtn.addEventListener('click', function () {
-            ArabicSpeechEngine.speak(wkData.readText, {
-              rate: 0.86,
-              buttonEl: readBtn,
-              statusBoxId: 'passageAudioStatus'
-            });
-          });
-        }
 
         box.querySelectorAll('[data-qid]').forEach(function (btn) {
           btn.addEventListener('click', function () {
@@ -1917,7 +1458,7 @@
             bk.addEventListener('click', function () {
               const w = selectedWord[sKey];
               const fb = document.getElementById('sortFeedback');
-              if (!w) { if (fb) fb.innerHTML = '<div class="feedback err">اِخْتَارُوا كَلِمَةً أَوَّلًا!</div>'; return; }
+              if (!w) { if (fb) fb.innerHTML = '<div class="feedback err">اخْتَارُوا كَلِمَةً أَوَّلًا!</div>'; return; }
               const item = wkData.sort.items.find(function (i) { return i.w === w; });
               if (item && item.b === bk.dataset.bid) {
                 wState.sorting[sKey][w] = item.b;
@@ -1955,7 +1496,7 @@
             showToast('أَنْجَزْتُمْ دَرْسَ اليَوْمِ بِنَجَاحٍ! (+٢ نَجْمَةٍ وَ +٢٠ نُقْطَةً)');
             if (wState.completedDays.length === 5 && activeWeek < 4) {
               pendingUnlockWeek = activeWeek + 1;
-              document.getElementById('unlockBody').textContent = 'أَكْمَلْتُمْ ٥/٥ أَيَّامٍ فِي ' + WEEK_META[activeWeek].label + '! أَصْبَحَ ' + WEEK_META[pendingUnlockWeek].label + ' مَفْتُوحًا الآنَ.';
+              document.getElementById('unlockBody').textContent = 'أَكْمَلْتُمْ ٥/٥ أَيَّامٍ فِي ' + WEEK_META[activeWeek].label + '! أَصْبَحَتْ ' + WEEK_META[pendingUnlockWeek].stage + ' مَفْتُوحَةً الآنَ.';
               document.getElementById('unlockModal').classList.add('open');
             }
             renderSummary();
@@ -1968,7 +1509,6 @@
 
         const nextBtn = document.getElementById('btnNextDay');
         if (nextBtn) nextBtn.addEventListener('click', function () {
-          ArabicSpeechEngine.stop();
           activeDay = (activeDay + 1) % 7;
           renderDaysBar();
           renderDayContent();
@@ -1976,7 +1516,7 @@
         });
       }
 
-      /* Login Gate & Visual Syllable Fallback */
+      /* Login Gate */
       let currentLevel = 'easy';
       let currentWordObj = LOGIN_WORDS.easy[0];
       let attempts = 0;
@@ -1985,48 +1525,22 @@
         return String(s || '').replace(/[\u064B-\u065F\u0670\u0640]/g, '').trim();
       }
 
-      function splitVisualSyllables(vocalizedWord) {
-        const chars = Array.from(String(vocalizedWord || '').normalize('NFC'));
-        const units = [];
-        for (let i = 0; i < chars.length; i += 1) {
-          const ch = chars[i];
-          if (/[\u064B-\u065F\u0670]/.test(ch)) {
-            if (units.length) units[units.length - 1] += ch;
-          } else {
-            units.push(ch);
-          }
-        }
-        return units;
-      }
-
-      function showVisualFallbackForCurrentWord() {
-        const box = document.getElementById('visualSyllablesBox');
-        if (!box) return;
-        const units = splitVisualSyllables(currentWordObj.w);
-        box.innerHTML = '<div style="width:100%;font-size:0.74rem;font-weight:800;color:#0F766E;margin-bottom:2px;">تَقْطِيعٌ بَصَرِيٌّ لِحُرُوفِ الكَلِمَةِ:</div>' +
-          units.map(function (u) { return '<span class="syllable-chip">' + u + '</span>'; }).join('');
-        box.style.display = 'flex';
-      }
-
       function pickUnusedWord(level) {
-        ArabicSpeechEngine.stop();
         const all = LOGIN_WORDS[level];
-        if (!Array.isArray(state.usedLoginWords[level])) state.usedLoginWords[level] = [];
-        let pool = all.filter(function (x) { return state.usedLoginWords[level].indexOf(x.p) === -1; });
+        if (!Array.isArray(state.usedWords[level])) state.usedWords[level] = [];
+        let pool = all.filter(function (x) { return state.usedWords[level].indexOf(x.p) === -1; });
         if (!pool.length) {
-          state.usedLoginWords[level] = [];
+          state.usedWords[level] = [];
           pool = all;
         }
         currentWordObj = pool[Math.floor(Math.random() * pool.length)];
-        state.usedLoginWords[level].push(currentWordObj.p);
+        state.usedWords[level].push(currentWordObj.p);
         saveState();
 
         document.getElementById('targetWordDisplay').textContent = currentWordObj.w;
         document.getElementById('masteryInput').value = '';
         document.getElementById('masteryInput').classList.remove('success');
         document.getElementById('loginFeedback').innerHTML = '';
-        document.getElementById('audioStatusBox').innerHTML = '';
-        document.getElementById('visualSyllablesBox').style.display = 'none';
         attempts = 0;
         renderTiles('');
       }
@@ -2051,58 +1565,11 @@
       function diagnoseError(typed, target) {
         if (!typed) return 'يُرْجَى كِتَابَةُ الكَلِمَةِ أَوَّلًا.';
         if (target.indexOf('ة') !== -1 && typed.indexOf('ه') !== -1 && typed.indexOf('ة') === -1) return 'انْتَبِهُوا! تَنْتَهِي الكَلِمَةُ بِتَاءٍ مَرْبُوطَةٍ (ة) وَلَيْسَ هَاءً (ه).';
-        if ((target.indexOf('أ') !== -1 || target.indexOf('إ') !== -1) && typed.indexOf('ا') !== -1) return 'انْتَبِهُوا لِشَكْلِ الهَمْزَةِ (أ / إ) مُقَابِلَ الأَلِفِ العَادِيَّةِ (ا).';
+        if ((target.indexOf('أ') !== -1 || target.indexOf('إ') !== -1 || target.indexOf('آ') !== -1) && typed.indexOf('ا') !== -1) return 'انْتَبِهُوا لِشَكْلِ الهَمْزَةِ (أ / إ / آ) مُقَابِلَ الأَلِفِ العَادِيَّةِ (ا).';
         if (target.indexOf('ى') !== -1 && typed.indexOf('ي') !== -1) return 'انْتَبِهُوا لِلْأَلِفِ المَقْصُورَةِ (ى) مُقَابِلَ اليَاءِ (ي).';
         if (typed.length !== target.length) return 'عَدَدُ الحُرُوفِ غَيْرُ مُطَابِقٍ — تَأَكَّدُوا مِنْ عَدَمِ نَقْصٍ أَوْ زِيَادَةِ حَرْفٍ.';
         return 'رَاجِعُوا الحُرُوفَ المُلَوَّنَةَ بِالأَحْمَرِ وَحَاوِلُوا مَرَّةً أُخْرَى.';
       }
-
-      /* Wire Login Audio Events */
-      document.getElementById('btnSpeakWord').addEventListener('click', function () {
-        ArabicSpeechEngine.speak(currentWordObj.w, {
-          rate: 0.86,
-          buttonEl: this,
-          statusBoxId: 'audioStatusBox',
-          showVisualFallback: showVisualFallbackForCurrentWord
-        });
-      });
-
-      document.getElementById('btnSpeakSlow').addEventListener('click', function () {
-        ArabicSpeechEngine.speak(currentWordObj.w, {
-          rate: 0.58,
-          buttonEl: this,
-          statusBoxId: 'audioStatusBox',
-          showVisualFallback: showVisualFallbackForCurrentWord
-        });
-      });
-
-      document.getElementById('btnTestAudio').addEventListener('click', function () {
-        ArabicSpeechEngine.speak('أَهْلًا بِكُمْ أَبْطَالَ اللُّغَةِ العَرَبِيَّةِ', {
-          rate: 0.86,
-          buttonEl: this,
-          statusBoxId: 'audioStatusBox',
-          showVisualFallback: showVisualFallbackForCurrentWord
-        });
-      });
-
-      document.getElementById('btnToggleAudioSettings').addEventListener('click', function () {
-        const panel = document.getElementById('audioSettingsPanel');
-        const isOpen = panel.classList.toggle('open');
-        this.setAttribute('aria-expanded', String(isOpen));
-        if (isOpen) ArabicSpeechEngine.refreshVoices();
-      });
-
-      document.getElementById('voiceSelect').addEventListener('change', function () {
-        ArabicSpeechEngine.setVoiceURI(this.value);
-      });
-
-      document.getElementById('modeTashkeelOn').addEventListener('click', function () {
-        ArabicSpeechEngine.setUseTashkeel(true);
-      });
-
-      document.getElementById('modeTashkeelOff').addEventListener('click', function () {
-        ArabicSpeechEngine.setUseTashkeel(false);
-      });
 
       document.querySelectorAll('.level-pill').forEach(function (pill) {
         pill.addEventListener('click', function () {
@@ -2122,7 +1589,7 @@
       ['paste', 'drop'].forEach(function (ev) {
         document.getElementById('masteryInput').addEventListener(ev, function (e) {
           e.preventDefault();
-          document.getElementById('loginFeedback').innerHTML = '<div class="feedback err">اُكْتُبُوا الكَلِمَةَ بِأَنْفُسِكُمْ دُونَ نَسْخٍ أَوْ لَصْقٍ!</div>';
+          document.getElementById('loginFeedback').innerHTML = '<div class="feedback err">اكْتُبُوا الكَلِمَةَ بِأَنْفُسِكُمْ دُونَ نَسْخٍ أَوْ لَصْقٍ!</div>';
         });
       });
 
@@ -2133,7 +1600,6 @@
         const typed = normalizeStrict(document.getElementById('masteryInput').value);
         attempts += 1;
         if (typed === currentWordObj.p) {
-          ArabicSpeechEngine.stop();
           document.getElementById('masteryInput').classList.add('success');
           state.isLoggedIn = true;
           state.studentName = document.getElementById('studentNameInput').value.trim();
@@ -2158,58 +1624,46 @@
       });
 
       document.getElementById('btnLogout').addEventListener('click', function () {
-        ArabicSpeechEngine.stop();
         state.isLoggedIn = false;
         saveState();
         pickUnusedWord(currentLevel);
         document.getElementById('loginOverlay').classList.remove('hidden');
       });
 
-      /* Modals */
-      const confirmModal = document.getElementById('confirmModal');
-      function openConfirm(title, body, onYes) {
-        document.getElementById('confirmTitle').textContent = title;
-        document.getElementById('confirmBody').textContent = body;
-        pendingConfirmAction = onYes;
-        confirmModal.classList.add('open');
-      }
+      /* Reset Options Modal */
+      const resetModal = document.getElementById('resetModal');
+      document.getElementById('btnOpenReset').addEventListener('click', function () { resetModal.classList.add('open'); });
+      document.getElementById('btnCloseResetModal').addEventListener('click', function () { resetModal.classList.remove('open'); });
 
-      document.getElementById('btnConfirmNo').addEventListener('click', function () { confirmModal.classList.remove('open'); });
-      document.getElementById('btnConfirmYes').addEventListener('click', function () {
-        if (pendingConfirmAction) pendingConfirmAction();
-        confirmModal.classList.remove('open');
+      document.getElementById('btnResetWeekAction').addEventListener('click', function () {
+        state.weeks[activeWeek] = { completedDays: [], answers: {}, sorting: {}, thuScore: 0 };
+        saveState();
+        resetModal.classList.remove('open');
+        renderSummary();
+        renderWeeksBar();
+        renderDaysBar();
+        renderDayContent();
+        showToast('تَمَّتْ إِعَادَةُ ' + WEEK_META[activeWeek].label + '!');
       });
 
-      document.getElementById('btnOpenResetWeek').addEventListener('click', function () {
-        openConfirm('إِعَادَةُ هٰذَا الأُسْبُوعِ؟', 'سَيَتِمُّ تَصْفِيرُ أَيَّامِ وَإِجَابَاتِ ' + WEEK_META[activeWeek].label + ' فَقَطْ مَعَ الحِفَاظِ عَلَى بَاقِي الأَسَابِيعِ.', function () {
-          state.weeks[activeWeek] = { completedDays: [], answers: {}, sorting: {}, thuScore: 0 };
-          saveState();
-          renderSummary();
-          renderWeeksBar();
-          renderDaysBar();
-          renderDayContent();
-          showToast('تَمَّتْ إِعَادَةُ ' + WEEK_META[activeWeek].label + '!');
-        });
-      });
-
-      document.getElementById('btnOpenResetMonth').addEventListener('click', function () {
-        openConfirm('بَدْءُ شَهْرٍ جَدِيدٍ؟', 'سَيَتِمُّ تَصْفِيرُ تَقَدُّمِ الأَسَابِيعِ الأَرْبَعَةِ وَالنُّجُومِ وَالنِّقَاطِ وَالأَوْسِمَةِ لِتَبْدَأُوا شَهْرًا جَدِيدًا.', function () {
-          const keepLogin = state.isLoggedIn;
-          const keepName = state.studentName;
-          const keepUsed = state.usedLoginWords;
-          state = createDefaultState();
-          state.isLoggedIn = keepLogin;
-          state.studentName = keepName;
-          state.usedLoginWords = keepUsed;
-          activeWeek = 1;
-          saveState();
-          renderSummary();
-          renderWeeksBar();
-          renderDaysBar();
-          renderBadges();
-          renderDayContent();
-          showToast('تَمَّ بَدْءُ شَهْرٍ جَدِيدٍ!');
-        });
+      document.getElementById('btnResetMonthAction').addEventListener('click', function () {
+        const keepLogin = state.isLoggedIn;
+        const keepName = state.studentName;
+        const keepUsed = state.usedWords;
+        state = createDefaultState();
+        state.isLoggedIn = keepLogin;
+        state.studentName = keepName;
+        state.usedWords = keepUsed;
+        activeWeek = 1;
+        state.activeWeek = 1;
+        saveState();
+        resetModal.classList.remove('open');
+        renderSummary();
+        renderWeeksBar();
+        renderDaysBar();
+        renderBadges();
+        renderDayContent();
+        showToast('تَمَّ بَدْءُ شَهْرٍ جَدِيدٍ!');
       });
 
       document.getElementById('btnStayHere').addEventListener('click', function () { document.getElementById('unlockModal').classList.remove('open'); });
@@ -2217,7 +1671,9 @@
         document.getElementById('unlockModal').classList.remove('open');
         if (pendingUnlockWeek && isWeekUnlocked(pendingUnlockWeek)) {
           activeWeek = pendingUnlockWeek;
+          state.activeWeek = activeWeek;
           activeDay = 0;
+          saveState();
           renderSummary();
           renderWeeksBar();
           renderDaysBar();
@@ -2234,7 +1690,7 @@
           const maxQ = CURRICULUM[wk][4].qs.length;
           return '<tr><td>' + WEEK_META[wk].label + '</td><td>' + WEEK_META[wk].stage + '</td><td>' + toArNum(w.completedDays.length) + ' / ٥</td><td>' + toArNum(w.thuScore) + ' / ' + toArNum(maxQ) + '</td><td>' + (w.completedDays.length >= 5 ? 'مُكْتَمِلٌ ✓' : (isWeekUnlocked(wk) ? 'مَفْتُوحٌ' : 'مُقْفَلٌ')) + '</td></tr>';
         }).join('');
-        const earned = BADGES.filter(function (b) { return state.badges.indexOf(b.id) !== -1; }).map(function (b) { return b.title; }).join(' • ') || 'لَا تُوجَدُ بَعْدُ';
+        const earned = BADGES.filter(function (b) { return state.earnedBadges.indexOf(b.id) !== -1; }).map(function (b) { return b.title; }).join(' • ') || 'لَا تُوجَدُ بَعْدُ';
         document.getElementById('printReport').innerHTML =
           '<div class="print-head"><div><h1>تَقْرِيرُ نَادِي الضَّادِ الشَّهْرِيِّ</h1><p>الطَّالِبُ / الطَّالِبَةُ: <strong>' + name + '</strong></p></div>' +
           '<div>' + toArNum(now.getDate()) + '/' + toArNum(now.getMonth() + 1) + '/' + getArabicYear(now) + '</div></div>' +
@@ -2242,15 +1698,14 @@
           '<div class="print-stat">الدُّرُوسُ<br/><strong>' + toArNum(getTotalCompletedDays()) + ' / ٢٠</strong></div>' +
           '<div class="print-stat">النُّجُومُ<br/><strong>' + toArNum(state.stars) + '</strong></div>' +
           '<div class="print-stat">النِّقَاطُ<br/><strong>' + toArNum(state.points) + '</strong></div>' +
-          '<div class="print-stat">الأَوْسِمَةُ<br/><strong>' + toArNum(state.badges.length) + ' / ١٠</strong></div></div>' +
+          '<div class="print-stat">الأَوْسِمَةُ<br/><strong>' + toArNum(state.earnedBadges.length) + ' / ١٠</strong></div></div>' +
           '<table class="print-table"><thead><tr><th>الأُسْبُوعُ</th><th>المَرْحَلَةُ</th><th>الأَيَّامُ</th><th>التَّحَدِّي</th><th>الحَالَةُ</th></tr></thead><tbody>' + rows + '</tbody></table>' +
           '<p><strong>الأَوْسِمَةُ المُكْتَسَبَةُ:</strong> ' + earned + '</p>' +
-          '<div class="print-footer">جَمِيعُ الحُقُوقِ مَحْفُوظَةٌ © <span class="js-copyright-year">' + getArabicYear(now) + '</span> — مِنَصَّةُ نَادِي الضَّادِ | إِعْدَادُ الأُسْتَاذَةِ إِسْلَام قريع</div>';
+          '<div class="print-footer">جَمِيعُ الحُقُوقِ مَحْفُوظَةٌ © ' + getArabicYear(now) + ' — إِعْدَادُ الأُسْتَاذَةِ إِسْلَام قريع</div>';
         window.print();
       });
 
       /* Init */
-      ArabicSpeechEngine.init();
       updateLiveDate();
       setInterval(updateLiveDate, 30000);
       document.addEventListener('visibilitychange', function () { if (!document.hidden) updateLiveDate(); });
