@@ -222,7 +222,7 @@
     }
 
     .week-tab:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
-    .week-tab.active { border-color: var(--wk-color, var(--teal)); background: linear-gradient(180deg, var(--wk-bg, var(--teal-soft)) 0%, #FFFFFF 70%); box-shadow: 0 10px 22px rgba(15, 23, 42, 0.1); }
+    .week-tab.active { border-color: var(--wk-color, var(--teal)); background: linear-gradient(180deg, var(--wk-bg, var(--teal-soft)) 0%, var(--surface) 70%); box-shadow: 0 10px 22px rgba(15, 23, 42, 0.1); }
     .week-tab.locked { background: #F1F5F9; border-style: dashed; border-color: #CBD5E1; opacity: 0.86; }
     .week-tab-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
     .week-num { font-size: 0.96rem; font-weight: 800; color: var(--text-main); }
@@ -254,7 +254,7 @@
 
     .day-tab:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
     .day-tab.weekend { background: #F5F3FF; border-style: dashed; border-color: #C4B5FD; }
-    .day-tab.active { border-style: solid; border-color: var(--day-accent, var(--teal)); background: linear-gradient(180deg, var(--day-bg, var(--teal-soft)) 0%, #FFFFFF 68%); transform: translateY(-4px); box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12); }
+    .day-tab.active { border-style: solid; border-color: var(--day-accent, var(--teal)); background: linear-gradient(180deg, var(--day-bg, var(--teal-soft)) 0%, var(--surface) 68%); transform: translateY(-4px); box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12); }
 
     .day-icon { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: var(--day-bg, var(--surface-soft)); color: var(--day-accent, var(--teal)); }
     .day-tab.active .day-icon { background: var(--day-accent, var(--teal)); color: #FFFFFF; }
@@ -311,7 +311,7 @@
     .mini-card p { font-size: 0.92rem; }
 
     .reading-box {
-      background: linear-gradient(180deg, #F0FDFA 0%, #FFFFFF 100%);
+      background: linear-gradient(180deg, #F0FDFA 0%, var(--surface) 100%);
       border: 1px solid #99F6E4;
       border-radius: var(--radius-md);
       padding: 16px 20px;
@@ -338,13 +338,13 @@
     .q-prompt { font-size: 1rem; font-weight: 800; color: var(--text-main); margin-bottom: 12px; }
 
     .options-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-    .opt-btn { background: #FFFFFF; border: 2px solid var(--border); border-radius: 12px; padding: 11px 14px; text-align: right; font-size: 0.92rem; font-weight: 700; color: var(--text-main); transition: all var(--transition); }
+    .opt-btn { background: var(--surface); border: 2px solid var(--border); border-radius: 12px; padding: 11px 14px; text-align: right; font-size: 0.92rem; font-weight: 700; color: var(--text-main); transition: all var(--transition); }
     .opt-btn:hover:not(:disabled) { border-color: var(--day-accent, var(--teal)); background: var(--day-bg, var(--teal-soft)); }
     .opt-btn.correct { background: var(--emerald-soft); border-color: var(--emerald); color: #065F46; }
     .opt-btn.wrong { background: var(--coral-soft); border-color: var(--coral-dark); color: #9F1239; }
 
     .fill-row { display: flex; flex-wrap: wrap; gap: 10px; }
-    .fill-btn { background: #FFFFFF; border: 2px solid var(--border); border-radius: 999px; padding: 8px 18px; font-size: 0.94rem; font-weight: 800; color: var(--text-main); transition: all var(--transition); }
+    .fill-btn { background: var(--surface); border: 2px solid var(--border); border-radius: 999px; padding: 8px 18px; font-size: 0.94rem; font-weight: 800; color: var(--text-main); transition: all var(--transition); }
     .fill-btn:hover:not(:disabled) { border-color: var(--day-accent, var(--teal)); }
     .fill-btn.correct { background: var(--emerald-soft); border-color: var(--emerald); color: #065F46; }
     .fill-btn.wrong { background: var(--coral-soft); border-color: var(--coral-dark); color: #9F1239; }
@@ -354,27 +354,27 @@
     .feedback.err { background: var(--coral-soft); color: #9F1239; border: 1px solid #FDA4AF; }
 
     /* Sorting Game */
-    .word-bank { background: #FFFFFF; border: 2px dashed #CBD5E1; border-radius: 14px; padding: 12px; min-height: 54px; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .word-bank { background: var(--surface); border: 2px dashed #CBD5E1; border-radius: 14px; padding: 12px; min-height: 54px; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
     .sort-chip { background: #F1F5F9; border: 2px solid #CBD5E1; color: var(--text-main); padding: 7px 14px; border-radius: 999px; font-size: 0.9rem; font-weight: 800; transition: all var(--transition); }
     .sort-chip.selected { background: var(--teal-soft); border-color: var(--teal); color: var(--teal-dark); transform: scale(1.04); }
     .sort-chip.placed { background: var(--emerald-soft); border-color: var(--emerald); color: #065F46; cursor: default; }
 
     .buckets-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
-    .bucket { background: #FFFFFF; border: 2px solid var(--border); border-radius: 14px; padding: 12px; min-height: 102px; cursor: pointer; transition: all var(--transition); }
+    .bucket { background: var(--surface); border: 2px solid var(--border); border-radius: 14px; padding: 12px; min-height: 102px; cursor: pointer; transition: all var(--transition); }
     .bucket:hover { border-color: var(--teal-light); background: #F0FDFA; }
     .bucket-title { font-size: 0.88rem; font-weight: 800; color: var(--text-main); text-align: center; padding-bottom: 6px; margin-bottom: 8px; border-bottom: 1px dashed var(--border); }
     .bucket-items { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
-    .small-reset-btn { font-size: 0.78rem; font-weight: 800; color: var(--text-muted); background: #FFFFFF; border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; }
+    .small-reset-btn { font-size: 0.78rem; font-weight: 800; color: var(--text-muted); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; }
 
     /* Score Banner */
     .score-banner { background: linear-gradient(135deg, #F5F3FF 0%, #EDE9FE 100%); border: 2px solid #C4B5FD; border-radius: var(--radius-md); padding: 15px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
     .score-big { font-size: 1.55rem; font-weight: 900; color: var(--indigo-dark); }
 
     /* Completion Bar */
-    .completion-bar { background: linear-gradient(135deg, #F0FDFA 0%, #FFFFFF 100%); border: 2px solid #99F6E4; border-radius: var(--radius); padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+    .completion-bar { background: linear-gradient(135deg, #F0FDFA 0%, var(--surface) 100%); border: 2px solid #99F6E4; border-radius: var(--radius); padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
     .btn-complete { display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, var(--teal) 0%, var(--teal-light) 100%); color: #FFFFFF; padding: 12px 22px; border-radius: 14px; font-size: 0.98rem; font-weight: 800; box-shadow: 0 10px 22px rgba(13, 148, 136, 0.25); }
     .btn-complete.done { background: linear-gradient(135deg, var(--emerald) 0%, #047857 100%); }
-    .btn-next { display: inline-flex; align-items: center; gap: 6px; background: #FFFFFF; border: 2px solid var(--teal); color: var(--teal-dark); padding: 10px 18px; border-radius: 14px; font-size: 0.9rem; font-weight: 800; }
+    .btn-next { display: inline-flex; align-items: center; gap: 6px; background: var(--surface); border: 2px solid var(--teal); color: var(--teal-dark); padding: 10px 18px; border-radius: 14px; font-size: 0.9rem; font-weight: 800; }
 
     /* Weekend Hero */
     .weekend-hero { background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 60%, #F8FAFC 100%); border: 2px dashed #A5B4FC; border-radius: var(--radius); padding: 26px; text-align: center; margin-bottom: 18px; }
@@ -383,7 +383,7 @@
     /* Badges */
     .badges-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
     .badge-card { border-radius: 16px; padding: 12px; text-align: center; border: 2px solid var(--border); background: var(--surface-soft); opacity: 0.68; transition: all var(--transition); display: flex; flex-direction: column; align-items: center; gap: 6px; }
-    .badge-card.unlocked { opacity: 1; background: linear-gradient(180deg, #FFFBEB 0%, #FFFFFF 100%); border-color: var(--amber); box-shadow: 0 8px 18px rgba(245, 158, 11, 0.14); }
+    .badge-card.unlocked { opacity: 1; background: linear-gradient(180deg, #FFFBEB 0%, var(--surface) 100%); border-color: var(--amber); box-shadow: 0 8px 18px rgba(245, 158, 11, 0.14); }
     .badge-icon { width: 42px; height: 42px; border-radius: 13px; display: grid; place-items: center; background: #E2E8F0; color: #64748B; }
     .badge-card.unlocked .badge-icon { background: linear-gradient(135deg, var(--amber) 0%, #FBBF24 100%); color: #FFFFFF; }
     .badge-title { font-size: 0.84rem; font-weight: 800; color: var(--text-main); line-height: 1.3; }
@@ -456,7 +456,7 @@
     .login-overlay.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
 
     .login-card {
-      background: #FFFFFF;
+      background: var(--surface);
       width: 100%;
       max-width: 540px;
       border-radius: 24px;
@@ -478,10 +478,10 @@
     .level-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
     .level-pills { display: inline-flex; background: #F1F5F9; padding: 4px; border-radius: 12px; gap: 4px; }
     .level-pill { padding: 6px 14px; border-radius: 9px; font-size: 0.82rem; font-weight: 800; color: var(--text-muted); }
-    .level-pill.active { background: #FFFFFF; color: var(--teal-dark); box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08); }
+    .level-pill.active { background: var(--surface); color: var(--teal-dark); box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08); }
 
     .target-card {
-      background: linear-gradient(135deg, #F0FDFA 0%, #FFFFFF 100%);
+      background: linear-gradient(135deg, #F0FDFA 0%, var(--surface) 100%);
       border: 2px dashed var(--teal-light);
       border-radius: 18px;
       padding: 16px 14px 14px;
@@ -508,7 +508,7 @@
     /* Modals & Toast */
     .modal-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 3000; }
     .modal-backdrop.open { display: flex; }
-    .modal-card { background: #FFFFFF; border-radius: 22px; max-width: 440px; width: 100%; padding: 24px; text-align: center; box-shadow: 0 24px 48px rgba(15, 23, 42, 0.22); }
+    .modal-card { background: var(--surface); border-radius: 22px; max-width: 440px; width: 100%; padding: 24px; text-align: center; box-shadow: 0 24px 48px rgba(15, 23, 42, 0.22); }
     .modal-actions { display: flex; justify-content: center; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
     .btn-danger { background: var(--coral-dark); color: #FFFFFF; padding: 10px 18px; border-radius: 12px; font-weight: 800; }
     .btn-amber { background: var(--amber); color: #451A03; padding: 10px 18px; border-radius: 12px; font-weight: 800; }
@@ -529,7 +529,7 @@
     /* Print */
     #printReport { display: none; }
     @media print {
-      body { background: #FFFFFF !important; }
+      body { background: var(--surface) !important; }
       .app-shell, .login-overlay, .modal-backdrop, .toast, #confetti-canvas { display: none !important; }
       #printReport { display: block !important; padding: 20px 26px; direction: rtl; font-family: 'Cairo', sans-serif; }
       .print-head { border-bottom: 3px solid #0D9488; padding-bottom: 12px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; }
@@ -559,10 +559,99 @@
       .completion-bar { flex-direction: column; align-items: stretch; text-align: center; }
       .btn-complete, .btn-next { justify-content: center; }
     }
+  
+    /* ═════════ إضافات: التخطيط والأقسام الجديدة ═════════ */
+    [hidden] { display: none !important; }
+    .layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 16px; align-items: start; }
+    .sidebar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 10px; position: sticky; top: 10px; max-height: calc(100vh - 20px); overflow-y: auto; }
+    .nav-btn { display: flex; gap: 8px; width: 100%; padding: 8px 10px; border-radius: 12px; font-weight: 800; font-size: 0.88rem; text-align: right; color: var(--text-main); }
+    .nav-btn:hover:not(:disabled), .nav-btn.active { background: var(--teal-soft); color: var(--teal-dark); }
+    button:disabled { cursor: default; } .nav-btn:disabled { opacity: 0.4; }
+    .menu-btn, .scrim { display: none; }
+    .page-title { color: var(--text-main); margin-bottom: 10px; font-size: 1.4rem; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0; }
+    .row > .login-input { flex: 1; min-width: 150px; width: auto; }
+    .muted { color: var(--text-muted); font-size: 0.85rem; }
+    .center { text-align: center; } .pre { white-space: pre-wrap; }
+    .area { min-height: 120px; resize: vertical; }
+    select, textarea, input { font-family: inherit; }
+    .tile { display: flex; flex-direction: column; gap: 6px; align-items: center; text-align: center; margin: 0; font: inherit; color: var(--text-body); }
+    .tile:hover:not(:disabled) { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+    .tile:disabled { opacity: 0.65; } .big, .celebrate { font-size: 2.6rem; }
+    .grid-2 > .card, .grid-3 > .card { margin: 0; } .grid-2, .grid-3 { margin-bottom: 16px; }
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-bottom: 16px; }
+    .stat-box { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 12px; text-align: center; }
+    .stat-box span { display: block; font-size: 0.78rem; color: var(--text-muted); font-weight: 700; }
+    .stat-box strong { font-size: 1.3rem; color: var(--teal); }
+    .who { display: flex; gap: 14px; align-items: center; }
+    .avatar { font-size: 2rem; width: 62px; height: 62px; border-radius: 50%; background: var(--surface); border: 2px solid var(--teal-light); flex-shrink: 0; }
+    .meter { height: 10px; background: var(--border); border-radius: 9px; overflow: hidden; margin-bottom: 14px; }
+    .meter i { display: block; height: 100%; background: var(--teal); transition: width 0.5s; }
+    .chart { display: flex; align-items: flex-end; gap: 6px; height: 160px; }
+    .chart .col { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px; font-size: 0.68rem; }
+    .chart i { width: 100%; max-width: 34px; min-height: 3px; background: linear-gradient(var(--teal-light), var(--teal)); border-radius: 6px 6px 0 0; }
+    .calendar { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; text-align: center; }
+    .calendar b { font-size: 0.68rem; overflow: hidden; }
+    .cal-day { padding: 8px 0; border-radius: 9px; border: 2px solid var(--border); font-size: 0.82rem; }
+    .cal-day.done { background: var(--emerald-soft); color: #065F46; } .cal-day.missed { background: var(--coral-soft); color: #9F1239; }
+    .cal-day.off { opacity: 0.5; } .cal-day.today { border-color: var(--amber); opacity: 1; font-weight: 900; }
+    button.bucket { font: inherit; width: 100%; }
+    .reading-box.story { font-size: 1.25rem; line-height: 2.3; }
+    .wheel-wrap { position: relative; width: 240px; margin: 0 auto; text-align: center; }
+    .wheel { width: 240px; height: 240px; border-radius: 50%; position: relative; transition: transform 2.5s cubic-bezier(0.15, 0.8, 0.2, 1); }
+    .wheel span { position: absolute; inset: 0; display: flex; justify-content: center; padding-top: 22px; color: #FFFFFF; font-size: 1.4rem; pointer-events: none; }
+    .pointer { font-size: 1.5rem; color: var(--coral-dark); }
+    .chat { max-height: 360px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+    .msg { padding: 9px 14px; border-radius: 14px; max-width: 85%; white-space: pre-wrap; background: var(--surface-soft); border: 1px solid var(--border); align-self: flex-start; }
+    .msg.me { align-self: flex-end; background: var(--teal-soft); color: #115E59; }
+    .rank { list-style: none; } .rank li { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px dashed var(--border); }
+    .scroll { overflow-x: auto; }
+    table.data { width: 100%; border-collapse: collapse; font-size: 0.82rem; white-space: nowrap; }
+    table.data th, table.data td { padding: 7px; border-bottom: 1px solid var(--border); text-align: right; }
+    fieldset { min-width: 0; } .radio { display: block; padding: 5px 0; }
+    .notes { max-height: 50vh; overflow-y: auto; text-align: right; }
+    .modal-card { max-height: 90vh; overflow-y: auto; }
+    .btn-teal:hover, .btn-neutral:hover { filter: brightness(1.05); }
+    label.btn-neutral { cursor: pointer; }
+    #toasts { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 3500; display: flex; flex-direction: column; gap: 6px; width: max-content; max-width: 92vw; pointer-events: none; }
+    #toasts .toast { position: static; transform: none; }
+    .toast.ok { background: #065F46; } .toast.err { background: #9F1239; }
+    .loading { position: fixed; inset: 0; z-index: 5000; background: var(--bg-alt); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; transition: opacity 0.3s, visibility 0.3s; }
+    .loading.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+    .spinner { width: 46px; height: 46px; border-radius: 50%; border: 5px solid var(--teal-soft); border-top-color: var(--teal); animation: spin 0.8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .login-overlay { align-items: flex-start; }
+    #gradeInput { margin-bottom: 4px; }
+
+    /* ═════════ الوضع الليلي ═════════ */
+    :root[data-theme="dark"] {
+      --bg-alt: #0B1220; --surface: #152033; --surface-soft: #1B2940; --text-main: #F1F5F9; --text-body: #CBD5E1; --text-muted: #94A3B8; --border: #2C3D5A;
+      --teal-soft: #123F3D; --teal-dark: #5EEAD4; --amber-soft: #3F2E0B; --amber-dark: #FCD34D; --coral-soft: #451A27; --emerald-soft: #0F3D2E; --sky-soft: #0C3350; --indigo-soft: #2A2757; --indigo-dark: #C7D2FE;
+      color-scheme: dark;
+    }
+    [data-theme="dark"] :is(.mini-card, .reading-box, .tip-box, .score-banner, .completion-bar, .weekend-hero, .target-card, .week-tab, .day-tab, .badge-card, .rw-item, .login-overlay, .week-tab.locked) { background: var(--surface-soft); color: var(--text-body); border-color: var(--border); }
+    [data-theme="dark"] :is(.week-tab.active, .day-tab.active) { border-color: var(--teal-light); background: var(--teal-soft); }
+    [data-theme="dark"] :is(.opt-btn.correct, .fill-btn.correct, .sort-chip.placed, .feedback.ok, .cal-day.done, .rw-item.ok) { background: var(--emerald-soft); color: #A7F3D0; }
+    [data-theme="dark"] :is(.opt-btn.wrong, .fill-btn.wrong, .feedback.err, .cal-day.missed, .rw-item.bad, .btn-reset) { background: var(--coral-soft); color: #FECDD3; }
+    [data-theme="dark"] :is(.sort-chip, .btn-logout, .btn-neutral, .level-pills, .stat-pill) { background: #24344F; color: var(--text-main); }
+    [data-theme="dark"] :is(.weekend-hero h2, .reading-title, .msg.me, .target-card div) { color: #99F6E4 !important; }
+    [data-theme="dark"] .mastery-input { background: var(--surface); }
+    [data-theme="dark"] .bucket:hover { background: var(--teal-soft); }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: minmax(0, 1fr); }
+      .menu-btn { display: inline-flex; }
+      .sidebar { position: fixed; top: 0; bottom: 0; right: 0; width: 240px; max-height: none; z-index: 1500; border-radius: 0; transform: translateX(105%); visibility: hidden; transition: transform 0.25s, visibility 0.25s; }
+      .menu-open .sidebar { transform: none; visibility: visible; }
+      .menu-open .scrim { display: block; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.5); z-index: 1400; }
+    }
+    @media (max-width: 640px) { .days-grid { max-width: 100%; } .chart .col span { font-size: 0.58rem; } }
+    @media print { .loading, #toasts, .scrim { display: none !important; } #printReport { color: #0F172A; } }
   </style>
 </head>
 <body>
   <canvas id="confetti-canvas"></canvas>
+  <div id="loading" class="loading"><div class="spinner"></div><strong>مِنَصَّةُ نَادِي الضَّادِ</strong></div>
 
   <!-- Arabic Word Mastery Login Gate -->
   <div class="login-overlay" id="loginOverlay" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
@@ -575,20 +664,23 @@
         <p class="login-subtitle">أَهْلًا بِكُمْ أَبْطَالَ اللُّغَةِ العَرَبِيَّةِ! أَتْقِنُوا كِتَابَةَ الكَلِمَةِ الظَّاهِرَةِ لِلدُّخُولِ.</p>
       </div>
 
+      <div id="accounts"></div>
       <form id="loginForm" novalidate>
         <div class="login-field">
           <label class="login-label" for="studentNameInput">اكْتُبْ / اكْتُبِي اسْمَكُمْ (لِلْتَّرْحِيبِ وَالتَّقْرِيرِ)</label>
           <input type="text" id="studentNameInput" class="login-input" placeholder="مِثَالٌ: بَطَلُ الضَّادِ" maxlength="32" autocomplete="off" />
+          <label class="login-label" for="gradeInput">المُسْتَوَى الدِّرَاسِيُّ</label>
+          <select id="gradeInput" class="login-input"></select>
         </div>
 
         <div class="level-row">
           <div class="level-pills" role="group" aria-label="مُسْتَوَى الكَلِمَةِ">
-            <button type="button" class="level-pill active" data-level="easy">سَهْلَةٌ</button>
-            <button type="button" class="level-pill" data-level="medium">مُتَوَسِّطَةٌ</button>
-            <button type="button" class="level-pill" data-level="hard">مُتَقَدِّمَةٌ</button>
+            <button type="button" class="level-pill active" data-level="easy" data-action="level">سَهْلَةٌ</button>
+            <button type="button" class="level-pill" data-level="medium" data-action="level">مُتَوَسِّطَةٌ</button>
+            <button type="button" class="level-pill" data-level="hard" data-action="level">مُتَقَدِّمَةٌ</button>
           </div>
 
-          <button type="button" class="shuffle-btn" id="btnShuffleWord">
+          <button type="button" class="shuffle-btn" id="btnShuffleWord" data-action="shuffleWord">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
             <span>كَلِمَةٌ أُخْرَى</span>
           </button>
@@ -613,79 +705,34 @@
         </button>
       </form>
 
+      <p style="text-align:center;margin-top:8px"><button type="button" class="small-reset-btn" data-action="guestTeacher">دخول المعلمة</button></p>
+      <p class="muted" style="text-align:center">الحسابات محلية وتجريبية في هذا المتصفح، وليست نظام دخول آمنًا.</p>
+
       <div class="login-copyright-strip">
         © <span class="js-copyright-year">٢٠٢٦</span> جَمِيعُ الحُقُوقِ مَحْفُوظَةٌ | إِعْدَادُ الأُسْتَاذَةِ إِسْلَام قريع
       </div>
     </div>
   </div>
 
-  <!-- Main Shell -->
   <div class="app-shell">
     <header class="top-header">
       <div class="brand">
-        <div class="brand-logo" aria-hidden="true">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2"><path d="M2 6s3-2 10-2 10 2 10 2v13s-3-2-10-2-10 2-10 2V6z"></path><path d="M12 4v13"></path></svg>
-        </div>
-        <div>
-          <h1 class="brand-title">نَادِي الضَّادِ</h1>
-          <p class="brand-subtitle">مِنَصَّةُ تَعَلُّمِ اللُّغَةِ العَرَبِيَّةِ التَّفَاعُلِيَّةُ</p>
-        </div>
+        <button type="button" class="util-btn menu-btn" data-action="menu" aria-label="القائمة">☰</button>
+        <div><h1 class="brand-title">نَادِي الضَّادِ</h1><p class="brand-subtitle">مِنَصَّةُ تَعَلُّمِ اللُّغَةِ العَرَبِيَّةِ التَّفَاعُلِيَّةُ</p></div>
       </div>
-
       <div class="header-actions">
-        <span class="chip chip-student" id="headerStudentName">مَرْحَبًا، بَطَلَ الضَّادِ</span>
-        <span class="chip chip-date" id="liveDateText">اليَوْمُ</span>
-        <button type="button" class="util-btn btn-print" id="btnPrint">طِبَاعَةُ مُلَخَّصِ الشَّهْرِ</button>
-        <button type="button" class="util-btn btn-reset" id="btnOpenReset">إِعَادَةُ التَّقَدُّمِ</button>
-        <button type="button" class="util-btn btn-logout" id="btnLogout">تَسْجِيلُ الخُرُوجِ</button>
+        <span class="chip chip-student" id="who"></span>
+        <span class="chip chip-date" id="liveDateText"></span>
+        <button type="button" class="util-btn btn-logout" data-action="bell" id="bell" aria-label="الإشعارات">🔔</button>
+        <button type="button" class="util-btn btn-logout" data-action="theme" id="themeBtn" aria-label="الوضع الليلي"></button>
+        <button type="button" class="util-btn btn-logout" data-action="sound" id="soundBtn" aria-label="الصوت"></button>
+        <button type="button" class="util-btn btn-logout" data-action="logout">تَسْجِيلُ الخُرُوجِ</button>
       </div>
     </header>
-
-    <section class="hero">
-      <div class="hero-grid">
-        <div>
-          <h2 class="hero-title">أَهْلًا بِكُمْ أَبْطَالَ اللُّغَةِ العَرَبِيَّةِ!</h2>
-          <p class="hero-desc">رِحْلَةٌ مُمْتِعَةٌ مِنْ أَرْبَعِ مَرَاحِلَ مُتَدَرِّجَةٍ. أَكْمِلُوا ٥ أَيَّامٍ دِرَاسِيَّةٍ فِي كُلِّ أُسْبُوعٍ لِفَتْحِ الأُسْبُوعِ التَّالِي!</p>
-        </div>
-        <div class="progress-box">
-          <div class="bar-row">
-            <div class="bar-label"><span id="weekProgressLabel">الأُسْبُوعُ ١: ٠ مِن ٥ أَيَّامٍ</span><span id="weekProgressPct">٠٪</span></div>
-            <div class="bar-track"><div class="bar-fill-amber" id="weekProgressFill"></div></div>
-          </div>
-          <div class="bar-row">
-            <div class="bar-label"><span id="monthProgressLabel">تَقَدُّمُ الشَّهْرِ: ٠ مِن ٢٠ دَرْسًا</span><span id="monthProgressPct">٠٪</span></div>
-            <div class="bar-track"><div class="bar-fill-mint" id="monthProgressFill"></div></div>
-          </div>
-          <div class="stats-row">
-            <div class="stat-pill">النُّجُومُ: <strong id="statStars">٠</strong></div>
-            <div class="stat-pill">النِّقَاطُ: <strong id="statPoints">٠</strong></div>
-            <div class="stat-pill">الأَوْسِمَةُ: <strong id="statBadges">٠/١٠</strong></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="weeks-section" aria-label="التَّدَرُّجُ الأُسْبُوعِيُّ لِلشَّهْرِ">
-      <div class="section-mini-label">مَرَاحِلُ التَّدَرُّجِ الأُسْبُوعِيِّ (يُفْتَحُ كُلُّ أُسْبُوعٍ بَعْدَ إِتْمَامِ ٥ أَيَّامٍ مِنَ السَّابِقِ):</div>
-      <div class="weeks-grid" id="weeksGrid"></div>
-    </section>
-
-    <nav aria-label="أَيَّامُ الأُسْبُوعِ">
-      <div class="days-grid" id="daysGrid"></div>
-    </nav>
-
-    <main id="dayContent" class="day-content"></main>
-
-    <section class="card" aria-labelledby="badgesHeading">
-      <h2 class="card-heading" id="badgesHeading">
-        <span class="heading-icon" style="background:#FEF3C7;color:#B45309;">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg>
-        </span>
-        <span>أَوْسِمَةُ الإِنْجَازِ الشَّهْرِيَّةِ (١٠ أَوْسِمَةٍ)</span>
-      </h2>
-      <div class="badges-grid" id="badgesGrid"></div>
-    </section>
-
+    <div class="layout">
+      <nav class="sidebar" id="sidebar" aria-label="الأقسام"></nav>
+      <div class="content">
+        <main id="main" class="day-content"></main>
     <footer class="site-footer">
       <div class="footer-brand">
         <div class="footer-brand-icon" aria-hidden="true">
@@ -705,111 +752,19 @@
       <p class="footer-copyright">جَمِيعُ الحُقُوقِ مَحْفُوظَةٌ © <span class="js-copyright-year">٢٠٢٦</span> — مِنَصَّةُ نَادِي الضَّادِ</p>
       <p class="footer-rights-note">يُمْنَعُ نَسْخُ أَوْ إِعَادَةُ نَشْرِ مُحْتَوَى هٰذِهِ المِنَصَّةِ دُونَ إِذْنٍ مُسْبَقٍ مِنْ صَاحِبَةِ المَوْقِعِ.</p>
     </footer>
-  </div>
-
-  <!-- Custom Reset Options Modal -->
-  <div class="modal-backdrop" id="resetModal" role="dialog" aria-modal="true">
-    <div class="modal-card">
-      <h3 style="font-size:1.22rem;font-weight:800;color:#0F172A;margin-bottom:8px;">إِعَادَةُ التَّقَدُّمِ</h3>
-      <p style="font-size:0.94rem;color:#475569;">اخْتَارُوا الإِجْرَاءَ المَطْلُوبَ:</p>
-      <div class="modal-actions">
-        <button type="button" class="btn-amber" id="btnResetWeekAction">إِعَادَةُ الأُسْبُوعِ الحَالِي</button>
-        <button type="button" class="btn-danger" id="btnResetMonthAction">بَدْءُ شَهْرٍ جَدِيدٍ</button>
-        <button type="button" class="btn-neutral" id="btnCloseResetModal">إِلْغَاءٌ</button>
       </div>
     </div>
   </div>
-
-  <!-- Week Unlock Modal -->
-  <div class="modal-backdrop" id="unlockModal" role="dialog" aria-modal="true">
-    <div class="modal-card">
-      <h3 style="font-size:1.3rem;font-weight:800;color:#0F766E;margin-bottom:8px;">تَهَانِينَا! فُتِحَ لَكُمُ الأُسْبُوعُ التَّالِي! 🎉</h3>
-      <p style="font-size:0.95rem;color:#334155;" id="unlockBody"></p>
-      <div class="modal-actions">
-        <button type="button" class="btn-teal" id="btnJumpNextWeek">الاِنْتِقَالُ لِلْأُسْبُوعِ الجَدِيدِ</button>
-        <button type="button" class="btn-neutral" id="btnStayHere">البَقَاءُ هُنَا</button>
-      </div>
-    </div>
-  </div>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="scrim" data-action="menu"></div>
+  <div class="modal-backdrop" id="modal" role="dialog" aria-modal="true"><div class="modal-card" id="modalBody"></div></div>
+  <div id="toasts" role="status" aria-live="polite"></div>
   <div id="printReport"></div>
 
   <script>
-    (function () {
-      'use strict';
+(function () {
+'use strict';
 
-      const STORAGE_KEY = 'nadiAlDad_v4_state';
-
-      function toArNum(val) {
-        return String(val).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; });
-      }
-
-      function getArabicYear(dateObj) {
-        const d = dateObj || new Date();
-        try {
-          return new Intl.NumberFormat('ar-EG', { useGrouping: false }).format(d.getFullYear());
-        } catch (e) {
-          return toArNum(d.getFullYear());
-        }
-      }
-
-      function syncCopyrightYears(dateObj) {
-        const yr = getArabicYear(dateObj);
-        document.querySelectorAll('.js-copyright-year').forEach(function (el) { el.textContent = yr; });
-      }
-
-      function createDefaultState() {
-        return {
-          isLoggedIn: false,
-          studentName: '',
-          loginFirstTry: false,
-          usedWords: { easy: [], medium: [], hard: [] },
-          stars: 0,
-          points: 0,
-          earnedBadges: [],
-          activeWeek: 1,
-          weeks: {
-            1: { completedDays: [], answers: {}, sorting: {}, thuScore: 0 },
-            2: { completedDays: [], answers: {}, sorting: {}, thuScore: 0 },
-            3: { completedDays: [], answers: {}, sorting: {}, thuScore: 0 },
-            4: { completedDays: [], answers: {}, sorting: {}, thuScore: 0 }
-          }
-        };
-      }
-
-      function loadState() {
-        try {
-          const raw = localStorage.getItem(STORAGE_KEY);
-          if (!raw) return createDefaultState();
-          const parsed = JSON.parse(raw);
-          const def = createDefaultState();
-          return Object.assign(def, parsed, {
-            usedWords: Object.assign(def.usedWords, parsed.usedWords || {}),
-            weeks: {
-              1: Object.assign(def.weeks[1], (parsed.weeks && parsed.weeks[1]) || {}),
-              2: Object.assign(def.weeks[2], (parsed.weeks && parsed.weeks[2]) || {}),
-              3: Object.assign(def.weeks[3], (parsed.weeks && parsed.weeks[3]) || {}),
-              4: Object.assign(def.weeks[4], (parsed.weeks && parsed.weeks[4]) || {})
-            }
-          });
-        } catch (e) {
-          return createDefaultState();
-        }
-      }
-
-      function saveState() {
-        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
-      }
-
-      let state = loadState();
-      let todayIndex = new Date().getDay();
-      let activeWeek = state.activeWeek && state.activeWeek >= 1 && state.activeWeek <= 4 ? state.activeWeek : 1;
-      let activeDay = todayIndex;
-      let lastDateKey = '';
-      let selectedWord = {};
-      let pendingUnlockWeek = null;
-
+/* ═════════ المنهج والبيانات الأصلية ═════════ */
       const ICONS = {
         book: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>',
         pen: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>',
@@ -1015,7 +970,7 @@
         3: {
           0: {
             title: 'الفِكْرَةُ الرَّئِيسَةُ وَالتَّمْيِيزُ بَيْنَ الحَقِيقَةِ وَالرَّأْيِ',
-            goal: 'نَسْتَخْلِجُ الفِكْرَةَ الرَّئِيسَةَ وَالفَرْعِيَّةَ وَنُفَرِّقُ بَيْنَ الحَقِيقَةِ وَالرَّأْيِ.',
+            goal: 'نَسْتَخْلِصُ الفِكْرَةَ الرَّئِيسَةَ وَالفَرْعِيَّةَ وَنُفَرِّقُ بَيْنَ الحَقِيقَةِ وَالرَّأْيِ.',
             time: '١٤ دَقِيقَةً',
             lesson: '<div class="reading-box"><div class="reading-title">«شَجَرَةُ الزَّيْتُونِ المُبَارَكَةِ»</div>شَجَرَةُ الزَّيْتُونِ دَائِمَةُ الخُضْرَةِ، وَتُعَمِّرُ سِنِينَ طَوِيلَةً. يَقْطِفُ الفَلَّاحُونَ ثِمَارَهَا فِي الخَرِيفِ لِأَنَّهَا نَضِجَتْ، وَيَصْنَعُونَ مِنْهَا زَيْتًا صِحِّيًّا. أَرَى أَنَّهَا أَجْمَلُ شَجَرَةٍ فِي البُسْتَانِ!</div><div class="grid-2" style="margin-top:10px;"><div class="mini-card teal"><h4>حَقِيقَةٌ</h4><p>شَجَرَةُ الزَّيْتُونِ دَائِمَةُ الخُضْرَةِ.</p></div><div class="mini-card amber"><h4>رَأْيٌ</h4><p>أَرَى أَنَّهَا أَجْمَلُ شَجَرَةٍ فِي البُسْتَانِ.</p></div></div>',
             qs: [
@@ -1132,593 +1087,1425 @@
               { id: 'w4d4q3', type: 'mcq', p: 'أَيُّ كَلِمَةٍ تَبْدَأُ بِهَمْزَةِ قَطْعٍ؟', opts: ['اِسْتَمَعَ', 'أَكَلَ', 'اِبْتَسَمَ'], ans: 1, exp: '(أَكَلَ) هَمْزَتُهَا قَطْعٌ.' },
               { id: 'w4d4q4', type: 'mcq', p: 'كَلِمَةُ (رَمَى) مُضَارِعُهَا (يَرْمِي)، لِذَا تَنْتَهِي بِـ:', opts: ['أَلِفٍ مَقْصُورَةٍ (ى)', 'أَلِفٍ قَائِمَةٍ (ا)'], ans: 0, exp: 'الأَصْلُ يَاءٌ فَتُكْتَبُ (ى).' },
               { id: 'w4d4q5', type: 'fill', p: 'الفَتَى (____) سَاعَدَ الجَدَّةَ شُجَاعٌ.', opts: ['الَّذِي', 'الَّتِي'], ans: 0, exp: '(الَّذِي) لِلْمُفْرَدِ المُذَكَّرِ.' },
-              { id: 'w4d4q6', type: 'fill', p: 'إِنَّ (____) نَافِعٌ.', opts: ['العِلْمَ', 'العِلْمُ'], ans: 0, exp: '(إِنَّ) تَنْصِبُ المُرْكَنَ الأَوَّلَ (اِسْمَهَا).' }
+              { id: 'w4d4q6', type: 'fill', p: 'إِنَّ (____) نَافِعٌ.', opts: ['العِلْمَ', 'العِلْمُ'], ans: 0, exp: '(إِنَّ) تَنْصِبُ المُبْتَدَأَ (اِسْمَهَا).' }
             ]
           },
           5: { isWeekend: true, kind: 'fri', title: 'لُغْزُ الجُمُعَةِ الخِتَامِيُّ #٤', text: 'مَا الشَّيْءُ الَّذِي كُلَّمَا أَخَذْتَ مِنْهُ كَبُرَ؟', answer: 'الحُفْرَةُ! 🕳️' },
-          6: { isWeekend: true, kind: 'sat', title: 'أَبْيَاتٌ فِي جَمَالِ اللُّغَةِ العَرَبِيَّةِ #٤', text: '«أَنَا البَحْرُ فِي أَحْشَائِهِ الدُّرُّ كَامِنٌ — فَهَلْ سَأَلُوا الغَوَّاصَ عَنْ صَدَفَاتِي»', exp: 'بَيْتٌ شَهِيرٌ يُشَبِّهُ اللُّغَةَ العَرَبِيَّةَ بِالبَحْرِ المَلِيءِ بِاللَّآلِئِ وَالمَعَانِي الجَمِيلَةِ.' }
+          6: { isWeekend: true, kind: 'sat', title: 'أَبْيَاتٌ فِي جَمَالِ اللُّغَةِ العَرَبِيَّةِ #٤', text: '«أَنَا البَحْرُ فِي أَحْشَائِهِ الدُّرُّ كَامِنٌ — فَهَلْ سَاءَلُوا الغَوَّاصَ عَنْ صَدَفَاتِي»', exp: 'بَيْتٌ شَهِيرٌ يُشَبِّهُ اللُّغَةَ العَرَبِيَّةَ بِالبَحْرِ المَلِيءِ بِاللَّآلِئِ وَالمَعَانِي الجَمِيلَةِ.' }
         }
       };
 
-      function isWeekUnlocked(wk) {
-        if (wk === 1) return true;
-        return state.weeks[wk - 1].completedDays.length >= 5;
+/* ═════════ أدوات عامة ═════════ */
+const $ = (s, r) => (r || document).querySelector(s);
+const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const toArNum = v => String(v).replace(/[<>&"]/g, '').replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+const plain = s => String(s || '').replace(/[\u064B-\u065F\u0670\u0640]/g, '').replace(/\s+/g, ' ').trim();
+/* مقارنة إجابات: تتجاهل التشكيل وعلامات الترقيم الطرفية فقط (الهمزة والتاء تبقى) */
+const answerKey = s => plain(s).replace(/[.،؟!؛:«»"]/g, '').trim();
+const pad = n => String(n).padStart(2, '0');
+const dateKey = d => { d = d || new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
+const fromKey = k => { const p = k.split('-'); return new Date(+p[0], p[1] - 1, +p[2]); };
+const arDate = k => { const d = k ? fromKey(k) : new Date(); return toArNum(d.getDate() + '/' + (d.getMonth() + 1) + '/' + d.getFullYear()); };
+const MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+const uid = p => p + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+const isObj = v => v !== null && typeof v === 'object' && !Array.isArray(v);
+const seeded = (seed, arr) => { // خلط ثابت حسب البذرة
+  let h = 0; for (const c of String(seed)) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) { h = (h * 1103515245 + 12345) >>> 0; const j = (h >>> 16) % (i + 1); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+};
+const shuffle = a => seeded(Math.random(), a);
+
+/* سجل الأقسام والأوامر: كل زر يحمل data-action ويُعالج من مكان واحد */
+const Views = {};
+const Actions = {};
+
+/* ═════════ StorageManager: طبقة البيانات ═════════
+   بقية التطبيق لا تلمس localStorage مباشرة. الـ adapter يعيد Promise،
+   لذلك يمكن استبداله لاحقًا بمصدر سحابي دون تعديل وظائف الموقع. */
+const LocalAdapter = {
+  async get(k) { return localStorage.getItem(k); },
+  async set(k, v) { localStorage.setItem(k, v); },
+  async remove(k) { localStorage.removeItem(k); }
+};
+
+const StorageManager = {
+  VERSION: 5,
+  KEY: 'nadiAlDad:db',
+  BACKUP: 'nadiAlDad:db:backup',
+  RESTORE: 'nadiAlDad:db:restorepoint',
+  CORRUPT: 'nadiAlDad:db:corrupt',
+  LEGACY: 'nadiAlDad_v4_state',
+  adapter: LocalAdapter,
+  db: null,
+  lastRaw: '',
+  queue: Promise.resolve(),
+  blocked: false,
+
+  empty() {
+    return { version: this.VERSION, students: {}, activeId: null, session: false, theme: 'light', sound: true,
+      teacher: { pin: '' }, content: { overrides: {}, hidden: {}, extra: [] }, tests: [], migratedLegacy: false };
+  },
+
+  /* يتحقق من البيانات ويكمل الحقول الناقصة؛ يرمي خطأ إن كانت غير صالحة */
+  normalize(data) {
+    if (!isObj(data) || !isObj(data.students)) throw new Error('بنية البيانات غير صحيحة');
+    if (Number(data.version) > this.VERSION) throw new Error('النسخة أحدث من هذا التطبيق');
+    const db = Object.assign(this.empty(), data, { version: this.VERSION });
+    db.teacher = Object.assign({ pin: '' }, isObj(data.teacher) ? data.teacher : {});
+    const c = isObj(data.content) ? data.content : {};
+    db.content = { overrides: Object.fromEntries(Object.entries(isObj(c.overrides) ? c.overrides : {}).filter(([k, o]) => /^w[1-4]d[0-4]$/.test(k) && isObj(o) && Array.isArray(o.qs))), hidden: isObj(c.hidden) ? c.hidden : {},
+      extra: Array.isArray(c.extra) ? c.extra.filter(l => isObj(l) && /^[\w-]+$/.test(l.id) && Array.isArray(l.qs)) : [] };
+    db.tests = Array.isArray(data.tests) ? data.tests.filter(t => isObj(t) && /^[\w-]+$/.test(t.id)) : [];
+    const students = {};
+    Object.keys(data.students).forEach(id => {
+      const s = data.students[id];
+      if (!/^[\w-]+$/.test(id) || !isObj(s) || typeof s.name !== 'string') throw new Error('بيانات طالب غير صالحة');
+      students[id] = StudentManager.complete(Object.assign({}, s, { id }));
+    });
+    db.students = students;
+    if (!students[db.activeId]) { db.activeId = null; db.session = false; }
+    return db;
+  },
+
+  parse(raw) { try { return this.normalize(JSON.parse(raw)); } catch (e) { return null; } },
+
+  async load() {
+    let notice = '';
+    try {
+      const raw = await this.adapter.get(this.KEY);
+      let db = raw ? this.parse(raw) : null;
+      if (raw && !db) {
+        await this.adapter.set(this.CORRUPT, raw); // لا نحذف البيانات التالفة أبدًا
+        const bak = await this.adapter.get(this.BACKUP);
+        db = bak ? this.parse(bak) : null;
+        notice = db ? 'تعذرت قراءة البيانات، فاستُعيدت آخر نسخة سليمة.' : 'تعذرت قراءة البيانات، وحُفظت نسخة منها دون حذف.';
       }
+      this.db = db || this.empty();
+      this.lastRaw = db && raw ? raw : '';
+      await this.migrateLegacy();
+    } catch (e) {
+      this.db = this.db || this.empty();
+      this.blocked = true;
+      notice = 'التخزين المحلي غير متاح؛ لن يُحفظ التقدم بعد إغلاق الصفحة.';
+    }
+    return notice;
+  },
 
-      function getTotalCompletedDays() {
-        return [1, 2, 3, 4].reduce(function (sum, w) {
-          return sum + state.weeks[w].completedDays.length;
-        }, 0);
-      }
+  save() {
+    const raw = JSON.stringify(this.db);
+    const prev = this.lastRaw;
+    this.lastRaw = raw;
+    this.queue = this.queue.then(async () => {
+      if (prev && prev !== raw) await this.adapter.set(this.BACKUP, prev).catch(() => {});
+      await this.adapter.set(this.KEY, raw);
+    }).catch(() => NotificationManager.toast('تعذر الحفظ: مساحة التخزين ممتلئة أو محجوبة. صدّروا نسخة احتياطية.', 'err'));
+    return this.queue;
+  },
 
-      function showToast(msg) {
-        const el = document.getElementById('toast');
-        el.textContent = msg;
-        el.classList.add('show');
-        clearTimeout(showToast.t);
-        showToast.t = setTimeout(function () { el.classList.remove('show'); }, 2800);
-      }
-
-      function launchConfetti() {
-        const canvas = document.getElementById('confetti-canvas');
-        const ctx = canvas.getContext('2d');
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-        const colors = ['#0D9488', '#14B8A6', '#F59E0B', '#FB7185', '#6366F1', '#0284C7'];
-        const items = Array.from({ length: 75 }, function () {
-          return { x: Math.random() * canvas.width, y: -10 - Math.random() * 60, s: 5 + Math.random() * 5, dx: -2 + Math.random() * 4, dy: 2.5 + Math.random() * 3.8, c: colors[Math.floor(Math.random() * colors.length)] };
-        });
-        let frames = 0;
-        function tick() {
-          ctx.clearRect(0, 0, canvas.width, canvas.height);
-          items.forEach(function (p) { ctx.fillStyle = p.c; ctx.fillRect(p.x, p.y, p.s, p.s); p.x += p.dx; p.y += p.dy; });
-          frames += 1;
-          if (frames < 95) requestAnimationFrame(tick);
-          else ctx.clearRect(0, 0, canvas.width, canvas.height);
-        }
-        tick();
-      }
-
-      function updateLiveDate() {
-        const now = new Date();
-        const months = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
-        const dIdx = now.getDay();
-        const key = now.getFullYear() + '-' + now.getMonth() + '-' + now.getDate();
-        document.getElementById('liveDateText').textContent =
-          'اليَوْمُ: ' + DAY_META[dIdx].name + ' — ' + toArNum(now.getDate()) + ' ' + months[now.getMonth()] + ' ' + getArabicYear(now);
-        syncCopyrightYears(now);
-        if (lastDateKey && lastDateKey !== key) {
-          todayIndex = dIdx;
-          renderDaysBar();
-        }
-        lastDateKey = key;
-      }
-
-      function checkBadges() {
-        function grant(id, title) {
-          if (state.earnedBadges.indexOf(id) === -1) {
-            state.earnedBadges.push(id);
-            showToast('فَتَحْتُمْ وِسَامَ: ' + title + ' 🏅');
-          }
-        }
-        const total = getTotalCompletedDays();
-        const sunCount = [1, 2, 3, 4].filter(function (w) { return state.weeks[w].completedDays.indexOf(0) !== -1; }).length;
-        const monCount = [1, 2, 3, 4].filter(function (w) { return state.weeks[w].completedDays.indexOf(1) !== -1; }).length;
-        const tueCount = [1, 2, 3, 4].filter(function (w) { return state.weeks[w].completedDays.indexOf(2) !== -1; }).length;
-        const wedCount = [1, 2, 3, 4].filter(function (w) { return state.weeks[w].completedDays.indexOf(3) !== -1; }).length;
-        const thuPassed = [1, 2, 3, 4].some(function (w) { return state.weeks[w].thuScore >= Math.ceil(CURRICULUM[w][4].qs.length * 0.6); });
-
-        if (total >= 1) grant('starter_star', 'نَجْمُ البِدَايَةِ');
-        if (state.loginFirstTry) grant('login_master', 'مُتْقِنُ كَلِمَةِ الدُّخُولِ');
-        if (monCount >= 1) grant('spelling_ace', 'مُتْقِنُ الإِمْلَاءِ');
-        if (thuPassed) grant('challenge_hero', 'بَطَلُ التَّحَدِّي الأُسْبُوعِيِّ');
-        if (sunCount >= 1) grant('reading_star', 'قَارِئٌ مُبْدِعٌ');
-        if (tueCount >= 1) grant('grammar_hero', 'مُهَنْدِسُ الجُمَلِ');
-        if (wedCount >= 1) grant('vocab_star', 'صَانِعُ التَّعْبِيرِ');
-        if (state.weeks[1].completedDays.length >= 5) grant('week1_champ', 'عَبْقَرِيُّ التَّأْسِيسِ');
-        if (state.weeks[3].completedDays.length >= 5) grant('week3_champ', 'فَارِسُ الإِتْقَانِ');
-        if (total >= 20) grant('month_legend', 'بَطَلُ نَادِي الضَّادِ');
-        saveState();
-      }
-
-      function renderSummary() {
-        const wDone = state.weeks[activeWeek].completedDays.length;
-        const wPct = Math.round((wDone / 5) * 100);
-        const mDone = getTotalCompletedDays();
-        const mPct = Math.round((mDone / 20) * 100);
-
-        document.getElementById('weekProgressLabel').textContent = WEEK_META[activeWeek].label + ': ' + toArNum(wDone) + ' مِن ٥ أَيَّامٍ';
-        document.getElementById('weekProgressPct').textContent = toArNum(wPct) + '٪';
-        document.getElementById('weekProgressFill').style.width = wPct + '%';
-
-        document.getElementById('monthProgressLabel').textContent = 'تَقَدُّمُ الشَّهْرِ: ' + toArNum(mDone) + ' مِن ٢٠ دَرْسًا';
-        document.getElementById('monthProgressPct').textContent = toArNum(mPct) + '٪';
-        document.getElementById('monthProgressFill').style.width = mPct + '%';
-
-        document.getElementById('statStars').textContent = toArNum(state.stars);
-        document.getElementById('statPoints').textContent = toArNum(state.points);
-        document.getElementById('statBadges').textContent = toArNum(state.earnedBadges.length) + '/١٠';
-
-        const nm = state.studentName && state.studentName.trim() ? state.studentName.trim() : 'بَطَلَ الضَّادِ';
-        document.getElementById('headerStudentName').textContent = 'مَرْحَبًا، ' + nm;
-      }
-
-      function renderWeeksBar() {
-        const grid = document.getElementById('weeksGrid');
-        grid.innerHTML = [1, 2, 3, 4].map(function (wk) {
-          const m = WEEK_META[wk];
-          const unlocked = isWeekUnlocked(wk);
-          const done = state.weeks[wk].completedDays.length;
-          const isComp = done >= 5;
-          const isAct = wk === activeWeek;
-          let badge = toArNum(done) + '/٥';
-          if (!unlocked) badge = ICONS.lock + ' مُقْفَلٌ — ' + toArNum(5 - state.weeks[wk - 1].completedDays.length) + ' مُتَبَقٍّ';
-          else if (isComp) badge = 'مُكْتَمِلٌ ✓';
-          return (
-            '<button type="button" class="week-tab ' + (!unlocked ? 'locked ' : '') + (isComp ? 'completed ' : '') + (isAct ? 'active' : '') + '"' +
-            ' style="--wk-color:' + m.color + ';--wk-bg:' + m.bg + ';" data-wk="' + wk + '">' +
-            '<div class="week-tab-top"><span class="week-num">' + m.label + '</span><span class="week-status">' + badge + '</span></div>' +
-            '<div class="week-stage">' + m.stage + '</div>' +
-            '<div class="week-sub">' + m.sub + '</div></button>'
-          );
-        }).join('');
-
-        grid.querySelectorAll('.week-tab').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            const wk = Number(btn.dataset.wk);
-            if (!isWeekUnlocked(wk)) {
-              const rem = 5 - state.weeks[wk - 1].completedDays.length;
-              showToast('أَكْمِلُوا ' + toArNum(rem) + ' أَيَّامٍ مُتَبَقِّيَةٍ فِي ' + WEEK_META[wk - 1].label + ' لِفَتْحِ ' + WEEK_META[wk].label + '!');
-              return;
-            }
-            activeWeek = wk;
-            state.activeWeek = wk;
-            saveState();
-            renderSummary();
-            renderWeeksBar();
-            renderDaysBar();
-            renderDayContent();
-          });
-        });
-      }
-
-      function renderDaysBar() {
-        const wState = state.weeks[activeWeek];
-        const grid = document.getElementById('daysGrid');
-        grid.innerHTML = DAY_META.map(function (d) {
-          const isToday = d.id === todayIndex;
-          const isAct = d.id === activeDay;
-          const isDone = wState.completedDays.indexOf(d.id) !== -1;
-          return (
-            '<button type="button" class="day-tab ' + (d.isWeekend ? 'weekend ' : '') + (isAct ? 'active' : '') + '"' +
-            ' style="--day-accent:' + d.accent + ';--day-bg:' + d.bg + ';" data-day="' + d.id + '">' +
-            (isToday ? '<span class="today-pill">اليَوْمُ</span>' : '') +
-            (isDone && !d.isWeekend ? '<span class="done-badge">' + ICONS.check + '</span>' : '') +
-            '<span class="day-icon">' + d.icon + '</span>' +
-            '<span class="day-name">' + d.name + '</span>' +
-            (d.isWeekend ? '<span class="weekend-tag">إِجَازَةٌ</span>' : '<span class="day-topic">' + d.short + '</span>') +
-            '</button>'
-          );
-        }).join('');
-        grid.querySelectorAll('.day-tab').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            activeDay = Number(btn.dataset.day);
-            renderDaysBar();
-            renderDayContent();
-          });
-        });
-      }
-
-      function renderBadges() {
-        document.getElementById('badgesGrid').innerHTML = BADGES.map(function (b) {
-          const ok = state.earnedBadges.indexOf(b.id) !== -1;
-          return (
-            '<div class="badge-card ' + (ok ? 'unlocked' : '') + '">' +
-            '<div class="badge-icon">' + b.icon + '</div>' +
-            '<div class="badge-title">' + b.title + '</div>' +
-            '<div class="badge-desc">' + b.desc + '</div>' +
-            (ok ? '<span class="badge-pill">مُكْتَسَبٌ ✓</span>' : '') +
-            '</div>'
-          );
-        }).join('');
-      }
-
-      function renderDayContent() {
-        const box = document.getElementById('dayContent');
-        const dm = DAY_META[activeDay];
-        const wkData = CURRICULUM[activeWeek][activeDay];
-        const wState = state.weeks[activeWeek];
-
-        if (dm.isWeekend) {
-          const isFri = wkData.kind === 'fri';
-          box.innerHTML =
-            '<div class="weekend-hero">' +
-            '<h2>' + WEEK_META[activeWeek].label + ' — ' + (isFri ? 'جُمُعَةٌ مُبَارَكَةٌ!' : 'سَبْتٌ هَادِئٌ!') + '</h2>' +
-            '<p>إِجَازَةُ نِهَايَةِ الأُسْبُوعِ — لَا تُوجَدُ دُرُوسٌ إِلْزَامِيَّةٌ، اسْتَمْتِعُوا بِنَشَاطٍ إِثْرَائِيٍّ لَطِيفٍ.</p></div>' +
-            '<section class="card"><h2 class="card-heading">مُلَخَّصُ إِنْجَازِ ' + WEEK_META[activeWeek].label + '</h2>' +
-            '<div class="grid-4">' +
-            '<div class="mini-card teal"><h4>أَيَّامُ الأُسْبُوعِ</h4><p><strong>' + toArNum(wState.completedDays.length) + ' / ٥</strong></p></div>' +
-            '<div class="mini-card amber"><h4>إِجْمَالِيُّ النُّجُومِ</h4><p><strong>' + toArNum(state.stars) + '</strong></p></div>' +
-            '<div class="mini-card sky"><h4>إِجْمَالِيُّ النِّقَاطِ</h4><p><strong>' + toArNum(state.points) + '</strong></p></div>' +
-            '<div class="mini-card indigo"><h4>تَحَدِّي الخَمِيسِ</h4><p><strong>' + toArNum(wState.thuScore) + ' / ' + toArNum(CURRICULUM[activeWeek][4].qs.length) + '</strong></p></div>' +
-            '</div></section>' +
-            '<section class="card">' +
-            '<h3 style="font-weight:800;color:' + (isFri ? '#B45309' : '#0F766E') + ';margin-bottom:8px;">' + wkData.title + '</h3>' +
-            '<p style="font-size:1.08rem;font-weight:700;margin-bottom:10px;">' + wkData.text + '</p>' +
-            (isFri
-              ? '<button type="button" class="util-btn btn-print" id="btnRevealRiddle">إِظْهَارُ الإِجَابَةِ</button><p id="riddleAns" style="display:none;margin-top:10px;font-weight:800;color:#065F46;font-size:1.1rem;">' + wkData.answer + '</p>'
-              : '<p style="font-weight:600;color:#334155;">' + wkData.exp + '</p>') +
-            '</section>';
-          const rb = document.getElementById('btnRevealRiddle');
-          if (rb) rb.addEventListener('click', function () { document.getElementById('riddleAns').style.display = 'block'; });
-          return;
-        }
-
-        const isDone = wState.completedDays.indexOf(activeDay) !== -1;
-        const isChallenge = Boolean(wkData.isChallenge);
-        let challengeBanner = '';
-        if (isChallenge) {
-          const maxQ = wkData.qs.length;
-          const pct = Math.round((wState.thuScore / maxQ) * 100);
-          challengeBanner =
-            '<div class="score-banner"><div><div style="font-size:0.84rem;font-weight:800;color:#4338CA;">نَتِيجَةُ التَّحَدِّي</div>' +
-            '<div class="score-big">' + toArNum(wState.thuScore) + ' / ' + toArNum(maxQ) + ' (' + toArNum(pct) + '٪)</div></div>' +
-            '<button type="button" class="small-reset-btn" id="btnRetryChallenge">إِعَادَةُ التَّحَدِّي</button></div>';
-        }
-
-        const qsHtml = wkData.qs.map(function (q, idx) {
-          const saved = wState.answers[q.id];
-          const answered = saved !== undefined;
-          const ok = saved === q.ans;
-          const wrap = q.type === 'fill' ? 'fill-row' : 'options-grid';
-          const cls = q.type === 'fill' ? 'fill-btn' : 'opt-btn';
-          const optsHtml = q.opts.map(function (o, oi) {
-            let st = '';
-            if (answered) {
-              if (oi === q.ans) st = 'correct';
-              else if (oi === saved) st = 'wrong';
-            }
-            return '<button type="button" class="' + cls + ' ' + st + '" data-qid="' + q.id + '" data-oi="' + oi + '" ' + (answered ? 'disabled' : '') + '>' + o + '</button>';
-          }).join('');
-          return (
-            '<div class="q-card"><div class="q-meta"><span class="q-tag">النَّشَاطُ ' + toArNum(idx + 1) + '</span></div>' +
-            '<div class="q-prompt">' + q.p + '</div><div class="' + wrap + '">' + optsHtml + '</div>' +
-            (answered ? '<div class="feedback ' + (ok ? 'ok' : 'err') + '"><span>' + (ok ? '✓' : '✕') + '</span><span>' + (ok ? 'أَحْسَنْتُمْ! ' : 'رَاجِعُوا القَاعِدَةَ: ') + q.exp + '</span></div>' : '') +
-            '</div>'
-          );
-        }).join('');
-
-        let sortHtml = '';
-        if (wkData.sort) {
-          const sd = wkData.sort;
-          const sKey = activeWeek + '_' + activeDay;
-          if (!wState.sorting[sKey]) wState.sorting[sKey] = {};
-          const placed = wState.sorting[sKey];
-          const sel = selectedWord[sKey];
-          const unplaced = sd.items.filter(function (it) { return !placed[it.w]; });
-          sortHtml =
-            '<div class="q-card"><div class="q-meta"><span class="q-tag">تَصْنِيفُ الكَلِمَاتِ بِالنَّقْرِ</span>' +
-            '<button type="button" class="small-reset-btn" id="btnResetSort">إِعَادَةُ التَّرْتِيبِ</button></div>' +
-            '<div class="q-prompt">' + sd.title + '</div>' +
-            '<div class="word-bank">' +
-            (unplaced.length
-              ? unplaced.map(function (it) { return '<button type="button" class="sort-chip ' + (sel === it.w ? 'selected' : '') + '" data-word="' + it.w + '">' + it.w + '</button>'; }).join('')
-              : '<span style="color:#059669;font-weight:800;">أَحْسَنْتُمْ! صَنَّفْتُمْ جَمِيعَ الكَلِمَاتِ!</span>') +
-            '</div><div class="buckets-grid">' +
-            sd.buckets.map(function (b) {
-              const inside = sd.items.filter(function (it) { return placed[it.w] === b.id; });
-              return '<div class="bucket" data-bid="' + b.id + '"><div class="bucket-title">' + b.l + '</div><div class="bucket-items">' +
-                inside.map(function (it) { return '<span class="sort-chip placed">✓ ' + it.w + '</span>'; }).join('') + '</div></div>';
-            }).join('') +
-            '</div><div id="sortFeedback"></div></div>';
-        }
-
-        const nextDay = DAY_META[(activeDay + 1) % 7];
-        box.innerHTML =
-          '<div style="--day-accent:' + dm.accent + ';--day-bg:' + dm.bg + ';">' +
-          '<section class="card goal-card"><div>' +
-          '<span class="goal-kicker">' + WEEK_META[activeWeek].stage + ' • يَوْمُ ' + dm.name + '</span>' +
-          '<h2 class="goal-title">' + wkData.title + '</h2><p>' + wkData.goal + '</p></div>' +
-          '<div class="time-pill">الوَقْتُ المُقَدَّرُ: ' + wkData.time + '</div></section>' +
-          '<section class="card"><h2 class="card-heading"><span class="heading-icon">' + dm.icon + '</span><span>الشَّرْحُ المُبَسَّطُ</span></h2>' + wkData.lesson + '</section>' +
-          '<section class="card"><h2 class="card-heading"><span class="heading-icon">' + ICONS.spark + '</span><span>النَّشَاطُ التَّفَاعُلِيُّ</span></h2>' + challengeBanner + qsHtml + sortHtml + '</section>' +
-          '<div class="completion-bar"><div><strong>' + (isDone ? 'أَنْجَزْتُمْ دَرْسَ اليَوْمِ بِنَجَاحٍ! ✅' : 'هَلْ أَتْمَمْتُمْ دَرْسَ اليَوْمِ؟') + '</strong></div>' +
-          '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
-          '<button type="button" class="btn-complete ' + (isDone ? 'done' : '') + '" id="btnCompleteDay">' + (isDone ? 'تَمَّ الإِنْجَازُ ✓' : 'أَنْهَيْتُ دَرْسَ اليَوْمِ') + '</button>' +
-          '<button type="button" class="btn-next" id="btnNextDay">الاِنْتِقَالُ إِلَى ' + nextDay.name + ' ←</button>' +
-          '</div></div></div>';
-
-        box.querySelectorAll('[data-qid]').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            const qid = btn.dataset.qid;
-            const oi = Number(btn.dataset.oi);
-            const qObj = wkData.qs.find(function (x) { return x.id === qid; });
-            wState.answers[qid] = oi;
-            if (qObj && oi === qObj.ans) state.points += 5;
-            if (isChallenge) {
-              wState.thuScore = wkData.qs.filter(function (x) { return wState.answers[x.id] === x.ans; }).length;
-            }
-            saveState();
-            checkBadges();
-            renderSummary();
-            renderBadges();
-            renderDayContent();
-          });
-        });
-
-        if (wkData.sort) {
-          const sKey = activeWeek + '_' + activeDay;
-          box.querySelectorAll('.sort-chip[data-word]').forEach(function (chip) {
-            chip.addEventListener('click', function () {
-              selectedWord[sKey] = chip.dataset.word;
-              renderDayContent();
-            });
-          });
-          box.querySelectorAll('.bucket').forEach(function (bk) {
-            bk.addEventListener('click', function () {
-              const w = selectedWord[sKey];
-              const fb = document.getElementById('sortFeedback');
-              if (!w) { if (fb) fb.innerHTML = '<div class="feedback err">اخْتَارُوا كَلِمَةً أَوَّلًا!</div>'; return; }
-              const item = wkData.sort.items.find(function (i) { return i.w === w; });
-              if (item && item.b === bk.dataset.bid) {
-                wState.sorting[sKey][w] = item.b;
-                selectedWord[sKey] = null;
-                state.points += 3;
-                saveState();
-                renderSummary();
-                renderDayContent();
-              } else if (fb) {
-                fb.innerHTML = '<div class="feedback err">حَاوِلُوا وَضْعَهَا فِي سَلَّةٍ أُخْرَى!</div>';
-              }
-            });
-          });
-          const rs = document.getElementById('btnResetSort');
-          if (rs) rs.addEventListener('click', function () { wState.sorting[sKey] = {}; selectedWord[sKey] = null; saveState(); renderDayContent(); });
-        }
-
-        const rCh = document.getElementById('btnRetryChallenge');
-        if (rCh) rCh.addEventListener('click', function () {
-          wkData.qs.forEach(function (q) { delete wState.answers[q.id]; });
-          wState.thuScore = 0;
-          saveState();
-          renderDayContent();
-        });
-
-        const compBtn = document.getElementById('btnCompleteDay');
-        if (compBtn) compBtn.addEventListener('click', function () {
-          if (wState.completedDays.indexOf(activeDay) === -1) {
-            wState.completedDays.push(activeDay);
-            state.stars += 2;
-            state.points += 20;
-            saveState();
-            checkBadges();
-            launchConfetti();
-            showToast('أَنْجَزْتُمْ دَرْسَ اليَوْمِ بِنَجَاحٍ! (+٢ نَجْمَةٍ وَ +٢٠ نُقْطَةً)');
-            if (wState.completedDays.length === 5 && activeWeek < 4) {
-              pendingUnlockWeek = activeWeek + 1;
-              document.getElementById('unlockBody').textContent = 'أَكْمَلْتُمْ ٥/٥ أَيَّامٍ فِي ' + WEEK_META[activeWeek].label + '! أَصْبَحَتْ ' + WEEK_META[pendingUnlockWeek].stage + ' مَفْتُوحَةً الآنَ.';
-              document.getElementById('unlockModal').classList.add('open');
-            }
-            renderSummary();
-            renderWeeksBar();
-            renderDaysBar();
-            renderBadges();
-            renderDayContent();
-          }
-        });
-
-        const nextBtn = document.getElementById('btnNextDay');
-        if (nextBtn) nextBtn.addEventListener('click', function () {
-          activeDay = (activeDay + 1) % 7;
-          renderDaysBar();
-          renderDayContent();
-          window.scrollTo({ top: 180, behavior: 'smooth' });
-        });
-      }
-
-      /* Login Gate */
-      let currentLevel = 'easy';
-      let currentWordObj = LOGIN_WORDS.easy[0];
-      let attempts = 0;
-
-      function normalizeStrict(s) {
-        return String(s || '').replace(/[\u064B-\u065F\u0670\u0640]/g, '').trim();
-      }
-
-      function pickUnusedWord(level) {
-        const all = LOGIN_WORDS[level];
-        if (!Array.isArray(state.usedWords[level])) state.usedWords[level] = [];
-        let pool = all.filter(function (x) { return state.usedWords[level].indexOf(x.p) === -1; });
-        if (!pool.length) {
-          state.usedWords[level] = [];
-          pool = all;
-        }
-        currentWordObj = pool[Math.floor(Math.random() * pool.length)];
-        state.usedWords[level].push(currentWordObj.p);
-        saveState();
-
-        document.getElementById('targetWordDisplay').textContent = currentWordObj.w;
-        document.getElementById('masteryInput').value = '';
-        document.getElementById('masteryInput').classList.remove('success');
-        document.getElementById('loginFeedback').innerHTML = '';
-        attempts = 0;
-        renderTiles('');
-      }
-
-      function renderTiles(raw) {
-        const t = currentWordObj.p;
-        const u = normalizeStrict(raw);
-        const len = Math.max(t.length, u.length);
-        let html = '';
-        for (let i = 0; i < len; i += 1) {
-          if (i < t.length) {
-            if (u[i] === undefined) html += '<div class="letter-tile">•</div>';
-            else if (u[i] === t[i]) html += '<div class="letter-tile match">' + u[i] + '</div>';
-            else html += '<div class="letter-tile mismatch">' + u[i] + '</div>';
-          } else {
-            html += '<div class="letter-tile extra">' + u[i] + '</div>';
-          }
-        }
-        document.getElementById('letterTiles').innerHTML = html;
-      }
-
-      function diagnoseError(typed, target) {
-        if (!typed) return 'يُرْجَى كِتَابَةُ الكَلِمَةِ أَوَّلًا.';
-        if (target.indexOf('ة') !== -1 && typed.indexOf('ه') !== -1 && typed.indexOf('ة') === -1) return 'انْتَبِهُوا! تَنْتَهِي الكَلِمَةُ بِتَاءٍ مَرْبُوطَةٍ (ة) وَلَيْسَ هَاءً (ه).';
-        if ((target.indexOf('أ') !== -1 || target.indexOf('إ') !== -1 || target.indexOf('آ') !== -1) && typed.indexOf('ا') !== -1) return 'انْتَبِهُوا لِشَكْلِ الهَمْزَةِ (أ / إ / آ) مُقَابِلَ الأَلِفِ العَادِيَّةِ (ا).';
-        if (target.indexOf('ى') !== -1 && typed.indexOf('ي') !== -1) return 'انْتَبِهُوا لِلْأَلِفِ المَقْصُورَةِ (ى) مُقَابِلَ اليَاءِ (ي).';
-        if (typed.length !== target.length) return 'عَدَدُ الحُرُوفِ غَيْرُ مُطَابِقٍ — تَأَكَّدُوا مِنْ عَدَمِ نَقْصٍ أَوْ زِيَادَةِ حَرْفٍ.';
-        return 'رَاجِعُوا الحُرُوفَ المُلَوَّنَةَ بِالأَحْمَرِ وَحَاوِلُوا مَرَّةً أُخْرَى.';
-      }
-
-      document.querySelectorAll('.level-pill').forEach(function (pill) {
-        pill.addEventListener('click', function () {
-          document.querySelectorAll('.level-pill').forEach(function (p) { p.classList.remove('active'); });
-          pill.classList.add('active');
-          currentLevel = pill.dataset.level;
-          pickUnusedWord(currentLevel);
-        });
+  /* ترحيل تقدم النسخة الأصلية مرة واحدة، مع إبقاء المفتاح القديم كما هو */
+  async migrateLegacy() {
+    if (this.db.migratedLegacy) return;
+    const raw = await this.adapter.get(this.LEGACY);
+    if (!raw) return;
+    let old; try { old = JSON.parse(raw); } catch (e) { return; }
+    if (!isObj(old)) return;
+    const s = StudentManager.create(String(old.studentName || 'بَطَلُ الضَّادِ').slice(0, 32), '', this.db);
+    s.stars = Number(old.stars) || 0;
+    s.points = Number(old.points) || 0;
+    s.badges = Array.isArray(old.earnedBadges) ? old.earnedBadges.slice() : [];
+    s.loginFirstTry = !!old.loginFirstTry;
+    s.ledger.migrated = { p: s.points, s: s.stars, d: '' };
+    [1, 2, 3, 4].forEach(w => {
+      const o = old.weeks && old.weeks[w];
+      if (!isObj(o)) return;
+      s.weeks[w] = Object.assign(StudentManager.week(), o);
+      s.weeks[w].completedDays.forEach(d => { s.ledger['lesson:w' + w + 'd' + d] = { p: 0, s: 0, d: '' }; });
+      Object.keys(s.weeks[w].answers).forEach(q => { s.ledger['q:' + q] = { p: 0, s: 0, d: '' }; });
+      Object.keys(s.weeks[w].sorting).forEach(k => {
+        Object.keys(s.weeks[w].sorting[k]).forEach(word => { s.ledger['sort:w' + w + 'd' + k.split('_')[1] + ':' + word] = { p: 0, s: 0, d: '' }; });
       });
+    });
+    this.db.activeId = s.id;
+    this.db.session = !!old.isLoggedIn;
+    this.db.migratedLegacy = true;
+    await this.save();
+  },
 
-      document.getElementById('btnShuffleWord').addEventListener('click', function () { pickUnusedWord(currentLevel); });
+  exportJSON() {
+    const copy = JSON.parse(JSON.stringify(this.db));
+    copy.teacher = { pin: '' };
+    return JSON.stringify({ app: 'nadiAlDad', exportedAt: new Date().toISOString(), data: copy }, null, 2);
+  },
 
-      ['copy', 'cut', 'contextmenu'].forEach(function (ev) {
-        document.getElementById('targetWordCard').addEventListener(ev, function (e) { e.preventDefault(); });
+  validateImport(text) {
+    const file = JSON.parse(text);
+    if (!isObj(file) || file.app !== 'nadiAlDad') throw new Error('هذا ليس ملف نسخة احتياطية لمنصة نادي الضاد');
+    return this.normalize(file.data);
+  },
+
+  async replace(db) {
+    await this.adapter.set(this.RESTORE, JSON.stringify(this.db));
+    db.teacher = this.db.teacher;
+    db.session = false;
+    this.db = db;
+    await this.save();
+  },
+
+  async restorePoint() {
+    const raw = await this.adapter.get(this.RESTORE);
+    const db = raw ? this.parse(raw) : null;
+    if (db) await this.replace(db);
+    return !!db;
+  }
+};
+
+/* ═════════ StudentManager ═════════ */
+const AVATARS = ['🦁', '🦉', '🐬', '🦊', '🐼', '🦄', '🐝', '🌟', '🚀', '📚'];
+const GRADES = ['الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع فأعلى'];
+
+const StudentManager = {
+  week: () => ({ completedDays: [], answers: {}, sorting: {}, thuScore: 0 }),
+  complete(s) {
+    const d = { name: '', grade: '', avatar: '🦁', created: dateKey(), stars: 0, points: 0, badges: [], badgeDates: {}, ledger: {}, activity: {},
+      activeWeek: 1, usedWords: {}, loginFirstTry: false, unlockOverride: 1, lastLesson: '', challenges: {}, favorites: [], stories: {},
+      writings: [], results: [], stats: {}, notes: [], certificates: {}, extraDone: [] };
+    const out = Object.assign(d, s);
+    Object.keys(d).forEach(k => { // حماية من أنواع خاطئة في الملفات المستوردة
+      const def = StudentManager.defaultsType(k);
+      if (def === 'array' && !Array.isArray(out[k])) out[k] = [];
+      if (def === 'object' && !isObj(out[k])) out[k] = {};
+      if (def === 'number') out[k] = Number(out[k]) || 0;
+      if (def === 'string') out[k] = String(out[k] == null ? '' : out[k]);
+    });
+    const weeks = isObj(s.weeks) ? s.weeks : {};
+    out.weeks = {};
+    [1, 2, 3, 4].forEach(w => {
+      const o = Object.assign(StudentManager.week(), isObj(weeks[w]) ? weeks[w] : {});
+      if (!Array.isArray(o.completedDays)) o.completedDays = [];
+      o.completedDays = Array.from(new Set(o.completedDays.map(Number))).filter(n => n >= 0 && n <= 4);
+      if (!isObj(o.answers)) o.answers = {};
+      if (!isObj(o.sorting)) o.sorting = {};
+      o.thuScore = Number(o.thuScore) || 0;
+      out.weeks[w] = o;
+    });
+    if (![1, 2, 3, 4].includes(out.activeWeek)) out.activeWeek = 1;
+    return out;
+  },
+  defaultsType(k) {
+    if (['badges', 'favorites', 'writings', 'results', 'notes', 'extraDone'].includes(k)) return 'array';
+    if (['badgeDates', 'ledger', 'activity', 'usedWords', 'challenges', 'stories', 'stats', 'certificates'].includes(k)) return 'object';
+    if (['stars', 'points', 'activeWeek', 'unlockOverride'].includes(k)) return 'number';
+    if (['name', 'grade', 'avatar', 'created', 'lastLesson'].includes(k)) return 'string';
+    return '';
+  },
+  create(name, grade, db) {
+    db = db || StorageManager.db;
+    const s = this.complete({ id: uid('s'), name, grade });
+    db.students[s.id] = s;
+    return s;
+  },
+  list: () => Object.values(StorageManager.db.students),
+  current: () => StorageManager.db.students[StorageManager.db.activeId] || null,
+  findByName(name) { return this.list().find(s => plain(s.name) === plain(name)); },
+  remove(id) {
+    const db = StorageManager.db;
+    delete db.students[id];
+    if (db.activeId === id) { db.activeId = null; db.session = false; }
+    StorageManager.save();
+  }
+};
+
+/* ═════════ NotificationManager ═════════ */
+const NotificationManager = {
+  ctx: null,
+  toast(msg, type) {
+    const box = $('#toasts');
+    const el = document.createElement('div');
+    el.className = 'toast show ' + (type || '');
+    el.textContent = msg;
+    box.appendChild(el);
+    while (box.children.length > 3) box.firstChild.remove();
+    setTimeout(() => el.remove(), 3200);
+  },
+  push(msg, type) {
+    this.toast(msg, type);
+    const s = StudentManager.current();
+    if (!s) return;
+    s.notes.unshift({ m: msg, d: dateKey(), r: false });
+    s.notes.length = Math.min(s.notes.length, 30);
+  },
+  sound(kind) {
+    if (!StorageManager.db.sound) return;
+    try {
+      this.ctx = this.ctx || new (window.AudioContext || window.webkitAudioContext)();
+      if (this.ctx.state === 'suspended') this.ctx.resume();
+      const notes = { ok: [660, 880], err: [220, 180], win: [523, 659, 784, 1047], move: [440, 550] }[kind] || [440];
+      notes.forEach((f, i) => {
+        const o = this.ctx.createOscillator(), g = this.ctx.createGain(), t = this.ctx.currentTime + i * 0.11;
+        o.frequency.value = f; g.gain.setValueAtTime(0.09, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.18);
+        o.connect(g).connect(this.ctx.destination); o.start(t); o.stop(t + 0.2);
       });
+    } catch (e) { /* الصوت اختياري */ }
+  }
+};
 
-      ['paste', 'drop'].forEach(function (ev) {
-        document.getElementById('masteryInput').addEventListener(ev, function (e) {
-          e.preventDefault();
-          document.getElementById('loginFeedback').innerHTML = '<div class="feedback err">اكْتُبُوا الكَلِمَةَ بِأَنْفُسِكُمْ دُونَ نَسْخٍ أَوْ لَصْقٍ!</div>';
-        });
-      });
+/* ═════════ Modal ═════════ */
+const Modal = {
+  onOk: null,
+  open(html) { $('#modalBody').innerHTML = html; $('#modal').classList.add('open'); const f = $('#modal input, #modal textarea, #modal button'); if (f) f.focus(); },
+  close() { this.onOk = null; $('#modal').classList.remove('open'); },
+  confirm(text, onOk, okLabel) {
+    this.open('<p class="q-prompt">' + esc(text) + '</p><div class="modal-actions"><button class="btn-danger" data-action="modalOk">' + esc(okLabel || 'تأكيد') + '</button><button class="btn-neutral" data-action="modalClose">إلغاء</button></div>');
+    this.onOk = onOk;
+  }
+};
+Actions.modalClose = () => Modal.close();
+Actions.modalOk = () => { const f = Modal.onOk; Modal.close(); if (f) f(); };
 
-      document.getElementById('masteryInput').addEventListener('input', function (e) { renderTiles(e.target.value); });
+/* ═════════ ThemeManager ═════════ */
+const ThemeManager = {
+  apply() { document.documentElement.dataset.theme = StorageManager.db.theme === 'dark' ? 'dark' : 'light'; },
+  toggle() { StorageManager.db.theme = StorageManager.db.theme === 'dark' ? 'light' : 'dark'; StorageManager.save(); this.apply(); }
+};
 
-      document.getElementById('loginForm').addEventListener('submit', function (e) {
-        e.preventDefault();
-        const typed = normalizeStrict(document.getElementById('masteryInput').value);
-        attempts += 1;
-        if (typed === currentWordObj.p) {
-          document.getElementById('masteryInput').classList.add('success');
-          state.isLoggedIn = true;
-          state.studentName = document.getElementById('studentNameInput').value.trim();
-          if (attempts === 1 && !state.loginFirstTry) {
-            state.loginFirstTry = true;
-            state.points += 15;
-          }
-          saveState();
-          checkBadges();
-          renderSummary();
-          renderBadges();
-          launchConfetti();
-          document.getElementById('loginFeedback').innerHTML = '<div class="feedback ok">أَحْسَنْتُمْ! دُخُولٌ مُوَفَّقٌ إِلَى المِنَصَّةِ.</div>';
-          setTimeout(function () { document.getElementById('loginOverlay').classList.add('hidden'); }, 520);
-        } else {
-          const card = document.getElementById('loginCard');
-          card.classList.remove('shake');
-          void card.offsetWidth;
-          card.classList.add('shake');
-          document.getElementById('loginFeedback').innerHTML = '<div class="feedback err">' + diagnoseError(typed, currentWordObj.p) + '</div>';
-        }
-      });
+/* ═════════ GamificationManager ═════════
+   كل مكافأة لها مفتاح فريد في دفتر (ledger) الطالب، فلا تُمنح مرتين. */
+const LEVELS = [[0, 'مبتدئ الضاد'], [150, 'مستكشف الكلمات'], [400, 'فارس اللغة'], [800, 'خبير الضاد'], [1400, 'أسطورة اللغة']];
 
-      document.getElementById('btnLogout').addEventListener('click', function () {
-        state.isLoggedIn = false;
-        saveState();
-        pickUnusedWord(currentLevel);
-        document.getElementById('loginOverlay').classList.remove('hidden');
-      });
+const GamificationManager = {
+  level(points) {
+    let i = 0; while (i < LEVELS.length - 1 && points >= LEVELS[i + 1][0]) i++;
+    const next = LEVELS[i + 1];
+    return { n: i + 1, name: LEVELS[i][1], next: next ? next[0] : null, pct: next ? Math.round((points - LEVELS[i][0]) / (next[0] - LEVELS[i][0]) * 100) : 100 };
+  },
+  day(s) { const k = dateKey(); if (!s.activity[k]) s.activity[k] = { lessons: 0, xp: 0 }; return s.activity[k]; },
+  award(key, points, stars, label) {
+    const s = StudentManager.current();
+    if (!s || s.ledger[key]) return false;
+    const before = this.level(s.points).n;
+    s.ledger[key] = { p: points, s: stars || 0, d: dateKey() };
+    s.points += points; s.stars += stars || 0; this.day(s).xp += points;
+    if (label && points) NotificationManager.push(label + ' (+' + toArNum(points) + ' نقطة)', 'ok');
+    const lv = this.level(s.points);
+    if (lv.n > before) {
+      NotificationManager.push('ارتقيتم إلى المستوى ' + toArNum(lv.n) + ': ' + lv.name, 'ok');
+      this.celebrate('مستوى جديد! 🚀', lv.name);
+    }
+    return true;
+  },
+  celebrate(title, text) {
+    NotificationManager.sound('win');
+    this.confetti();
+    Modal.open('<div class="celebrate">🏆</div><h3>' + esc(title) + '</h3><p>' + esc(text) + '</p><div class="modal-actions"><button class="btn-teal" data-action="modalClose">متابعة</button></div>');
+  },
+  checkBadges() {
+    const s = StudentManager.current(); if (!s) return;
+    const weeks = [1, 2, 3, 4];
+    const has = d => weeks.some(w => s.weeks[w].completedDays.includes(d));
+    const total = ProgressManager.total(s);
+    const rules = {
+      starter_star: total >= 1, login_master: s.loginFirstTry, spelling_ace: has(1), reading_star: has(0), grammar_hero: has(2), vocab_star: has(3),
+      challenge_hero: weeks.some(w => s.weeks[w].thuScore >= Math.ceil(ProgressManager.lesson(w, 4).qs.length * 0.6) && s.weeks[w].thuScore > 0),
+      week1_champ: s.weeks[1].completedDays.length >= 5, week3_champ: s.weeks[3].completedDays.length >= 5, month_legend: total >= 20
+    };
+    BADGES.forEach(b => {
+      if (rules[b.id] && !s.badges.includes(b.id)) {
+        s.badges.push(b.id); s.badgeDates[b.id] = dateKey();
+        NotificationManager.push('حصلتم على وسام: ' + b.title + ' 🏅', 'ok'); NotificationManager.sound('win');
+      }
+    });
+  },
+  confetti() {
+    const c = $('#confetti-canvas'), x = c.getContext('2d');
+    c.width = innerWidth; c.height = innerHeight;
+    const colors = ['#0D9488', '#14B8A6', '#F59E0B', '#FB7185', '#6366F1', '#0284C7'];
+    const items = Array.from({ length: 70 }, (_, i) => ({ x: Math.random() * c.width, y: -Math.random() * 60, s: 5 + Math.random() * 5, dx: Math.random() * 4 - 2, dy: 2.5 + Math.random() * 3.5, c: colors[i % 6] }));
+    let f = 0; cancelAnimationFrame(this.raf);
+    const tick = () => {
+      x.clearRect(0, 0, c.width, c.height);
+      if (++f > 95) return;
+      items.forEach(p => { x.fillStyle = p.c; x.fillRect(p.x, p.y, p.s, p.s); p.x += p.dx; p.y += p.dy; });
+      this.raf = requestAnimationFrame(tick);
+    };
+    tick();
+  }
+};
 
-      /* Reset Options Modal */
-      const resetModal = document.getElementById('resetModal');
-      document.getElementById('btnOpenReset').addEventListener('click', function () { resetModal.classList.add('open'); });
-      document.getElementById('btnCloseResetModal').addEventListener('click', function () { resetModal.classList.remove('open'); });
+/* ═════════ ProgressManager ═════════ */
+const ProgressManager = {
+  /* الدرس = المنهج الأصلي + تعديلات المعلمة */
+  lesson(w, d) {
+    const base = CURRICULUM[w][d];
+    if (base.isWeekend) return base;
+    const o = StorageManager.db.content.overrides['w' + w + 'd' + d];
+    return o ? Object.assign({}, base, o) : base;
+  },
+  hidden: (w, d) => !!StorageManager.db.content.hidden['w' + w + 'd' + d],
+  required(w) { return Math.max(1, [0, 1, 2, 3, 4].filter(d => !this.hidden(w, d)).length); },
+  done(s, w) { return s.weeks[w].completedDays.filter(d => !this.hidden(w, d)).length; },
+  complete(s, w) { return this.done(s, w) >= this.required(w); },
+  total(s) { return [1, 2, 3, 4].reduce((n, w) => n + s.weeks[w].completedDays.length, 0); },
+  max() { return [1, 2, 3, 4].reduce((n, w) => n + this.required(w), 0); },
+  pct(s) { return Math.min(100, Math.round([1, 2, 3, 4].reduce((n, w) => n + this.done(s, w), 0) / this.max() * 100)); },
+  unlocked(s, w) { return w === 1 || w <= s.unlockOverride || this.complete(s, w - 1); },
+  next(s) {
+    for (let w = 1; w <= 4; w++) {
+      if (!this.unlocked(s, w)) break;
+      const d = [0, 1, 2, 3, 4].find(i => !this.hidden(w, i) && !s.weeks[w].completedDays.includes(i));
+      if (d !== undefined) return { w, d };
+    }
+    return null;
+  },
+  studyDays: s => Object.keys(s.activity).filter(k => s.activity[k].lessons > 0),
+  /* السلسلة: أيام دراسة متتالية؛ الجمعة والسبت لا يقطعانها */
+  streak(s) {
+    const d = new Date(); let n = 0;
+    for (let i = 0; i < 730; i++) {
+      const a = s.activity[dateKey(d)];
+      if (a && a.lessons > 0) n++;
+      else if (i > 0 && d.getDay() < 5) break;
+      d.setDate(d.getDate() - 1);
+    }
+    return n;
+  }
+};
 
-      document.getElementById('btnResetWeekAction').addEventListener('click', function () {
-        state.weeks[activeWeek] = { completedDays: [], answers: {}, sorting: {}, thuScore: 0 };
-        saveState();
-        resetModal.classList.remove('open');
-        renderSummary();
-        renderWeeksBar();
-        renderDaysBar();
-        renderDayContent();
-        showToast('تَمَّتْ إِعَادَةُ ' + WEEK_META[activeWeek].label + '!');
-      });
+/* ═════════ AuthManager ═════════ (محلي وتجريبي، ليس مصادقة آمنة) */
+const AuthManager = {
+  login(student, firstTry) {
+    const db = StorageManager.db;
+    db.activeId = student.id; db.session = true;
+    if (firstTry && !student.loginFirstTry) { student.loginFirstTry = true; GamificationManager.award('login-first', 15, 0, 'إتقان كلمة الدخول من أول محاولة'); }
+    GamificationManager.checkBadges();
+    StorageManager.save();
+  },
+  logout() { StorageManager.db.session = false; StorageManager.save(); }
+};
 
-      document.getElementById('btnResetMonthAction').addEventListener('click', function () {
-        const keepLogin = state.isLoggedIn;
-        const keepName = state.studentName;
-        const keepUsed = state.usedWords;
-        state = createDefaultState();
-        state.isLoggedIn = keepLogin;
-        state.studentName = keepName;
-        state.usedWords = keepUsed;
-        activeWeek = 1;
-        state.activeWeek = 1;
-        saveState();
-        resetModal.classList.remove('open');
-        renderSummary();
-        renderWeeksBar();
-        renderDaysBar();
-        renderBadges();
-        renderDayContent();
-        showToast('تَمَّ بَدْءُ شَهْرٍ جَدِيدٍ!');
-      });
+/* ═════════ QuizManager: الدروس (المنهج الأصلي) ═════════ */
+const QuizManager = {
+  day: new Date().getDay(),
+  selected: null,
+  extraId: null,
+  /* يسجل الإجابة للتحليل */
+  track(s, id, ok) { const t = s.stats[id] || (s.stats[id] = { r: 0, w: 0 }); ok ? t.r++ : t.w++; },
+  questions(qs, answers, action) {
+    return qs.map((q, i) => {
+      const saved = answers[q.id], done = saved !== undefined, ok = saved === q.ans;
+      const opts = q.opts.map((o, oi) => '<button type="button" class="' + (q.type === 'fill' ? 'fill-btn' : 'opt-btn') +
+        (done ? (oi === q.ans ? ' correct' : oi === saved ? ' wrong' : '') : '') + '" data-action="' + action + '" data-qid="' + esc(q.id) + '" data-i="' + oi + '"' + (done ? ' disabled' : '') + '>' + esc(o) + '</button>').join('');
+      return '<div class="q-card"><div class="q-meta"><span class="q-tag">النَّشَاطُ ' + toArNum(i + 1) + '</span></div><div class="q-prompt">' + esc(q.p) + '</div><div class="' + (q.type === 'fill' ? 'fill-row' : 'options-grid') + '">' + opts + '</div>' +
+        (done ? '<div class="feedback ' + (ok ? 'ok' : 'err') + '">' + (ok ? '✓ أَحْسَنْتُمْ! ' : '✕ رَاجِعُوا القَاعِدَةَ: ') + esc(q.exp) + '</div>' : '') + '</div>';
+    }).join('');
+  },
+  sortedAll(s, w, d, data) {
+    if (!data.sort) return true;
+    const placed = s.weeks[w].sorting[w + '_' + d] || {};
+    return data.sort.items.every(it => placed[it.w]);
+  }
+};
 
-      document.getElementById('btnStayHere').addEventListener('click', function () { document.getElementById('unlockModal').classList.remove('open'); });
-      document.getElementById('btnJumpNextWeek').addEventListener('click', function () {
-        document.getElementById('unlockModal').classList.remove('open');
-        if (pendingUnlockWeek && isWeekUnlocked(pendingUnlockWeek)) {
-          activeWeek = pendingUnlockWeek;
-          state.activeWeek = activeWeek;
-          activeDay = 0;
-          saveState();
-          renderSummary();
-          renderWeeksBar();
-          renderDaysBar();
-          renderDayContent();
-        }
-      });
+const weeksBar = s => '<section class="weeks-section"><div class="section-mini-label">مَرَاحِلُ التَّدَرُّجِ الأُسْبُوعِيِّ (يُفْتَحُ كُلُّ أُسْبُوعٍ بَعْدَ إِتْمَامِ أَيَّامِ السَّابِقِ):</div><div class="weeks-grid">' +
+  [1, 2, 3, 4].map(w => {
+    const m = WEEK_META[w], open = ProgressManager.unlocked(s, w), comp = ProgressManager.complete(s, w);
+    const badge = !open ? ICONS.lock + ' مُقْفَلٌ' : comp ? 'مُكْتَمِلٌ ✓' : toArNum(ProgressManager.done(s, w) + '/' + ProgressManager.required(w));
+    return '<button type="button" class="week-tab ' + (!open ? 'locked ' : '') + (comp ? 'completed ' : '') + (w === s.activeWeek ? 'active' : '') + '" style="--wk-color:' + m.color + ';--wk-bg:' + m.bg + '" data-action="week" data-w="' + w + '"><div class="week-tab-top"><span class="week-num">' + m.label + '</span><span class="week-status">' + badge + '</span></div><div class="week-stage">' + m.stage + '</div><div class="week-sub">' + m.sub + '</div></button>';
+  }).join('') + '</div></section>';
 
-      /* Printable Monthly Report */
-      document.getElementById('btnPrint').addEventListener('click', function () {
-        const now = new Date();
-        const name = state.studentName && state.studentName.trim() ? state.studentName.trim() : 'بَطَلُ اللُّغَةِ العَرَبِيَّةِ';
-        const rows = [1, 2, 3, 4].map(function (wk) {
-          const w = state.weeks[wk];
-          const maxQ = CURRICULUM[wk][4].qs.length;
-          return '<tr><td>' + WEEK_META[wk].label + '</td><td>' + WEEK_META[wk].stage + '</td><td>' + toArNum(w.completedDays.length) + ' / ٥</td><td>' + toArNum(w.thuScore) + ' / ' + toArNum(maxQ) + '</td><td>' + (w.completedDays.length >= 5 ? 'مُكْتَمِلٌ ✓' : (isWeekUnlocked(wk) ? 'مَفْتُوحٌ' : 'مُقْفَلٌ')) + '</td></tr>';
-        }).join('');
-        const earned = BADGES.filter(function (b) { return state.earnedBadges.indexOf(b.id) !== -1; }).map(function (b) { return b.title; }).join(' • ') || 'لَا تُوجَدُ بَعْدُ';
-        document.getElementById('printReport').innerHTML =
-          '<div class="print-head"><div><h1>تَقْرِيرُ نَادِي الضَّادِ الشَّهْرِيِّ</h1><p>الطَّالِبُ / الطَّالِبَةُ: <strong>' + name + '</strong></p></div>' +
-          '<div>' + toArNum(now.getDate()) + '/' + toArNum(now.getMonth() + 1) + '/' + getArabicYear(now) + '</div></div>' +
-          '<div class="print-stats">' +
-          '<div class="print-stat">الدُّرُوسُ<br/><strong>' + toArNum(getTotalCompletedDays()) + ' / ٢٠</strong></div>' +
-          '<div class="print-stat">النُّجُومُ<br/><strong>' + toArNum(state.stars) + '</strong></div>' +
-          '<div class="print-stat">النِّقَاطُ<br/><strong>' + toArNum(state.points) + '</strong></div>' +
-          '<div class="print-stat">الأَوْسِمَةُ<br/><strong>' + toArNum(state.earnedBadges.length) + ' / ١٠</strong></div></div>' +
-          '<table class="print-table"><thead><tr><th>الأُسْبُوعُ</th><th>المَرْحَلَةُ</th><th>الأَيَّامُ</th><th>التَّحَدِّي</th><th>الحَالَةُ</th></tr></thead><tbody>' + rows + '</tbody></table>' +
-          '<p><strong>الأَوْسِمَةُ المُكْتَسَبَةُ:</strong> ' + earned + '</p>' +
-          '<div class="print-footer">جَمِيعُ الحُقُوقِ مَحْفُوظَةٌ © ' + getArabicYear(now) + ' — إِعْدَادُ الأُسْتَاذَةِ إِسْلَام قريع</div>';
-        window.print();
-      });
+Views.lessons = s => {
+  if (!ProgressManager.unlocked(s, s.activeWeek)) s.activeWeek = 1;
+  const w = s.activeWeek, d = QuizManager.day, dm = DAY_META[d], ws = s.weeks[w];
+  const today = new Date().getDay();
+  let html = weeksBar(s) + '<nav class="days-grid">' + DAY_META.map(m => '<button type="button" class="day-tab ' + (m.isWeekend ? 'weekend ' : '') + (m.id === d ? 'active' : '') + '" style="--day-accent:' + m.accent + ';--day-bg:' + m.bg + '" data-action="day" data-d="' + m.id + '">' +
+    (m.id === today ? '<span class="today-pill">اليَوْمُ</span>' : '') + (ws.completedDays.includes(m.id) ? '<span class="done-badge">' + ICONS.check + '</span>' : '') +
+    '<span class="day-icon">' + m.icon + '</span><span class="day-name">' + m.name + '</span>' + (m.isWeekend ? '<span class="weekend-tag">إِجَازَةٌ</span>' : '<span class="day-topic">' + m.short + '</span>') + '</button>').join('') + '</nav>';
+  const data = ProgressManager.lesson(w, d);
+  if (dm.isWeekend) {
+    const fri = data.kind === 'fri';
+    return html + '<div class="weekend-hero"><h2>' + WEEK_META[w].label + ' — ' + (fri ? 'جُمُعَةٌ مُبَارَكَةٌ!' : 'سَبْتٌ هَادِئٌ!') + '</h2><p>لَا تُوجَدُ دُرُوسٌ إِلْزَامِيَّةٌ، اسْتَمْتِعُوا بِنَشَاطٍ إِثْرَائِيٍّ لَطِيفٍ.</p></div>' +
+      '<section class="card"><h2 class="card-heading">مُلَخَّصُ ' + WEEK_META[w].label + '</h2><div class="grid-4">' +
+      [['teal', 'أَيَّامُ الأُسْبُوعِ', toArNum(ProgressManager.done(s, w) + ' / ' + ProgressManager.required(w))], ['amber', 'النُّجُومُ', toArNum(s.stars)], ['sky', 'النِّقَاطُ', toArNum(s.points)], ['indigo', 'تَحَدِّي الخَمِيسِ', toArNum(ws.thuScore + ' / ' + ProgressManager.lesson(w, 4).qs.length)]]
+        .map(c => '<div class="mini-card ' + c[0] + '"><h4>' + c[1] + '</h4><p><strong>' + c[2] + '</strong></p></div>').join('') +
+      '</div></section><section class="card"><h3>' + data.title + '</h3><p class="q-prompt">' + data.text + '</p>' +
+      (fri ? '<button type="button" class="util-btn btn-print" data-action="reveal">إِظْهَارُ الإِجَابَةِ</button><p id="riddleAns" class="feedback ok" hidden>' + data.answer + '</p>' : '<p>' + data.exp + '</p>') + '</section>';
+  }
+  if (ProgressManager.hidden(w, d)) return html + '<section class="card"><p>هَذَا الدَّرْسُ غَيْرُ مُتَاحٍ حَالِيًّا (أَخْفَتْهُ المُعَلِّمَةُ).</p></section>';
+  const done = ws.completedDays.includes(d);
+  const ov = StorageManager.db.content.overrides['w' + w + 'd' + d] || {};
+  let banner = '';
+  if (data.isChallenge) banner = '<div class="score-banner"><div><div>نَتِيجَةُ التَّحَدِّي</div><div class="score-big">' + toArNum(ws.thuScore + ' / ' + data.qs.length) + '</div></div><button type="button" class="small-reset-btn" data-action="retry">إِعَادَةُ التَّحَدِّي</button></div>';
+  let sort = '';
+  if (data.sort) {
+    const key = w + '_' + d, placed = ws.sorting[key] || {}, left = data.sort.items.filter(i => !placed[i.w]);
+    sort = '<div class="q-card"><div class="q-meta"><span class="q-tag">تَصْنِيفُ الكَلِمَاتِ بِالنَّقْرِ</span><button type="button" class="small-reset-btn" data-action="resetSort">إِعَادَةُ التَّرْتِيبِ</button></div><div class="q-prompt">' + esc(data.sort.title) + '</div><div class="word-bank">' +
+      (left.length ? left.map(i => '<button type="button" class="sort-chip ' + (QuizManager.selected === i.w ? 'selected' : '') + '" data-action="pick" data-word="' + esc(i.w) + '">' + esc(i.w) + '</button>').join('') : '<strong>أَحْسَنْتُمْ! صَنَّفْتُمْ جَمِيعَ الكَلِمَاتِ!</strong>') +
+      '</div><div class="buckets-grid">' + data.sort.buckets.map(b => '<button type="button" class="bucket" data-action="drop" data-bid="' + esc(b.id) + '"><div class="bucket-title">' + esc(b.l) + '</div><div class="bucket-items">' +
+        data.sort.items.filter(i => placed[i.w] === b.id).map(i => '<span class="sort-chip placed">✓ ' + esc(i.w) + '</span>').join('') + '</div></button>').join('') + '</div></div>';
+  }
+  /* شرح المنهج الأصلي HTML موثوق؛ أما نص المعلمة فيُعرض نصًا فقط */
+  const lesson = ov.lessonText ? '<div class="reading-box pre">' + esc(ov.lessonText) + '</div>' : CURRICULUM[w][d].lesson;
+  return html + '<div style="--day-accent:' + dm.accent + ';--day-bg:' + dm.bg + '"><section class="card goal-card"><div><span class="goal-kicker">' + WEEK_META[w].stage + ' • يَوْمُ ' + dm.name + '</span><h2 class="goal-title">' + esc(data.title) + '</h2><p>' + esc(data.goal) + '</p></div><div class="time-pill">الوَقْتُ المُقَدَّرُ: ' + esc(data.time) + '</div></section>' +
+    '<section class="card"><h2 class="card-heading"><span class="heading-icon">' + dm.icon + '</span>الشَّرْحُ المُبَسَّطُ</h2>' + lesson + '</section>' +
+    '<section class="card"><h2 class="card-heading"><span class="heading-icon">' + ICONS.spark + '</span>النَّشَاطُ التَّفَاعُلِيُّ</h2>' + banner + QuizManager.questions(data.qs, ws.answers, 'answer') + sort + '</section>' +
+    '<div class="completion-bar"><strong>' + (done ? 'أَنْجَزْتُمْ دَرْسَ اليَوْمِ بِنَجَاحٍ! ✅' : 'أَجِيبُوا عَنْ جَمِيعِ الأَنْشِطَةِ ثُمَّ أَنْهُوا الدَّرْسَ.') + '</strong><div class="row"><button type="button" class="btn-complete ' + (done ? 'done' : '') + '" data-action="completeDay">' + (done ? 'تَمَّ الإِنْجَازُ ✓' : 'أَنْهَيْتُ دَرْسَ اليَوْمِ') + '</button><button type="button" class="btn-next" data-action="day" data-d="' + ((d + 1) % 7) + '">الاِنْتِقَالُ إِلَى ' + DAY_META[(d + 1) % 7].name + ' ←</button></div></div></div>' + extraLessons(s);
+};
 
-      /* Init */
-      updateLiveDate();
-      setInterval(updateLiveDate, 30000);
-      document.addEventListener('visibilitychange', function () { if (!document.hidden) updateLiveDate(); });
+const extraLessons = s => {
+  const list = StorageManager.db.content.extra;
+  if (!list.length) return '';
+  const open = list.find(l => l.id === QuizManager.extraId);
+  return '<section class="card"><h2 class="card-heading">دُرُوسٌ إِضَافِيَّةٌ مِنَ المُعَلِّمَةِ</h2><div class="row">' +
+    list.map(l => '<button type="button" class="fill-btn" data-action="openExtra" data-id="' + l.id + '">' + esc(l.title) + (s.extraDone.includes(l.id) ? ' ✓' : '') + '</button>').join('') + '</div>' +
+    (open ? '<h3>' + esc(open.title) + '</h3><div class="reading-box pre">' + esc(open.lessonText) + '</div>' + QuizManager.questions(open.qs, s.results.reduce((a, r) => r.type === 'extra' && r.ref === open.id ? r.answers : a, {}), 'answerExtra') : '') + '</section>';
+};
 
-      renderSummary();
-      renderWeeksBar();
-      renderDaysBar();
-      renderBadges();
-      renderDayContent();
-      pickUnusedWord('easy');
-      document.getElementById('studentNameInput').value = state.studentName || '';
-      if (state.isLoggedIn) document.getElementById('loginOverlay').classList.add('hidden');
-    })();
+const curLesson = s => ({ w: s.activeWeek, d: QuizManager.day, ws: s.weeks[s.activeWeek], data: ProgressManager.lesson(s.activeWeek, QuizManager.day) });
+
+Object.assign(Actions, {
+  week(el, s) {
+    const w = +el.dataset.w;
+    if (!ProgressManager.unlocked(s, w)) return NotificationManager.toast('أَكْمِلُوا ' + WEEK_META[w - 1].label + ' لِفَتْحِ ' + WEEK_META[w].label, 'err'), false;
+    s.activeWeek = w; QuizManager.selected = null; StorageManager.save();
+  },
+  day(el) { QuizManager.day = +el.dataset.d; QuizManager.selected = null; },
+  reveal() { $('#riddleAns').hidden = false; return false; },
+  answer(el, s) {
+    const { ws, data } = curLesson(s), q = data.qs.find(x => x.id === el.dataset.qid);
+    if (!q || ws.answers[q.id] !== undefined) return false;
+    const ok = +el.dataset.i === q.ans;
+    ws.answers[q.id] = +el.dataset.i;
+    QuizManager.track(s, q.id, ok);
+    if (data.isChallenge) ws.thuScore = data.qs.filter(x => ws.answers[x.id] === x.ans).length;
+    NotificationManager.sound(ok ? 'ok' : 'err');
+    NotificationManager.toast(ok ? 'إِجَابَةٌ صَحِيحَةٌ' : 'إِجَابَةٌ خَاطِئَةٌ', ok ? 'ok' : 'err');
+    if (ok) GamificationManager.award('q:' + q.id, 5);
+    GamificationManager.checkBadges(); StorageManager.save();
+  },
+  retry(el, s) { const { ws, data } = curLesson(s); data.qs.forEach(q => delete ws.answers[q.id]); ws.thuScore = 0; StorageManager.save(); },
+  pick(el) { QuizManager.selected = el.dataset.word; },
+  drop(el, s) {
+    const { w, d, ws, data } = curLesson(s), word = QuizManager.selected;
+    if (!word) return NotificationManager.toast('اخْتَارُوا كَلِمَةً أَوَّلًا', 'err'), false;
+    const item = data.sort.items.find(i => i.w === word);
+    if (!item || item.b !== el.dataset.bid) { NotificationManager.sound('err'); return NotificationManager.toast('حَاوِلُوا سَلَّةً أُخْرَى', 'err'), false; }
+    (ws.sorting[w + '_' + d] || (ws.sorting[w + '_' + d] = {}))[word] = item.b;
+    QuizManager.selected = null; NotificationManager.sound('ok');
+    GamificationManager.award('sort:w' + w + 'd' + d + ':' + word, 3);
+    StorageManager.save();
+  },
+  resetSort(el, s) { const { w, d, ws } = curLesson(s); ws.sorting[w + '_' + d] = {}; QuizManager.selected = null; StorageManager.save(); },
+  completeDay(el, s) {
+    const { w, d, ws, data } = curLesson(s);
+    if (ws.completedDays.includes(d)) return false;
+    if (!data.qs.every(q => ws.answers[q.id] !== undefined) || !QuizManager.sortedAll(s, w, d, data)) return NotificationManager.toast('أَكْمِلُوا جَمِيعَ الأَنْشِطَةِ أَوَّلًا', 'err'), false;
+    const wasComplete = ProgressManager.complete(s, w);
+    ws.completedDays.push(d);
+    s.lastLesson = 'w' + w + 'd' + d;
+    if (GamificationManager.award('lesson:w' + w + 'd' + d, 20, 2, 'تَمَّ إِكْمَالُ الدَّرْسِ')) {
+      GamificationManager.day(s).lessons++;
+      const streak = ProgressManager.streak(s);
+      if (streak > 1) GamificationManager.award('streak:' + dateKey(), Math.min(streak, 7) * 2, 0, 'مُكَافَأَةُ الالْتِزَامِ');
+      GamificationManager.confetti(); NotificationManager.sound('win');
+    }
+    GamificationManager.checkBadges();
+    if (!wasComplete && ProgressManager.complete(s, w)) {
+      NotificationManager.sound('move');
+      const msg = w < 4 ? 'فُتِحَ لَكُمُ الأُسْبُوعُ التَّالِي! 🎉' : 'أَكْمَلْتُمُ المَرْحَلَةَ الأَخِيرَةَ! 🎉';
+      GamificationManager.confetti();
+      Modal.open('<div class="celebrate">🏆</div><h3>' + msg + '</h3><p>يُمْكِنُكُمُ الآنَ الحُصُولُ عَلَى شَهَادَةِ ' + WEEK_META[w].stage + '.</p><div class="modal-actions">' + (w < 4 ? '<button type="button" class="btn-teal" data-action="jumpWeek" data-w="' + (w + 1) + '">الانْتِقَالُ لِلْأُسْبُوعِ الجَدِيدِ</button>' : '') + '<button type="button" class="btn-neutral" data-action="modalClose">البَقَاءُ هُنَا</button></div>');
+    }
+    StorageManager.save();
+  },
+  jumpWeek(el, s) { Modal.close(); s.activeWeek = +el.dataset.w; QuizManager.day = 0; StorageManager.save(); },
+  openExtra(el) { QuizManager.extraId = el.dataset.id; },
+  answerExtra(el, s) {
+    const l = StorageManager.db.content.extra.find(x => x.id === QuizManager.extraId), q = l && l.qs.find(x => x.id === el.dataset.qid);
+    if (!q) return false;
+    let r = s.results.find(x => x.type === 'extra' && x.ref === l.id);
+    if (!r) s.results.push(r = { type: 'extra', ref: l.id, title: l.title, answers: {}, date: dateKey(), score: 0, max: l.qs.length });
+    if (r.answers[q.id] !== undefined) return false;
+    const ok = +el.dataset.i === q.ans;
+    r.answers[q.id] = +el.dataset.i; if (ok) { r.score++; GamificationManager.award('q:' + q.id, 5); }
+    QuizManager.track(s, q.id, ok); NotificationManager.sound(ok ? 'ok' : 'err');
+    if (l.qs.every(x => r.answers[x.id] !== undefined) && !s.extraDone.includes(l.id)) { s.extraDone.push(l.id); GamificationManager.award('extra:' + l.id, 20, 1, 'تَمَّ إِكْمَالُ دَرْسٍ إِضَافِيٍّ'); }
+    StorageManager.save();
+  }
+});
+
+/* ═════════ شاشة الدخول: كتابة الكلمة (كما في الأصل) + حسابات محلية ═════════ */
+const LoginGate = {
+  level: 'easy', word: LOGIN_WORDS.easy[0], attempts: 0, used: {},
+  show() {
+    const list = StudentManager.list(), cur = StudentManager.current();
+    $('#accounts').innerHTML = list.length ? '<div class="section-mini-label">حِسَابَاتٌ مَحْفُوظَةٌ فِي هَذَا المُتَصَفِّحِ:</div><div class="row">' +
+      list.map(s => '<button type="button" class="fill-btn" data-action="chooseAccount" data-id="' + s.id + '">' + esc(s.avatar) + ' ' + esc(s.name) + '</button>').join('') + '</div>' : '';
+    $('#studentNameInput').value = cur ? cur.name : '';
+    $('#gradeInput').value = cur ? cur.grade : '';
+    this.newWord();
+    $('#loginOverlay').classList.remove('hidden');
+  },
+  newWord() {
+    const all = LOGIN_WORDS[this.level], used = this.used[this.level] || (this.used[this.level] = []);
+    let pool = all.filter(x => !used.includes(x.p));
+    if (!pool.length) { used.length = 0; pool = all; }
+    this.word = pool[Math.floor(Math.random() * pool.length)];
+    used.push(this.word.p);
+    this.attempts = 0;
+    $('#targetWordDisplay').textContent = this.word.w;
+    $('#masteryInput').value = ''; $('#masteryInput').classList.remove('success');
+    $('#loginFeedback').textContent = '';
+    this.tiles('');
+  },
+  tiles(raw) {
+    const t = this.word.p, u = plain(raw);
+    let h = '';
+    for (let i = 0; i < Math.max(t.length, u.length); i++) h += '<div class="letter-tile ' + (i >= t.length ? 'extra' : u[i] === undefined ? '' : u[i] === t[i] ? 'match' : 'mismatch') + '">' + esc(u[i] === undefined ? '•' : u[i]) + '</div>';
+    $('#letterTiles').innerHTML = h;
+  },
+  diagnose(typed, t) {
+    if (!typed) return 'يُرْجَى كِتَابَةُ الكَلِمَةِ أَوَّلًا.';
+    if (t.includes('ة') && typed.includes('ه') && !typed.includes('ة')) return 'انْتَبِهُوا! تَنْتَهِي الكَلِمَةُ بِتَاءٍ مَرْبُوطَةٍ (ة) وَلَيْسَ هَاءً (ه).';
+    if (/[أإآ]/.test(t) && typed.includes('ا')) return 'انْتَبِهُوا لِشَكْلِ الهَمْزَةِ (أ / إ / آ) مُقَابِلَ الأَلِفِ العَادِيَّةِ (ا).';
+    if (t.includes('ى') && typed.includes('ي')) return 'انْتَبِهُوا لِلْأَلِفِ المَقْصُورَةِ (ى) مُقَابِلَ اليَاءِ (ي).';
+    if (typed.length !== t.length) return 'عَدَدُ الحُرُوفِ غَيْرُ مُطَابِقٍ.';
+    return 'رَاجِعُوا الحُرُوفَ المُلَوَّنَةَ بِالأَحْمَرِ وَحَاوِلُوا مَرَّةً أُخْرَى.';
+  },
+  fail(msg) {
+    const c = $('#loginCard'); c.classList.remove('shake'); void c.offsetWidth; c.classList.add('shake');
+    $('#loginFeedback').innerHTML = '<div class="feedback err">' + esc(msg) + '</div>';
+  },
+  submit() {
+    const name = $('#studentNameInput').value.trim().slice(0, 32), typed = plain($('#masteryInput').value);
+    if (!name) return this.fail('اكْتُبُوا اسْمَكُمْ أَوَّلًا.');
+    this.attempts++;
+    if (typed !== this.word.p) return this.fail(this.diagnose(typed, this.word.p));
+    const grade = $('#gradeInput').value;
+    const s = StudentManager.findByName(name) || StudentManager.create(name, grade);
+    if (grade) s.grade = grade;
+    $('#masteryInput').classList.add('success');
+    $('#loginOverlay').classList.add('hidden');
+    AuthManager.login(s, this.attempts === 1);
+    GamificationManager.confetti(); NotificationManager.sound('ok');
+    App.go('dashboard');
+  }
+};
+Actions.chooseAccount = el => { const s = StorageManager.db.students[el.dataset.id]; $('#studentNameInput').value = s.name; $('#gradeInput').value = s.grade; $('#masteryInput').focus(); return false; };
+Actions.guestTeacher = () => { $('#loginOverlay').classList.add('hidden'); App.go('teacher'); return false; };
+Actions.shuffleWord = () => (LoginGate.newWord(), false);
+Actions.level = el => { $$('.level-pill').forEach(p => p.classList.toggle('active', p === el)); LoginGate.level = el.dataset.level; LoginGate.newWord(); return false; };
+
+/* ═════════ بيانات الألعاب ═════════ */
+/* [الجملة، الخطأ، الصواب] */
+const DETECTIVE = [
+  ['ذهبت الي المدرسة صباحًا', 'الي', 'إلى'], ['هاذا كتاب مفيد', 'هاذا', 'هذا'], ['قرأت قصه جميلة', 'قصه', 'قصة'], ['الأولاد لعبو في الحديقة', 'لعبو', 'لعبوا'],
+  ['رأيت شاطء البحر', 'شاطء', 'شاطئ'], ['أنا احب وطني', 'احب', 'أحب'], ['في البيتي قطة صغيرة', 'البيتي', 'البيت'], ['السمائ صافية اليوم', 'السمائ', 'السماء'],
+  ['المعلمة تشرح الدرص', 'الدرص', 'الدرس'], ['لاكن الجو بارد', 'لاكن', 'لكن'], ['شربت الماء من البءر', 'البءر', 'البئر'], ['الطالبة مجتهده', 'مجتهده', 'مجتهدة']];
+const SENTENCES = ['العلم نور يضيء العقول', 'ذهب الطالب إلى المدرسة مبكرا', 'تشرق الشمس من جهة الشرق', 'أساعد أمي في ترتيب البيت', 'يزرع الفلاح القمح في الحقل',
+  'قرأت قصة ممتعة قبل النوم', 'نحافظ على نظافة مدرستنا دائما', 'الصديق الوفي يقف معك', 'تطير الفراشة بين الأزهار', 'أحب لغتي العربية الجميلة'];
+const LISTEN = ['مدرسة', 'شجرة', 'سماء', 'مكتبة', 'فراشة', 'العلم نور', 'الشمس مشرقة', 'أحب القراءة', 'قلم جديد', 'بيت كبير', 'شاطئ جميل', 'أصدقاء'];
+/* [السؤال، الخيارات (الأول هو الصحيح)، الشرح] */
+const LAB = {
+  hamza: ['الهمزة', [['اختاروا الصواب:', ['أَكَلَ', 'اكَلَ'], 'همزة القطع تُكتب على الألف.'], ['اختاروا الصواب:', ['ابْتَسَمَ', 'إبْتَسَمَ'], 'فعل خماسي همزته همزة وصل.'], ['اختاروا الصواب:', ['سُؤَال', 'سُئَال'], 'الضمة أقوى من الفتحة فتكتب على الواو.'], ['اختاروا الصواب:', ['رَئِيس', 'رَأِيس'], 'الكسرة أقوى الحركات.'], ['اختاروا الصواب:', ['قَرَأَ', 'قَرَءَ'], 'المتطرفة بعد فتح تكتب على الألف.'], ['اختاروا الصواب:', ['شَيْء', 'شَيْئ'], 'بعد ساكن تكتب على السطر.']]],
+  taa: ['التاء المربوطة والمفتوحة', [['أيها صحيح؟', ['حَدِيقَة', 'حَدِيقَت'], 'تنطق هاء عند الوقف.'], ['أيها صحيح؟', ['بَيْت', 'بَيْة'], 'تبقى تاء عند الوقف.'], ['أيها صحيح؟', ['كَتَبَتْ', 'كَتَبَة'], 'تاء التأنيث الساكنة في الفعل مفتوحة.'], ['أيها صحيح؟', ['مُعَلِّمَات', 'مُعَلِّمَاة'], 'جمع المؤنث السالم بتاء مفتوحة.'], ['أيها صحيح؟', ['قُضَاة', 'قُضَات'], 'جمع تكسير مفرده لا ينتهي بتاء مفتوحة.'], ['أيها صحيح؟', ['وَجْه', 'وَجْة'], 'هذه هاء أصلية.']]],
+  alif: ['الألف اللينة', [['اختاروا الصواب:', ['دَعَا', 'دَعَى'], 'مضارعه يدعو.'], ['اختاروا الصواب:', ['رَمَى', 'رَمَا'], 'مضارعه يرمي.'], ['اختاروا الصواب:', ['عَصَا', 'عَصَى (للخشبة)'], 'مثناها عصوان.'], ['اختاروا الصواب:', ['فَتَى', 'فَتَا'], 'مثناها فتيان.'], ['اختاروا الصواب:', ['إِلَى', 'إِلَا (حرف الجر)'], 'حرف الجر يكتب بالمقصورة.'], ['اختاروا الصواب:', ['مُسْتَشْفَى', 'مُسْتَشْفَا'], 'ما زاد على ثلاثة يكتب بالمقصورة غالبا.']]],
+  mad: ['المدود', [['أي كلمة فيها مد بالألف؟', ['بَاب', 'بَيْت'], 'الألف بعد فتحة.'], ['أي كلمة فيها مد بالواو؟', ['نُور', 'يَوْم'], 'الواو ساكنة بعد ضمة.'], ['أي كلمة فيها مد بالياء؟', ['فِيل', 'بَيْض'], 'الياء ساكنة بعد كسرة.'], ['أكملوا: عُصْفـ...ر', ['و', 'ا'], 'عصفور.'], ['أكملوا: سَر...ر', ['ي', 'و'], 'سرير.'], ['أي الكلمتين تبدأ بمد؟', ['آمَنَ', 'أَمَلَ'], 'الآ همزة بعدها ألف مد.']]],
+  tanween: ['التنوين', [['الكلمة المنونة بالفتح:', ['كِتَابًا', 'كِتَابٌ'], 'فتحتان.'], ['الكلمة المنونة بالضم:', ['قَلَمٌ', 'قَلَمٍ'], 'ضمتان.'], ['الكلمة المنونة بالكسر:', ['بَيْتٍ', 'بَيْتًا'], 'كسرتان.'], ['الصواب:', ['شَجَرَةً', 'شَجَرَةًا'], 'لا ألف بعد التاء المربوطة.'], ['الصواب:', ['مَاءً', 'مَاءًا'], 'لا ألف بعد همزة قبلها ألف.'], ['«مررت برجلٍ» التنوين:', ['كسر', 'ضم'], 'سبقه حرف جر.']]],
+  harakat: ['الحركات والسكون', [['حركة الباء في «بِنْت»:', ['كسرة', 'ضمة'], 'بِـ.'], ['حركة النون في «بِنْت»:', ['سكون', 'فتحة'], 'نْ.'], ['حركة الكاف في «كُتُب»:', ['ضمة', 'كسرة'], 'كُـ.'], ['حركة القاف في «قَلَم»:', ['فتحة', 'سكون'], 'قَـ.'], ['الحرف الساكن في «شَمْس»:', ['الميم', 'الشين'], 'مْ.'], ['علامة تضعيف الحرف:', ['الشدة', 'السكون'], 'الشدة.']]]
+};
+const WHEEL = [
+  ['سؤال نحوي', [['كلمة «يلعب»:', ['فعل', 'اسم', 'حرف']], ['«في» هي:', ['حرف', 'فعل', 'اسم']], ['الفاعل في «نام الطفل»:', ['الطفل', 'نام', 'لا يوجد']]]],
+  ['سؤال إملائي', [['الصواب:', ['هذه', 'هاذه', 'هذة']], ['الصواب:', ['مسؤول', 'مسئوول', 'مسأول']], ['الصواب:', ['ذلك', 'ذالك', 'ذلكا']]]],
+  ['مرادف الكلمة', [['مرادف «مسرور»:', ['سعيد', 'حزين', 'غاضب']], ['مرادف «شاهد»:', ['رأى', 'سمع', 'نام']], ['مرادف «المنزل»:', ['البيت', 'الحقل', 'الطريق']]]],
+  ['ضد الكلمة', [['ضد «كبير»:', ['صغير', 'ضخم', 'طويل']], ['ضد «بارد»:', ['حار', 'مثلج', 'رطب']], ['ضد «أمام»:', ['خلف', 'فوق', 'قرب']]]],
+  ['أكمل الجملة', [['تشرق الشمس من ...', ['الشرق', 'الغرب', 'الشمال']], ['نقرأ في ...', ['الكتاب', 'الملعقة', 'الوسادة']], ['يعالج المرضى ...', ['الطبيب', 'النجار', 'الخباز']]]],
+  ['معنى الكلمة', [['معنى «الغيث»:', ['المطر', 'الريح', 'الثلج']], ['معنى «الوَجَل»:', ['الخوف', 'الفرح', 'النوم']], ['معنى «السَّنا»:', ['الضوء', 'الظلام', 'الصوت']]]]
+];
+const labItem = (cat, i) => { const x = LAB[cat][1][i]; return { id: 'lab-' + cat + i, q: x[0], opts: x[1], a: x[1][0], exp: x[2] }; };
+const wheelItem = (c, i) => { const x = WHEEL[c][1][i]; return { id: 'wheel-' + c + '-' + i, q: x[0], opts: x[1], a: x[1][0], exp: '' }; };
+const choiceBank = () => Object.keys(LAB).flatMap(c => LAB[c][1].map((_, i) => labItem(c, i))).concat(WHEEL.flatMap((w, c) => w[1].map((_, i) => wheelItem(c, i))));
+
+const choiceHTML = (item, action) => '<div class="q-prompt">' + esc(item.q) + '</div><div class="options-grid">' + seeded(item.id, item.opts).map(o => '<button type="button" class="opt-btn" data-action="' + action + '" data-v="' + esc(o) + '">' + esc(o) + '</button>').join('') + '</div>';
+
+/* ═════════ GamesManager ═════════ */
+const GamesManager = {
+  cur: null, timer: null, angle: 0,
+  stop() { clearInterval(this.timer); clearTimeout(this.timer); this.timer = null; if (window.speechSynthesis) speechSynthesis.cancel(); },
+  leave() { this.stop(); this.cur = null; },
+  /* مكافأة كل سؤال مرة واحدة فقط */
+  grade(item, ok) {
+    const s = StudentManager.current();
+    QuizManager.track(s, item.id, ok);
+    NotificationManager.sound(ok ? 'ok' : 'err');
+    NotificationManager.toast(ok ? 'إجابة صحيحة' : 'إجابة خاطئة، الصواب: ' + item.a, ok ? 'ok' : 'err');
+    if (ok) GamificationManager.award('game:' + item.id, 4);
+    StorageManager.save();
+  },
+  start(name) {
+    this.stop();
+    const g = this.cur = { name, i: 0, score: 0 };
+    if (name === 'detective') g.items = shuffle(DETECTIVE.map((x, i) => ({ id: 'det' + i, q: x[0], wrong: x[1], a: x[2] }))).slice(0, 6);
+    if (name === 'order') g.items = shuffle(SENTENCES.map((x, i) => ({ id: 'ord' + i, a: x }))).slice(0, 5);
+    if (name === 'listen') g.items = shuffle(LISTEN.map((x, i) => ({ id: 'lis' + i, a: x }))).slice(0, 6);
+    if (name === 'order') this.mix();
+    if (name === 'speed') {
+      g.items = shuffle(choiceBank()); g.left = 60;
+      this.timer = setInterval(() => {
+        g.left--;
+        const el = $('#speedClock'); if (el) el.textContent = toArNum(g.left);
+        if (g.left <= 0) { this.stop(); g.over = true; App.render(); }
+      }, 1000);
+    }
+  },
+  mix() {
+    const g = this.cur, words = g.items[g.i].a.split(' ');
+    let m; do { m = shuffle(words.map((w, i) => ({ w, i }))); } while (m.every((x, i) => x.i === i));
+    g.bank = m; g.line = [];
+  },
+  answer(value) {
+    const g = this.cur, item = g.items[g.i];
+    const ok = answerKey(value) === answerKey(item.a);
+    if (ok) g.score++;
+    this.grade(item, ok);
+    g.i++;
+    if (g.i >= g.items.length) { g.over = true; this.stop(); }
+    else if (g.name === 'order') this.mix();
+  },
+  canSpeak: () => 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined',
+  speak() {
+    const text = this.cur.items[this.cur.i].a;
+    const voices = this.canSpeak() ? speechSynthesis.getVoices() : [];
+    if (this.canSpeak() && (!voices.length || voices.some(v => v.lang.startsWith('ar')))) {
+      const u = new SpeechSynthesisUtterance(text); u.lang = 'ar-SA'; u.rate = 0.8; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    } else this.flash();
+  },
+  /* البديل: عرض الكلمة ثانيتين */
+  flash() {
+    const el = $('#flash'); if (!el) return;
+    el.textContent = this.cur.items[this.cur.i].a;
+    clearTimeout(this.flashT); this.flashT = setTimeout(() => { el.textContent = ''; }, 2000);
+  }
+};
+
+const GAME_LIST = [['detective', '🕵️', 'المحقق اللغوي', 'اكتشفوا الخطأ وصححوه'], ['order', '🧩', 'ترتيب الجمل', 'اسحبوا الكلمات أو انقروها'], ['listen', '🎧', 'تحدي الاستماع', 'استمعوا ثم اكتبوا'], ['lab', '🔬', 'مختبر الإملاء', 'تدريبات متدرجة'], ['wheel', '🎡', 'عجلة الحظ اللغوية', 'أديروا العجلة وأجيبوا'], ['speed', '⚡', 'تحدي السرعة', '٦٠ ثانية']];
+
+Views.games = () => {
+  const g = GamesManager.cur;
+  if (!g) return '<h2 class="page-title">ألعاب نادي الضاد</h2><div class="grid-3">' + GAME_LIST.map(x => '<button type="button" class="card tile" data-action="game" data-g="' + x[0] + '"><span class="big">' + x[1] + '</span><strong>' + x[2] + '</strong><span>' + x[3] + '</span></button>').join('') + '</div><p class="muted">تُمنح نقاط كل سؤال عند الإجابة الصحيحة الأولى فقط.</p>';
+  const head = '<button type="button" class="small-reset-btn" data-action="gameExit">← كل الألعاب</button><h2 class="page-title">' + GAME_LIST.find(x => x[0] === g.name)[2] + '</h2>';
+  if (g.over) return head + '<section class="card center"><div class="celebrate">🎯</div><h3>النتيجة: ' + toArNum(g.score) + (g.name === 'speed' ? ' إجابة صحيحة من ' + toArNum(g.i) : ' من ' + toArNum(g.items.length)) + '</h3><button type="button" class="btn-teal" data-action="game" data-g="' + g.name + '">العب من جديد</button></section>';
+  let body = '';
+  const count = g.items ? '<p class="muted">السؤال ' + toArNum(g.i + 1) + ' • النقاط الصحيحة ' + toArNum(g.score) + '</p>' : '';
+  if (g.name === 'detective') body = '<p class="muted">في الجملة خطأ واحد. اكتبوا الكلمة صحيحة:</p><div class="reading-box">' + esc(g.items[g.i].q) + '</div><form data-form="game" class="row"><input class="login-input" name="v" autocomplete="off" placeholder="الكلمة المصححة" required><button class="btn-teal">تحقق</button></form>';
+  if (g.name === 'order') {
+    const chip = (x, from) => '<button type="button" class="sort-chip" draggable="true" data-action="move" data-from="' + from + '" data-k="' + x.i + '">' + esc(x.w) + '</button>';
+    body = '<p class="muted">رتبوا الكلمات في السطر العلوي:</p><div class="word-bank" data-zone="line">' + g.line.map(x => chip(x, 'line')).join('') + '</div><div class="word-bank" data-zone="bank">' + g.bank.map(x => chip(x, 'bank')).join('') + '</div><button type="button" class="btn-teal" data-action="checkOrder">تحقق</button>';
+  }
+  if (g.name === 'listen') body = '<p class="muted">إن لم يتوفر صوت عربي في جهازكم فاستخدموا «أظهرها لحظة».</p><div class="row"><button type="button" class="btn-teal" data-action="speak">🔊 استمع</button><button type="button" class="btn-neutral" data-action="flash">👁 أظهرها لحظة</button></div><div id="flash" class="target-word"></div><form data-form="game" class="row"><input class="login-input" name="v" autocomplete="off" placeholder="اكتبوا ما سمعتم" required><button class="btn-teal">تحقق</button></form>';
+  if (g.name === 'lab') body = g.cat ? '<p class="muted">' + LAB[g.cat][0] + ' — المستوى ' + toArNum(Math.floor(g.i / 2) + 1) + ' • ' + toArNum(g.i + 1) + '/' + toArNum(g.items.length) + '</p>' + choiceHTML(g.items[g.i], 'choose')
+    : '<div class="grid-3">' + Object.keys(LAB).map(k => '<button type="button" class="card tile" data-action="lab" data-c="' + k + '"><strong>' + LAB[k][0] + '</strong></button>').join('') + '</div>';
+  if (g.name === 'wheel') {
+    const colors = ['#0D9488', '#F59E0B', '#0284C7', '#E11D48', '#6366F1', '#059669'];
+    body = '<div class="wheel-wrap"><span class="pointer">▼</span><div class="wheel" id="wheel" style="transform:rotate(' + GamesManager.angle + 'deg);background:conic-gradient(' + colors.map((c, i) => c + ' ' + i * 60 + 'deg ' + (i + 1) * 60 + 'deg').join(',') + ')">' + WHEEL.map((w, i) => '<span style="transform:rotate(' + (i * 60 + 30) + 'deg)"><b>' + toArNum(i + 1) + '</b></span>').join('') + '</div></div><p class="center muted">' + WHEEL.map((w, i) => toArNum(i + 1) + ' ' + w[0]).join(' • ') + '</p>' +
+      (g.q ? '<div class="q-card"><span class="q-tag">' + g.cat + '</span>' + choiceHTML(g.q, 'wheelAnswer') + '</div>' : '<div class="center"><button type="button" class="btn-teal" data-action="spin"' + (g.spinning ? ' disabled' : '') + '>أدر العجلة</button></div>');
+  }
+  if (g.name === 'speed') body = '<div class="score-big center">⏱ <span id="speedClock">' + toArNum(g.left) + '</span></div>' + choiceHTML(g.items[g.i], 'choose');
+  return head + '<section class="card">' + (['lab', 'wheel', 'speed'].includes(g.name) ? '' : count) + body + '</section>';
+};
+
+Object.assign(Actions, {
+  game(el) { GamesManager.start(el.dataset.g); },
+  gameExit() { GamesManager.leave(); },
+  lab(el) { const g = GamesManager.cur; g.cat = el.dataset.c; g.i = 0; g.score = 0; g.items = LAB[g.cat][1].map((_, i) => labItem(g.cat, i)); },
+  choose(el) { GamesManager.answer(el.dataset.v); },
+  move(el) {
+    const g = GamesManager.cur, from = el.dataset.from, to = from === 'bank' ? 'line' : 'bank';
+    const i = g[from].findIndex(x => x.i === +el.dataset.k);
+    g[to].push(g[from].splice(i, 1)[0]);
+  },
+  checkOrder() {
+    const g = GamesManager.cur;
+    if (g.bank.length) return NotificationManager.toast('استخدموا جميع الكلمات', 'err'), false;
+    GamesManager.answer(g.line.map(x => x.w).join(' '));
+  },
+  speak() { GamesManager.speak(); return false; },
+  flash() { GamesManager.flash(); return false; },
+  spin() {
+    const g = GamesManager.cur;
+    if (g.spinning) return false;
+    const c = Math.floor(Math.random() * 6), i = Math.floor(Math.random() * 3);
+    g.spinning = true;
+    GamesManager.angle = Math.ceil(GamesManager.angle / 360) * 360 + 1440 + (360 - (c * 60 + 30));
+    const w = $('#wheel'); w.style.transform = 'rotate(' + GamesManager.angle + 'deg)';
+    $('[data-action="spin"]').disabled = true;
+    GamesManager.timer = setTimeout(() => { g.spinning = false; g.cat = WHEEL[c][0]; g.q = wheelItem(c, i); App.render(); }, 2600);
+    return false;
+  },
+  wheelAnswer(el) { const g = GamesManager.cur; GamesManager.grade(g.q, answerKey(el.dataset.v) === answerKey(g.q.a)); g.q = null; }
+});
+
+/* ═════════ DictionaryManager: قاعدة محلية قابلة للتوسع [كلمة، معنى، مرادف، ضد، مثال] ═════════ */
+const DICT = [
+  ['سَعِيد', 'من يشعر بالفرح', 'مَسْرُور', 'حَزِين', 'عاد الولد سعيدًا بنجاحه.'], ['كَبِير', 'عظيم الحجم', 'ضَخْم', 'صَغِير', 'للمدرسة ملعب كبير.'],
+  ['شُجَاع', 'من لا يهاب الصعاب', 'جَرِيء', 'جَبَان', 'رجل الإطفاء شجاع.'], ['كَرِيم', 'كثير العطاء', 'جَوَاد', 'بَخِيل', 'جارنا رجل كريم.'],
+  ['سَرِيع', 'يقطع المسافة في وقت قليل', 'عَجِل', 'بَطِيء', 'الحصان سريع.'], ['نَظِيف', 'خالٍ من الأوساخ', 'نَقِيّ', 'وَسِخ', 'ثوبي نظيف.'],
+  ['جَمِيل', 'حسن المنظر', 'حَسَن', 'قَبِيح', 'الربيع فصل جميل.'], ['قَوِيّ', 'شديد البأس', 'مَتِين', 'ضَعِيف', 'الأسد حيوان قوي.'],
+  ['صِدْق', 'قول الحقيقة', 'أَمَانَة', 'كَذِب', 'الصدق منجاة.'], ['عِلْم', 'إدراك الشيء ومعرفته', 'مَعْرِفَة', 'جَهْل', 'العلم نور.'],
+  ['غَيْث', 'المطر النافع', 'مَطَر', 'جَفَاف', 'نزل الغيث فاخضرت الأرض.'], ['وَهَنَ', 'ضعف', 'ضَعُفَ', 'قَوِيَ', 'وهن جناح العصفور.'],
+  ['بَعِيد', 'ليس قريبًا', 'نَاءٍ', 'قَرِيب', 'بيت جدي بعيد.'], ['مُجْتَهِد', 'يبذل جهده', 'مُثَابِر', 'كَسُول', 'الطالب المجتهد ينجح.'],
+  ['ضِيَاء', 'النور', 'نُور', 'ظَلَام', 'ملأ الضياء الغرفة.'], ['بَدَأَ', 'شرع في الأمر', 'اسْتَهَلَّ', 'أَنْهَى', 'بدأ الدرس.'],
+  ['هُدُوء', 'سكون', 'سَكِينَة', 'ضَجِيج', 'أقرأ في هدوء.'], ['صَدِيق', 'من تحبه ويحبك', 'رَفِيق', 'عَدُوّ', 'الصديق وقت الضيق.'],
+  ['حَارّ', 'شديد الحرارة', 'سَاخِن', 'بَارِد', 'الجو حار.'], ['وَاسِع', 'فسيح', 'رَحْب', 'ضَيِّق', 'الحقل واسع.'],
+  ['نَشِيط', 'كثير الحركة والعمل', 'حَيَوِيّ', 'خَامِل', 'النحلة نشيطة.'], ['رَحْمَة', 'رقة القلب', 'رَأْفَة', 'قَسْوَة', 'الرحمة بالحيوان خلق حسن.']];
+
+const DictionaryManager = {
+  q: '', favOnly: false,
+  list(s) {
+    const q = plain(this.q);
+    return DICT.filter(w => (!this.favOnly || s.favorites.includes(w[0])) && (!q || plain(w.slice(0, 4).join(' ')).includes(q)));
+  },
+  results(s) {
+    const l = this.list(s);
+    return l.length ? '<div class="grid-2">' + l.map(w => '<div class="card"><div class="q-meta"><h3>' + w[0] + '</h3><button type="button" class="small-reset-btn" data-action="fav" data-w="' + w[0] + '">' + (s.favorites.includes(w[0]) ? '★ محفوظة' : '☆ حفظ') + '</button></div><p>' + w[1] + '</p><p><b>المرادف:</b> ' + w[2] + ' • <b>الضد:</b> ' + w[3] + '</p><p class="muted">' + w[4] + '</p></div>').join('') + '</div>' : '<p class="muted">لا توجد نتائج.</p>';
+  }
+};
+Views.dictionary = s => '<h2 class="page-title">قاموس الضاد</h2><div class="row"><input id="dictSearch" class="login-input" data-input="dict" placeholder="ابحثوا عن كلمة..." value="' + esc(DictionaryManager.q) + '"><button type="button" class="fill-btn" data-action="favOnly">' + (DictionaryManager.favOnly ? 'عرض الكل' : '★ المفضلة') + '</button></div><div id="dictResults">' + DictionaryManager.results(s) + '</div>';
+Actions.favOnly = () => { DictionaryManager.favOnly = !DictionaryManager.favOnly; };
+Actions.fav = (el, s) => { const w = el.dataset.w, i = s.favorites.indexOf(w); i < 0 ? s.favorites.push(w) : s.favorites.splice(i, 1); StorageManager.save(); };
+
+/* ═════════ StoryManager ═════════ */
+const STORIES = [
+  { id: 'st1', level: 'سهلة', title: 'القطة الصغيرة', text: 'وجدت ليلى قطة صغيرة قرب الباب. كانت القطة جائعة، فقدمت لها ليلى الحليب. شربت القطة ثم نامت في هدوء.', qs: [['أين وجدت ليلى القطة؟', ['قرب الباب', 'في المدرسة', 'فوق الشجرة']], ['كيف كانت القطة؟', ['جائعة', 'غاضبة', 'كبيرة']], ['ماذا قدمت لها؟', ['الحليب', 'الخبز', 'السمك']]] },
+  { id: 'st2', level: 'سهلة', title: 'شجرة سامي', text: 'زرع سامي شجرة ليمون في حديقة بيته. كان يسقيها كل صباح. بعد سنوات أعطته الشجرة ثمارًا كثيرة.', qs: [['ماذا زرع سامي؟', ['شجرة ليمون', 'وردة', 'نخلة']], ['متى كان يسقيها؟', ['كل صباح', 'كل شهر', 'في الليل']], ['ماذا أعطته؟', ['ثمارًا', 'خشبًا', 'زهرًا فقط']]] },
+  { id: 'st3', level: 'متوسطة', title: 'الأمانة', text: 'وجد يوسف محفظة في ساحة المدرسة. لم يفتحها، بل أسرع بها إلى المعلمة. بحثت المعلمة عن صاحبها حتى وجدته، ثم شكرت يوسف أمام زملائه على أمانته.', qs: [['أين وجد المحفظة؟', ['في ساحة المدرسة', 'في السوق', 'في الحافلة']], ['ماذا فعل بها؟', ['سلمها للمعلمة', 'احتفظ بها', 'تركها']], ['ما الصفة التي ظهرت؟', ['الأمانة', 'السرعة', 'القوة']]] },
+  { id: 'st4', level: 'متوسطة', title: 'رحلة إلى المزرعة', text: 'ذهب الصف في رحلة إلى مزرعة. رأى الأطفال الأبقار، وتعلموا كيف يصنع الجبن من الحليب. عادت سلمى وهي تقول: الآن عرفت قيمة عمل المزارع.', qs: [['إلى أين ذهب الصف؟', ['إلى مزرعة', 'إلى متحف', 'إلى البحر']], ['مم يصنع الجبن؟', ['من الحليب', 'من القمح', 'من العنب']], ['ماذا عرفت سلمى؟', ['قيمة عمل المزارع', 'طريق البيت', 'اسم البقرة']]] },
+  { id: 'st5', level: 'متقدمة', title: 'المخترعة الصغيرة', text: 'لاحظت مريم أن جدتها تنسى سقي النباتات. فكرت طويلًا، ثم صنعت من قارورة قديمة أداة تقطر الماء ببطء. فشلت محاولتها الأولى، لكنها عدلت الثقب ونجحت.', qs: [['ما المشكلة؟', ['نسيان سقي النباتات', 'ضياع القارورة', 'كثرة المطر']], ['ماذا حدث في المحاولة الأولى؟', ['فشلت', 'نجحت', 'لم تحدث']], ['ما العبرة؟', ['المثابرة تقود إلى النجاح', 'الاستسلام أفضل', 'النباتات لا تحتاج ماء']]] },
+  { id: 'st6', level: 'متقدمة', title: 'مكتبة الحي', text: 'كانت في الحي غرفة مهجورة. اقترح عمر أن يحولها الأصدقاء إلى مكتبة. تعاون الجميع؛ منهم من نظف، ومنهم من جمع الكتب. وهكذا صارت الغرفة أجمل مكان في الحي.', qs: [['صاحب الفكرة:', ['عمر', 'المعلم', 'البائع']], ['كيف نجح المشروع؟', ['بالتعاون', 'بالمال فقط', 'بالصدفة']], ['معنى «مهجورة»:', ['متروكة', 'مزدحمة', 'جديدة']]] }];
+const storyQs = st => st.qs.map((q, i) => ({ id: st.id + 'q' + i, q: q[0], opts: q[1], a: q[1][0] }));
+const StoryManager = {
+  open: null, filter: 'الكل', answers: {},
+  select(id) { this.open = id; this.answers = {}; },
+  finish(s, st) {
+    const qs = storyQs(st), score = qs.filter(q => this.answers[q.id] === q.a).length;
+    s.stories[st.id] = { score, max: qs.length, date: dateKey() };
+    s.results.push({ type: 'story', ref: st.id, title: st.title, score, max: qs.length, date: dateKey() });
+    qs.forEach(q => QuizManager.track(s, q.id, this.answers[q.id] === q.a));
+    GamificationManager.award('story:' + st.id, 10 + score * 3, 1, 'قراءة قصة «' + st.title + '»');
+    StorageManager.save();
+  }
+};
+const storyQuestions = (st, answers, action) => storyQs(st).map(q => '<div class="q-card"><div class="q-prompt">' + q.q + '</div><div class="options-grid">' + seeded(q.id, q.opts).map(o => {
+  const done = answers[q.id] !== undefined;
+  return '<button type="button" class="opt-btn ' + (done ? (o === q.a ? 'correct' : o === answers[q.id] ? 'wrong' : '') : '') + '" data-action="' + action + '" data-q="' + q.id + '" data-v="' + o + '"' + (done ? ' disabled' : '') + '>' + o + '</button>';
+}).join('') + '</div></div>').join('');
+
+Views.stories = s => {
+  const st = STORIES.find(x => x.id === StoryManager.open);
+  if (st) return '<button type="button" class="small-reset-btn" data-action="story">← المكتبة</button><h2 class="page-title">' + st.title + '</h2><section class="card"><div class="reading-box story">' + st.text + '</div></section><section class="card">' + storyQuestions(st, StoryManager.answers, 'storyAnswer') + '</section>';
+  return '<h2 class="page-title">مكتبة القصص</h2><div class="row">' + ['الكل', 'سهلة', 'متوسطة', 'متقدمة'].map(l => '<button type="button" class="fill-btn ' + (StoryManager.filter === l ? 'correct' : '') + '" data-action="storyFilter" data-l="' + l + '">' + l + '</button>').join('') + '</div><div class="grid-3">' +
+    STORIES.filter(x => StoryManager.filter === 'الكل' || x.level === StoryManager.filter).map(x => '<button type="button" class="card tile" data-action="story" data-id="' + x.id + '"><span class="q-tag">' + x.level + '</span><strong>' + x.title + '</strong><span>' + (s.stories[x.id] ? 'مقروءة ✓ النتيجة ' + toArNum(s.stories[x.id].score + '/' + s.stories[x.id].max) : 'لم تُقرأ بعد') + '</span></button>').join('') + '</div>';
+};
+Object.assign(Actions, {
+  storyFilter(el) { StoryManager.filter = el.dataset.l; },
+  story(el) { StoryManager.select(el.dataset.id || null); },
+  storyAnswer(el, s) {
+    const st = STORIES.find(x => x.id === StoryManager.open);
+    StoryManager.answers[el.dataset.q] = el.dataset.v;
+    NotificationManager.sound(storyQs(st).find(q => q.id === el.dataset.q).a === el.dataset.v ? 'ok' : 'err');
+    if (Object.keys(StoryManager.answers).length === st.qs.length) StoryManager.finish(s, st);
+  }
+});
+
+/* ═════════ ركن الكتابة: فحص قواعدي محلي مبدئي، وليس ذكاءً اصطناعيًا ═════════ */
+const TOPICS = ['يوم لا أنساه', 'صديقي المفضل', 'مدرستي', 'لو كنت طبيبًا', 'فصل الربيع', 'أهمية القراءة', 'رحلة إلى البحر', 'أمي'];
+const FIXES = { 'الى': 'إلى', 'الي': 'إلى', 'إلي': 'إلى', 'انا': 'أنا', 'انت': 'أنت', 'ان': 'أن / إن', 'او': 'أو', 'اذا': 'إذا', 'لانه': 'لأنه', 'لانني': 'لأنني', 'هاذا': 'هذا', 'هاذه': 'هذه', 'ذالك': 'ذلك', 'لاكن': 'لكن', 'انشاءالله': 'إن شاء الله', 'مدرسه': 'مدرسة', 'حديقه': 'حديقة', 'قصه': 'قصة', 'جميله': 'جميلة', 'كبيره': 'كبيرة', 'مدينه': 'مدينة', 'لعبو': 'لعبوا', 'ذهبو': 'ذهبوا', 'كتبو': 'كتبوا', 'قالو': 'قالوا', 'احب': 'أحب', 'امي': 'أمي', 'ابي': 'أبي', 'اخي': 'أخي', 'اسرتي': 'أسرتي', 'شئ': 'شيء', 'مسئول': 'مسؤول' };
+const Writing = {
+  draft: '', topic: TOPICS[0], report: null,
+  words: t => t.trim() ? t.trim().split(/\s+/).length : 0,
+  check(text) {
+    const issues = [];
+    plain(text).split(/[\s.،؟!؛:«»()"]+/).forEach(w => {
+      const bare = w.replace(/^و(?=.{2,})/, '');
+      const fix = FIXES[w] || FIXES[bare];
+      if (fix && !issues.some(i => i[0] === w)) issues.push([w, FIXES[w] ? fix : 'و' + fix]);
+    });
+    const tips = [];
+    if (this.words(text) < 20) tips.push('حاولوا كتابة ٢٠ كلمة على الأقل.');
+    if (!/[.؟!]\s*$/.test(text.trim())) tips.push('أنهوا الفقرة بعلامة ترقيم مناسبة.');
+    if (this.words(text) > 25 && !/[،؛]/.test(text)) tips.push('استخدموا الفاصلة (،) للفصل بين الجمل.');
+    if (/\s[،.؟!]/.test(text)) tips.push('لا تتركوا فراغًا قبل علامة الترقيم.');
+    return { issues, tips };
+  },
+  updateCount() { const el = $('#counts'); if (el) el.textContent = 'الكلمات: ' + toArNum(this.words(this.draft)) + ' • الأحرف: ' + toArNum(this.draft.replace(/[\s\u064B-\u065F]/g, '').length); }
+};
+Views.writing = s => {
+  const r = Writing.report;
+  return '<h2 class="page-title">ركن الكتابة الإبداعية</h2><section class="card"><label class="login-label">الموضوع</label><select class="login-input" data-input="topic">' + TOPICS.map(t => '<option' + (t === Writing.topic ? ' selected' : '') + '>' + t + '</option>').join('') + '</select><textarea class="login-input area" data-input="draft" maxlength="3000" placeholder="اكتبوا فقرتكم هنا...">' + esc(Writing.draft) + '</textarea><p class="muted" id="counts"></p><div class="row"><button type="button" class="btn-teal" data-action="checkWriting">فحص مبدئي</button><button type="button" class="btn-neutral" data-action="saveWriting">حفظ النص</button></div>' +
+    (r ? '<div class="q-card"><p class="muted">فحص آلي محدود يعتمد على قائمة أخطاء شائعة؛ لا يغني عن مراجعة المعلمة.</p>' + (r.issues.length ? r.issues.map(i => '<div class="feedback err">«' + esc(i[0]) + '» ← المقترح: «' + esc(i[1]) + '»</div>').join('') : '<div class="feedback ok">لم يُعثر على خطأ من القائمة الشائعة.</div>') + r.tips.map(t => '<div class="tip-box">' + t + '</div>').join('') + '</div>' : '') + '</section>' +
+    '<section class="card"><h3>نصوصي المحفوظة</h3>' + (s.writings.length ? s.writings.map((w, i) => '<div class="q-card"><div class="q-meta"><b>' + esc(w.topic) + '</b><span class="muted">' + arDate(w.date) + '</span></div><p class="pre">' + esc(w.text) + '</p><button type="button" class="small-reset-btn" data-action="delWriting" data-i="' + i + '">حذف</button></div>').join('') : '<p class="muted">لا توجد نصوص بعد.</p>') + '</section>';
+};
+Object.assign(Actions, {
+  checkWriting() { if (!Writing.draft.trim()) return NotificationManager.toast('اكتبوا نصًا أولًا', 'err'), false; Writing.report = Writing.check(Writing.draft); },
+  saveWriting(el, s) {
+    if (Writing.words(Writing.draft) < 3) return NotificationManager.toast('اكتبوا ثلاث كلمات على الأقل', 'err'), false;
+    s.writings.unshift({ topic: Writing.topic, text: Writing.draft.trim(), date: dateKey() });
+    s.writings.length = Math.min(s.writings.length, 30);
+    Writing.draft = ''; Writing.report = null;
+    NotificationManager.toast('حُفظ النص', 'ok'); StorageManager.save();
+  },
+  delWriting(el, s) { const i = +el.dataset.i; Modal.confirm('حذف هذا النص؟', () => { s.writings.splice(i, 1); StorageManager.save(); App.render(); }, 'حذف'); return false; }
+});
+
+/* ═════════ تحديات اليوم ═════════ */
+const Challenges = {
+  cur: null,
+  TYPES: {
+    words: ['اكتبوا خمس كلمات دون أخطاء', 5], grammar: ['أجيبوا عن خمسة أسئلة نحوية', 5], complete: ['أكملوا جملتين', 2], fix: ['صححوا ثلاثة أخطاء إملائية', 3], story: ['اقرؤوا قصة وأجيبوا عن أسئلتها', 3]
+  },
+  today: () => seeded('ch' + dateKey(), Object.keys(Challenges.TYPES)).slice(0, 3),
+  items(type) {
+    const seed = type + dateKey();
+    if (type === 'words') return seeded(seed, LOGIN_WORDS.medium).slice(0, 5).map(x => ({ q: x.w, a: x.p, typed: true }));
+    if (type === 'fix') return seeded(seed, DETECTIVE).slice(0, 3).map(x => ({ q: 'صححوا الخطأ: ' + x[0], a: x[2], typed: true }));
+    if (type === 'complete') return seeded(seed, WHEEL[4][1]).slice(0, 2).map(x => ({ q: x[0], opts: x[1], a: x[1][0] }));
+    if (type === 'grammar') {
+      const bank = [];
+      [1, 2, 3, 4].forEach(w => CURRICULUM[w][2].qs.concat(CURRICULUM[w][4].qs).forEach(q => bank.push({ q: q.p, opts: q.opts, a: q.opts[q.ans] })));
+      return seeded(seed, bank.concat(WHEEL[0][1].map(x => ({ q: x[0], opts: x[1], a: x[1][0] })))).slice(0, 5);
+    }
+    const st = seeded(seed, STORIES)[0];
+    return storyQs(st).map(q => ({ q: q.q, opts: q.opts, a: q.a, text: st.text }));
+  },
+  state(s, type) {
+    const k = dateKey(), day = s.challenges[k] || (s.challenges[k] = {});
+    return day[type] || (day[type] = { i: 0, done: false });
+  },
+  submit(value) {
+    const s = StudentManager.current(), type = this.cur, st = this.state(s, type);
+    if (st.done) return;
+    const items = this.items(type), ok = answerKey(value) === answerKey(items[st.i].a);
+    NotificationManager.sound(ok ? 'ok' : 'err');
+    if (!ok) return NotificationManager.toast('ليست صحيحة، حاولوا مرة أخرى', 'err');
+    NotificationManager.toast('إجابة صحيحة', 'ok');
+    st.i++;
+    if (st.i >= items.length) {
+      st.done = true; this.cur = null;
+      if (GamificationManager.award('challenge:' + dateKey() + ':' + type, 25, 1, 'اكتمل التحدي اليومي')) GamificationManager.confetti();
+    }
+    StorageManager.save();
+  }
+};
+Views.challenges = s => {
+  const types = Challenges.today(), states = types.map(t => Challenges.state(s, t)), done = states.filter(x => x.done).length;
+  let play = '';
+  if (Challenges.cur && types.includes(Challenges.cur)) {
+    const st = Challenges.state(s, Challenges.cur), it = Challenges.items(Challenges.cur)[st.i];
+    play = '<section class="card"><p class="muted">' + toArNum(st.i + 1) + ' / ' + toArNum(Challenges.TYPES[Challenges.cur][1]) + '</p>' + (it.text ? '<div class="reading-box">' + esc(it.text) + '</div>' : '') +
+      '<div class="q-prompt">' + esc(it.q) + '</div>' + (it.typed ? '<form data-form="challenge" class="row"><input class="login-input" name="v" autocomplete="off" required><button class="btn-teal">تحقق</button></form>' : '<div class="options-grid">' + seeded(it.q, it.opts).map(o => '<button type="button" class="opt-btn" data-action="chAnswer" data-v="' + esc(o) + '">' + esc(o) + '</button>').join('') + '</div>') + '</section>';
+  }
+  return '<h2 class="page-title">تحدي اليوم</h2><p class="muted">إنجاز اليوم: ' + toArNum(Math.round(done / 3 * 100)) + '٪</p><div class="meter"><i style="width:' + done / 3 * 100 + '%"></i></div><div class="grid-3">' +
+    types.map((t, i) => '<button type="button" class="card tile" data-action="challenge" data-t="' + t + '"' + (states[i].done ? ' disabled' : '') + '><strong>' + Challenges.TYPES[t][0] + '</strong><span>' + (states[i].done ? 'مكتمل ✓' : toArNum(states[i].i + '/' + Challenges.TYPES[t][1]) + ' • مكافأة ٢٥ نقطة ونجمة') + '</span></button>').join('') + '</div>' + play;
+};
+Actions.challenge = el => { Challenges.cur = el.dataset.t; };
+Actions.chAnswer = el => { Challenges.submit(el.dataset.v); };
+
+/* ═════════ لوحة الطالب ═════════ */
+const stat = (label, value) => '<div class="stat-box"><span>' + label + '</span><strong>' + value + '</strong></div>';
+const barChart = data => { const max = Math.max(1, ...data.map(d => d[1])); return '<div class="chart">' + data.map(d => '<div class="col"><b>' + toArNum(d[1]) + '</b><i style="height:' + Math.round(d[1] / max * 100) + 'px"></i><span>' + d[0] + '</span></div>').join('') + '</div>'; };
+const lastDays = n => Array.from({ length: n }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - (n - 1 - i)); return d; });
+const lessonTitle = key => { const m = /^w([1-4])d([0-4])$/.exec(key); return m ? ProgressManager.lesson(+m[1], +m[2]).title : ''; };
+const badgeGrid = s => '<div class="badges-grid">' + BADGES.map(b => { const ok = s.badges.includes(b.id); return '<div class="badge-card ' + (ok ? 'unlocked' : '') + '"><div class="badge-icon">' + b.icon + '</div><div class="badge-title">' + b.title + '</div><div class="badge-desc">' + b.desc + '</div>' + (ok ? '<span class="badge-pill">مُكْتَسَبٌ ✓</span>' : '') + '</div>'; }).join('') + '</div>';
+
+Views.dashboard = s => {
+  const lv = GamificationManager.level(s.points), next = ProgressManager.next(s), recent = s.badges.slice(-3).reverse();
+  return '<section class="hero"><div class="hero-grid"><div class="who"><button type="button" class="avatar" data-action="avatar" title="تغيير الصورة الرمزية">' + esc(s.avatar) + '</button><div><h2 class="hero-title">أَهْلًا ' + esc(s.name) + '!</h2><p class="hero-desc">المستوى ' + toArNum(lv.n) + ': ' + lv.name + (s.grade ? ' • الصف ' + esc(s.grade) : '') + '</p></div></div><div class="progress-box"><div class="bar-label"><span>XP ' + toArNum(s.points) + '</span><span>' + (lv.next ? 'المستوى التالي عند ' + toArNum(lv.next) : 'أعلى مستوى') + '</span></div><div class="bar-track"><div class="bar-fill-amber" style="width:' + lv.pct + '%"></div></div><div class="bar-label"><span>تقدم الشهر</span><span>' + toArNum(ProgressManager.pct(s)) + '٪</span></div><div class="bar-track"><div class="bar-fill-mint" style="width:' + ProgressManager.pct(s) + '%"></div></div></div></div></section>' +
+    '<div class="stats-grid">' + stat('النجوم', toArNum(s.stars)) + stat('الأوسمة', toArNum(s.badges.length + '/10')) + stat('الدروس المكتملة', toArNum(ProgressManager.total(s) + s.extraDone.length)) + stat('أيام الدراسة', toArNum(ProgressManager.studyDays(s).length)) + stat('سلسلة الالتزام', toArNum(ProgressManager.streak(s)) + ' 🔥') + stat('تحديات اليوم', toArNum(Challenges.today().filter(t => Challenges.state(s, t).done).length + '/3')) + '</div>' +
+    '<div class="grid-2"><section class="card"><h3>آخر درس</h3><p>' + (s.lastLesson ? esc(lessonTitle(s.lastLesson)) : 'لم يكتمل أي درس بعد.') + '</p><h3>الدرس التالي المقترح</h3>' + (next ? '<p>' + esc(ProgressManager.lesson(next.w, next.d).title) + '</p><button type="button" class="btn-teal" data-action="goLesson" data-w="' + next.w + '" data-d="' + next.d + '">ابدأ الدرس</button>' : '<p>أنجزتم كل الدروس المتاحة 🎉</p>') + '</section>' +
+    '<section class="card"><h3>آخر الإنجازات</h3>' + (recent.length ? recent.map(id => { const b = BADGES.find(x => x.id === id); return b ? '<p>🏅 ' + b.title + '</p>' : ''; }).join('') : '<p class="muted">أكملوا درسًا للحصول على أول وسام.</p>') + '<button type="button" class="btn-next" data-action="nav" data-v="challenges">تحديات اليوم</button></section>' +
+    '<section class="card"><h3>نقاط آخر ٧ أيام</h3>' + barChart(lastDays(7).map(d => [DAY_META[d.getDay()].name, (s.activity[dateKey(d)] || {}).xp || 0])) + '</section>' +
+    '<section class="card"><h3>دروس كل أسبوع</h3>' + barChart([1, 2, 3, 4].map(w => ['أ' + toArNum(w), s.weeks[w].completedDays.length])) + '</section></div>';
+};
+Actions.avatar = () => (Modal.open('<h3>اختاروا صورتكم</h3><div class="modal-actions">' + AVATARS.map(a => '<button type="button" class="avatar" data-action="setAvatar" data-a="' + a + '">' + a + '</button>').join('') + '</div>'), false);
+Actions.setAvatar = (el, s) => { s.avatar = el.dataset.a; Modal.close(); StorageManager.save(); };
+Actions.goLesson = (el, s) => { s.activeWeek = +el.dataset.w; QuizManager.day = +el.dataset.d; App.go('lessons'); return false; };
+
+/* ═════════ التقويم ═════════ */
+const Calendar = { offset: 0 };
+Views.calendar = s => {
+  const now = new Date(), m = new Date(now.getFullYear(), now.getMonth() + Calendar.offset, 1), today = dateKey();
+  const days = new Date(m.getFullYear(), m.getMonth() + 1, 0).getDate();
+  let cells = '<span></span>'.repeat(m.getDay()), count = 0;
+  for (let i = 1; i <= days; i++) {
+    const d = new Date(m.getFullYear(), m.getMonth(), i), k = dateKey(d), done = s.activity[k] && s.activity[k].lessons > 0;
+    if (done) count++;
+    const missed = !done && d.getDay() < 5 && k < today && k >= s.created;
+    cells += '<span class="cal-day ' + (done ? 'done' : missed ? 'missed' : d.getDay() > 4 ? 'off' : '') + (k === today ? ' today' : '') + '">' + toArNum(i) + (done ? ' ✓' : missed ? ' ✕' : '') + '</span>';
+  }
+  const week = Array.from({ length: now.getDay() + 1 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - i); return d; }).filter(d => d.getDay() < 5);
+  const wDone = week.filter(d => (s.activity[dateKey(d)] || {}).lessons > 0).length;
+  return '<h2 class="page-title">التقويم الدراسي</h2><section class="card"><div class="q-meta"><button type="button" class="small-reset-btn" data-action="month" data-d="-1">→ السابق</button><strong>' + MONTHS[m.getMonth()] + ' ' + toArNum(m.getFullYear()) + '</strong><button type="button" class="small-reset-btn" data-action="month" data-d="1">التالي ←</button></div><div class="calendar">' + DAY_META.map(d => '<b>' + d.name + '</b>').join('') + cells + '</div><p class="muted">✓ مكتمل • ✕ يوم دراسي لم يُنجز • الإطار = اليوم</p></section><div class="stats-grid">' + stat('أيام الدراسة هذا الشهر', toArNum(count)) + stat('أيام متتالية', toArNum(ProgressManager.streak(s))) + stat('التزام هذا الأسبوع', toArNum(week.length ? Math.round(wDone / week.length * 100) : 0) + '٪') + '</div>' + weeksBar(s);
+};
+Actions.month = el => { Calendar.offset += +el.dataset.d; };
+
+/* ═════════ الإنجازات والترتيب ═════════ */
+Views.achievements = s => '<h2 class="page-title">صفحة إنجازاتي</h2><section class="card"><h3>المستويات</h3><div class="grid-3">' + LEVELS.map((l, i) => '<div class="mini-card ' + (s.points >= l[0] ? 'emerald' : '') + '"><h4>' + toArNum(i + 1) + '. ' + l[1] + '</h4><p>' + toArNum(l[0]) + ' نقطة' + (s.points >= l[0] ? ' ✓' : '') + '</p></div>').join('') + '</div></section><section class="card"><h3>أَوْسِمَةُ الإِنْجَازِ (' + toArNum(s.badges.length) + '/١٠)</h3>' + badgeGrid(s) + '</section>';
+
+const Board = {
+  period: 'week',
+  rows() {
+    const from = new Date(); from.setDate(from.getDate() - (this.period === 'week' ? 6 : 29));
+    const f = dateKey(from);
+    return StudentManager.list().map(s => {
+      const led = Object.entries(s.ledger).filter(([, v]) => v.d && v.d >= f);
+      return { s, xp: led.reduce((n, [, v]) => n + (v.p || 0), 0), days: Object.keys(s.activity).filter(k => k >= f && s.activity[k].lessons > 0).length,
+        lessons: led.filter(([k]) => k.startsWith('lesson:') || k.startsWith('extra:')).length, badges: s.badges.filter(b => s.badgeDates[b] >= f).length };
+    });
+  }
+};
+Views.leaderboard = () => {
+  const rows = Board.rows();
+  const table = (title, key) => '<section class="card"><h3>' + title + '</h3><ol class="rank">' + rows.slice().sort((a, b) => b[key] - a[key]).slice(0, 10).map((r, i) => '<li><span>' + (['🥇', '🥈', '🥉'][i] || toArNum(i + 1)) + ' ' + esc(r.s.avatar) + ' ' + esc(r.s.name) + '</span><b>' + toArNum(r[key]) + '</b></li>').join('') + '</ol></section>';
+  return '<h2 class="page-title">لوحة الترتيب</h2><p class="muted">ترتيب محلي يشمل الحسابات المحفوظة في هذا المتصفح فقط.</p><div class="row"><button type="button" class="fill-btn ' + (Board.period === 'week' ? 'correct' : '') + '" data-action="period" data-p="week">آخر ٧ أيام</button><button type="button" class="fill-btn ' + (Board.period === 'month' ? 'correct' : '') + '" data-action="period" data-p="month">آخر ٣٠ يومًا</button></div><div class="grid-2">' + table('الأكثر نقاطًا', 'xp') + table('الأكثر التزامًا (أيام)', 'days') + table('الأكثر إكمالًا للدروس', 'lessons') + table('أفضل الإنجازات (أوسمة)', 'badges') + '</div>';
+};
+Actions.period = el => { Board.period = el.dataset.p; };
+
+/* ═════════ AIHelper: نسخة محلية بإجابات معدة مسبقًا ═════════
+   لربط API لاحقًا: استبدلوا provider.reply بدالة تعيد Promise بالنص (عبر خادم وسيط يحفظ المفتاح). */
+const KB = [
+  [['تاء', 'مربوطه', 'مفتوحه'], 'التاء المربوطة (ة) تُنطق هاءً عند الوقف: مدرسة. والمفتوحة (ت) تبقى تاءً: بيت، كتبت، معلمات.'],
+  [['همزه', 'متوسطه'], 'في الهمزة المتوسطة قارنوا حركتها بحركة ما قبلها واكتبوها على ما يناسب الأقوى: الكسرة (نبرة: بئر)، ثم الضمة (واو: مؤمن)، ثم الفتحة (ألف: سأل).'],
+  [['متطرفه'], 'الهمزة المتطرفة تتبع حركة ما قبلها: قرأ، شاطئ، لؤلؤ. وبعد الساكن تكتب على السطر: سماء، ضوء.'],
+  [['وصل', 'قطع'], 'همزة القطع تُنطق دائمًا (أحمد)، وهمزة الوصل تسقط في درج الكلام (اسم، ابتسم).'],
+  [['اسميه'], 'الجملة الاسمية تبدأ باسم وتتكون من مبتدأ وخبر: العلمُ نورٌ. الشمسُ مشرقةٌ. الطالبُ مجتهدٌ.'],
+  [['فعليه', 'فاعل'], 'الجملة الفعلية تبدأ بفعل: كتب الطالبُ الدرسَ (فعل، فاعل، مفعول به).'],
+  [['شمسيه', 'قمريه', 'لام'], 'اللام الشمسية لا تُنطق ويشدد ما بعدها (الشَّمس)، والقمرية تُنطق ساكنة (القَمر).'],
+  [['تنوين'], 'التنوين نون ساكنة تلفظ ولا تكتب: قلمٌ، قلمًا، قلمٍ.'],
+  [['مد', 'مدود'], 'المدود ثلاثة: بالألف (باب)، وبالواو (نور)، وبالياء (فيل).'],
+  [['الف', 'لينه', 'مقصوره'], 'في الفعل الثلاثي: إن كان مضارعه بالواو كتبت (ا): دعا يدعو، وإن كان بالياء كتبت (ى): رمى يرمي.'],
+  [['كان', 'واخواتها'], '(كان) ترفع المبتدأ وتنصب الخبر: كان الجوُّ معتدلًا.'],
+  [['ان', 'اخواتها', 'وان'], '(إنَّ) تنصب المبتدأ وترفع الخبر: إنَّ العلمَ نافعٌ.']];
+const norm = t => plain(t).replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/[؟?!.،]/g, '');
+const LocalProvider = {
+  async reply(text) {
+    const words = norm(text).split(' ').map(w => w.replace(/^(و|ب)?ال/, ''));
+    let best = null, score = 0;
+    KB.forEach(k => { const n = k[0].filter(t => words.includes(t)).length; if (n > score) { score = n; best = k; } });
+    return best ? best[1] : 'لا أملك إجابة معدة لهذا السؤال. جربوا السؤال عن: التاء، الهمزة، الجملة الاسمية، اللام الشمسية، التنوين، المدود، أو اكتبوا «اختبرني».';
+  }
+};
+const AIHelper = {
+  provider: LocalProvider, log: [], quiz: null,
+  async ask(text) {
+    this.log.push(['me', text]);
+    if (this.quiz && !/اختبرني/.test(norm(text))) {
+      const q = this.quiz, n = +text.replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+      const ok = answerKey(n ? q.opts[n - 1] || '' : text) === answerKey(q.opts[q.ans]);
+      this.log.push(['bot', (ok ? 'أحسنتم! ' : 'ليست صحيحة. الجواب: ' + q.opts[q.ans] + '. ') + q.exp + ' (اكتبوا «اختبرني» لسؤال آخر)']);
+      this.quiz = null;
+    } else if (/اختبرني/.test(norm(text))) {
+      const bank = [1, 2, 3, 4].flatMap(w => CURRICULUM[w][2].qs.concat(CURRICULUM[w][4].qs));
+      this.quiz = bank[Math.floor(Math.random() * bank.length)];
+      this.log.push(['bot', this.quiz.p + '\n' + this.quiz.opts.map((o, i) => toArNum(i + 1) + ') ' + o).join('\n') + '\nاكتبوا رقم الإجابة.']);
+    } else this.log.push(['bot', await this.provider.reply(text)]);
+    this.log = this.log.slice(-40);
+  }
+};
+Views.ai = () => '<h2 class="page-title">معلّم الضاد الذكي</h2><p class="tip-box">نسخة تجريبية محلية تعتمد على إجابات معدة مسبقًا، ولا تستخدم ذكاءً اصطناعيًا حقيقيًا.</p><section class="card"><div class="chat" id="chat">' + (AIHelper.log.length ? AIHelper.log : [['bot', 'مرحبًا! اسألوني عن قواعد العربية.']]).map(m => '<div class="msg ' + m[0] + '">' + esc(m[1]) + '</div>').join('') + '</div><div class="row">' + ['ما الفرق بين التاء المربوطة والمفتوحة؟', 'اشرح لي الهمزة المتوسطة', 'أمثلة على الجملة الاسمية', 'اختبرني'].map(t => '<button type="button" class="fill-btn" data-action="ask" data-t="' + t + '">' + t + '</button>').join('') + '</div><form data-form="ai" class="row"><input class="login-input" name="v" autocomplete="off" placeholder="اكتبوا سؤالكم..." maxlength="200" required><button class="btn-teal">إرسال</button></form></section>';
+Actions.ask = el => { AIHelper.ask(el.dataset.t).then(() => App.render()); return false; };
+
+/* ═════════ ReportsManager: تقارير، شهادات، تصدير ═════════ */
+const ReportsManager = {
+  print(html) {
+    $('#printReport').innerHTML = html + '<div class="print-footer">جَمِيعُ الحُقُوقِ مَحْفُوظَةٌ © ' + toArNum(new Date().getFullYear()) + ' — إِعْدَادُ الأُسْتَاذَةِ إِسْلَام قريع</div>';
+    window.print();
+  },
+  period(s, days) {
+    const d = new Date(); d.setDate(d.getDate() - days + 1); const f = dateKey(d);
+    const act = Object.entries(s.activity).filter(([k]) => k >= f);
+    return { points: act.reduce((n, [, a]) => n + (a.xp || 0), 0), lessons: act.reduce((n, [, a]) => n + (a.lessons || 0), 0), days: act.filter(([, a]) => a.lessons > 0).length };
+  },
+  student(s, days) {
+    const p = days ? this.period(s, days) : null;
+    const title = days === 7 ? 'التقرير الأسبوعي' : 'تَقْرِيرُ نَادِي الضَّادِ الشَّهْرِيِّ';
+    const rows = [1, 2, 3, 4].map(w => '<tr><td>' + WEEK_META[w].label + '</td><td>' + WEEK_META[w].stage + '</td><td>' + toArNum(ProgressManager.done(s, w) + ' / ' + ProgressManager.required(w)) + '</td><td>' + toArNum(s.weeks[w].thuScore + ' / ' + ProgressManager.lesson(w, 4).qs.length) + '</td><td>' + (ProgressManager.complete(s, w) ? 'مُكْتَمِلٌ ✓' : ProgressManager.unlocked(s, w) ? 'مَفْتُوحٌ' : 'مُقْفَلٌ') + '</td></tr>').join('');
+    return '<div class="print-head"><div><h1>' + title + '</h1><p>الطالب / الطالبة: <strong>' + esc(s.name) + '</strong></p></div><div>' + arDate() + '</div></div>' +
+      (p ? '<p><b>خلال آخر ' + toArNum(days) + ' يومًا:</b> ' + toArNum(p.lessons) + ' دروس، ' + toArNum(p.days) + ' أيام دراسة، ' + toArNum(p.points) + ' نقطة.</p>' : '') +
+      '<div class="print-stats">' + [['الدروس', toArNum(ProgressManager.total(s) + ' / ' + ProgressManager.max())], ['النجوم', toArNum(s.stars)], ['النقاط', toArNum(s.points)], ['الأوسمة', toArNum(s.badges.length + ' / 10')]].map(c => '<div class="print-stat">' + c[0] + '<br><strong>' + c[1] + '</strong></div>').join('') + '</div>' +
+      '<table class="print-table"><thead><tr><th>الأسبوع</th><th>المرحلة</th><th>الأيام</th><th>التحدي</th><th>الحالة</th></tr></thead><tbody>' + rows + '</tbody></table><p><strong>الأوسمة المكتسبة:</strong> ' + (BADGES.filter(b => s.badges.includes(b.id)).map(b => b.title).join(' • ') || 'لا توجد بعد') + '</p>';
+  },
+  download(name, content, type) {
+    const url = URL.createObjectURL(content instanceof Blob ? content : new Blob([content], { type }));
+    const a = document.createElement('a'); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+  },
+  csv() {
+    const cell = v => { let t = String(v); if (/^[=+\-@\t\r]/.test(t)) t = "'" + t; return '"' + t.replace(/"/g, '""') + '"'; };
+    const rows = [['الاسم', 'الصف', 'النقاط', 'النجوم', 'الأوسمة', 'الدروس', 'نسبة التقدم', 'المستوى']].concat(StudentManager.list().map(s => [s.name, s.grade, s.points, s.stars, s.badges.length, ProgressManager.total(s), ProgressManager.pct(s) + '%', GamificationManager.level(s.points).name]));
+    return '\uFEFF' + rows.map(r => r.map(cell).join(',')).join('\r\n');
+  },
+  /* الشهادة تُرسم على canvas (ليدعم المتصفح تشكيل العربية) ثم تُغلَّف في ملف PDF دون مكتبات */
+  certificate(s, c) {
+    const cv = document.createElement('canvas'); cv.width = 1400; cv.height = 990;
+    const x = cv.getContext('2d'); x.direction = 'rtl'; x.textAlign = 'center';
+    x.fillStyle = '#F0FDFA'; x.fillRect(0, 0, 1400, 990);
+    x.strokeStyle = '#0D9488'; x.lineWidth = 16; x.strokeRect(35, 35, 1330, 920);
+    x.strokeStyle = '#F59E0B'; x.lineWidth = 4; x.strokeRect(65, 65, 1270, 860);
+    const line = (t, y, size, color) => { x.fillStyle = color || '#0F172A'; x.font = '700 ' + size + 'px Cairo, Tahoma, Arial'; x.fillText(t, 700, y, 1180); };
+    line('منصة نادي الضاد', 175, 46, '#0F766E'); line('شهادة إنجاز', 290, 84, '#B45309'); line('تشهد المنصة بأن', 380, 34);
+    line(s.name, 480, 68, '#0D9488'); line('قد أتم بنجاح: ' + c.stage, 580, 38);
+    line('نسبة الإنجاز: ' + toArNum(c.pct) + '٪     •     النقاط: ' + toArNum(c.points), 670, 34); line('التاريخ: ' + arDate(c.date), 740, 32);
+    line('إعداد الأستاذة إسلام قريع', 870, 32, '#0F766E');
+    return cv;
+  },
+  pdf(canvas) {
+    const bin = atob(canvas.toDataURL('image/jpeg', 0.92).split(',')[1]);
+    const jpg = Uint8Array.from(bin, ch => ch.charCodeAt(0));
+    const enc = new TextEncoder(), parts = [], offs = []; let len = 0;
+    const put = v => { const b = typeof v === 'string' ? enc.encode(v) : v; parts.push(b); len += b.length; };
+    const obj = (n, head, stream) => { offs[n] = len; put(n + ' 0 obj\n' + head + '\n'); if (stream) { put('stream\n'); put(stream); put('\nendstream\n'); } put('endobj\n'); };
+    const draw = 'q 842 0 0 595 0 0 cm /I Do Q';
+    put('%PDF-1.4\n');
+    obj(1, '<</Type/Catalog/Pages 2 0 R>>'); obj(2, '<</Type/Pages/Kids[3 0 R]/Count 1>>');
+    obj(3, '<</Type/Page/Parent 2 0 R/MediaBox[0 0 842 595]/Resources<</XObject<</I 4 0 R>>>>/Contents 5 0 R>>');
+    obj(4, '<</Type/XObject/Subtype/Image/Width ' + canvas.width + '/Height ' + canvas.height + '/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ' + jpg.length + '>>', jpg);
+    obj(5, '<</Length ' + draw.length + '>>', draw);
+    const xref = len;
+    put('xref\n0 6\n0000000000 65535 f \n' + [1, 2, 3, 4, 5].map(n => String(offs[n]).padStart(10, '0') + ' 00000 n \n').join('') + 'trailer\n<</Size 6/Root 1 0 R>>\nstartxref\n' + xref + '\n%%EOF');
+    return new Blob(parts, { type: 'application/pdf' });
+  },
+  earned(s) {
+    const list = [1, 2, 3, 4].filter(w => ProgressManager.complete(s, w)).map(w => ({ id: 'w' + w, stage: WEEK_META[w].stage }));
+    if (list.length === 4) list.push({ id: 'month', stage: 'الشهر الدراسي كاملًا' });
+    list.forEach(c => { if (!s.certificates[c.id]) s.certificates[c.id] = { date: dateKey(), points: s.points, pct: ProgressManager.pct(s), stage: c.stage }; });
+    return Object.keys(s.certificates);
+  }
+};
+Views.certificates = s => {
+  const ids = ReportsManager.earned(s); StorageManager.save();
+  return '<h2 class="page-title">الشهادات والتقارير</h2><div class="grid-2">' + (ids.length ? ids.map(id => '<section class="card"><h3>🎓 ' + esc(s.certificates[id].stage) + '</h3><p class="muted">' + arDate(s.certificates[id].date) + '</p><button type="button" class="btn-teal" data-action="certPdf" data-id="' + esc(id) + '">تنزيل PDF</button></section>').join('') : '<section class="card"><p>أكملوا أيام أي أسبوع للحصول على شهادة المرحلة.</p></section>') + '</div><section class="card"><button type="button" class="util-btn btn-print" data-action="printMine">طِبَاعَةُ مُلَخَّصِ الشَّهْرِ</button></section>';
+};
+Actions.certPdf = (el, s) => { const c = s.certificates[el.dataset.id]; if (c) (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => ReportsManager.download('certificate-' + el.dataset.id + '.pdf', ReportsManager.pdf(ReportsManager.certificate(s, c)))); return false; };
+Actions.printMine = (el, s) => { ReportsManager.print(ReportsManager.student(s, 0)); return false; };
+
+/* ═════════ النسخ الاحتياطي (الإعدادات) ═════════ */
+const RESET_CARD = '<section class="card"><h3>إعادة التقدم</h3><div class="row"><button type="button" class="btn-amber" data-action="resetWeek">إعادة الأسبوع الحالي</button><button type="button" class="btn-danger" data-action="resetMonth">بدء شهر جديد</button></div></section>';
+Views.settings = () => '<h2 class="page-title">الإعدادات والبيانات</h2><section class="card"><h3>النسخ الاحتياطي</h3><p class="muted">البيانات محفوظة في هذا المتصفح فقط. مسح بيانات المتصفح يحذفها، فاحتفظوا بنسخة.</p><div class="row"><button type="button" class="btn-teal" data-action="exportJson">تصدير JSON</button><label class="btn-neutral">استيراد نسخة<input type="file" accept=".json,application/json" data-input="import" hidden></label><button type="button" class="btn-neutral" data-action="restore">استعادة ما قبل آخر استيراد</button></div></section>' + RESET_CARD;
+Object.assign(Actions, {
+  exportJson() { ReportsManager.download('nadi-aldad-backup-' + dateKey() + '.json', StorageManager.exportJSON(), 'application/json'); return false; },
+  restore() { Modal.confirm('استبدال البيانات الحالية بالنسخة المحفوظة قبل آخر استيراد؟', async () => { const ok = await StorageManager.restorePoint(); NotificationManager.toast(ok ? 'تمت الاستعادة' : 'لا توجد نقطة استعادة', ok ? 'ok' : 'err'); if (ok) App.boot(); }); return false; },
+  resetWeek(el, s) {
+    Modal.confirm('إعادة أنشطة ' + WEEK_META[s.activeWeek].label + '؟ تبقى النقاط المكتسبة ولا تُمنح مرة أخرى.', () => { s.weeks[s.activeWeek] = StudentManager.week(); StorageManager.save(); App.render(); }); return false;
+  },
+  resetMonth(el, s) {
+    Modal.confirm('بدء شهر جديد؟ تُصفَّر الدروس والنقاط والنجوم والأوسمة لهذا الطالب فقط. تبقى الشهادات والنصوص.', () => {
+      s.weeks = {}; Object.assign(s, { stars: 0, points: 0, badges: [], badgeDates: {}, ledger: {}, activeWeek: 1, unlockOverride: 1, lastLesson: '', loginFirstTry: false });
+      StorageManager.db.students[s.id] = StudentManager.complete(s); StorageManager.save(); App.render();
+    }); return false;
+  }
+});
+const importBackup = file => {
+  if (!file) return;
+  if (file.size > 4e6) return NotificationManager.toast('الملف كبير جدًا', 'err');
+  file.text().then(text => {
+    const db = StorageManager.validateImport(text);
+    Modal.confirm('سيُستبدل كل ما في المتصفح بمحتوى النسخة (' + toArNum(Object.keys(db.students).length) + ' طلاب). تُحفظ نقطة استعادة قبل ذلك.', async () => {
+      try { await StorageManager.replace(db); NotificationManager.toast('تم الاستيراد', 'ok'); App.boot(); }
+      catch (e) { NotificationManager.toast('تعذر الاستيراد: التخزين ممتلئ', 'err'); }
+    });
+  }).catch(e => NotificationManager.toast('ملف غير صالح: ' + e.message, 'err'));
+};
+
+/* ═════════ TeacherManager ═════════ (الرمز المحلي ليس حماية حقيقية) */
+const DIFF = { easy: ['سهل', [1]], medium: ['متوسط', [2, 3]], hard: ['صعب', [4]] };
+const hashPin = p => { let h = 5381; for (const c of p) h = (h * 33 + c.charCodeAt(0)) >>> 0; return 'h' + h.toString(36); };
+const TeacherManager = {
+  unlocked: false, tab: 'students', key: 'w1d0', report: '',
+  bank(diff) {
+    const qs = DIFF[diff][1].flatMap(w => [0, 1, 2, 3, 4].flatMap(d => ProgressManager.lesson(w, d).qs));
+    return qs.concat(StorageManager.db.content.extra.filter(l => l.difficulty === diff).flatMap(l => l.qs));
+  },
+  allQuestions() {
+    const map = {};
+    [1, 2, 3, 4].forEach(w => [0, 1, 2, 3, 4].forEach(d => ProgressManager.lesson(w, d).qs.forEach(q => { map[q.id] = { p: q.p, skill: d }; })));
+    StorageManager.db.content.extra.forEach(l => l.qs.forEach(q => { map[q.id] = { p: q.p, skill: 4 }; }));
+    return map;
+  },
+  /* الأسئلة بصيغة: السؤال | الإجابة الصحيحة | خيار | خيار */
+  toText: qs => qs.map(q => [q.p, q.opts[q.ans]].concat(q.opts.filter((_, i) => i !== q.ans)).join(' | ')).join('\n'),
+  parseQs(text, old, prefix) {
+    return text.split('\n').filter(l => l.trim()).map(line => {
+      const p = line.split('|').map(x => x.trim()).filter(Boolean);
+      if (p.length < 3) throw new Error('كل سؤال يحتاج: السؤال | الصحيحة | خيار آخر على الأقل');
+      const same = old.find(q => q.p === p[0] && q.opts[q.ans] === p[1]);
+      const opts = shuffle(p.slice(1));
+      return same || { id: uid(prefix), type: 'mcq', p: p[0], opts, ans: opts.indexOf(p[1]), exp: 'الإجابة الصحيحة: ' + p[1] };
+    });
+  },
+  sortText: s => s ? s.buckets.map(b => b.l + ': ' + s.items.filter(i => i.b === b.id).map(i => i.w).join('، ')).join('\n') : '',
+  parseSort(text) {
+    const lines = text.split('\n').filter(l => l.trim());
+    if (!lines.length) return null;
+    const buckets = [], items = [];
+    lines.forEach((l, n) => {
+      const [name, words] = l.split(':');
+      if (!words) throw new Error('صيغة السلة: الاسم: كلمة، كلمة');
+      buckets.push({ id: 'b' + n, l: name.trim() });
+      words.split(/[،,]/).map(w => w.trim()).filter(Boolean).forEach(w => { if (!items.some(i => i.w === w)) items.push({ w, b: 'b' + n }); });
+    });
+    return { title: 'صَنِّفُوا الكَلِمَاتِ:', buckets, items };
+  },
+  saveLesson(f) {
+    const c = StorageManager.db.content, key = this.key, m = /^w([1-4])d([0-4])$/.exec(key);
+    const extra = c.extra.find(l => l.id === key);
+    const old = m ? ProgressManager.lesson(+m[1], +m[2]).qs : extra ? extra.qs : [];
+    const data = { title: f.title.value.trim(), lessonText: f.lessonText.value.trim(), qs: this.parseQs(f.qs.value, old, 't') };
+    if (!data.title || !data.qs.length) throw new Error('العنوان وسؤال واحد على الأقل مطلوبان');
+    if (m) {
+      Object.assign(data, { goal: f.goal.value.trim(), time: f.time.value.trim() });
+      const sort = this.parseSort(f.sort.value);
+      if (f.sort.value.trim() !== this.sortText(ProgressManager.lesson(+m[1], +m[2]).sort)) data.sort = sort;
+      else if (c.overrides[key] && 'sort' in c.overrides[key]) data.sort = c.overrides[key].sort;
+      c.overrides[key] = data;
+    } else if (extra) Object.assign(extra, data, { difficulty: f.difficulty.value });
+    else { const l = Object.assign({ id: uid('x'), difficulty: f.difficulty.value }, data); c.extra.push(l); this.key = l.id; }
+    StorageManager.save();
+  }
+};
+const field = (label, name, value, extra) => '<label class="login-label">' + label + '</label><input class="login-input" name="' + name + '" value="' + esc(value) + '" ' + (extra || '') + '>';
+const area = (label, name, value) => '<label class="login-label">' + label + '</label><textarea class="login-input area" name="' + name + '">' + esc(value) + '</textarea>';
+const options = (list, sel) => list.map(o => '<option value="' + esc(o[0]) + '"' + (o[0] === sel ? ' selected' : '') + '>' + esc(o[1]) + '</option>').join('');
+
+const TeacherTabs = {
+  students() {
+    return '<section class="card"><form data-form="addStudent" class="row">' + '<input class="login-input" name="name" placeholder="اسم الطالب" maxlength="32" required><select class="login-input" name="grade">' + options([['', 'الصف']].concat(GRADES.map(g => [g, g])), '') + '</select><button class="btn-teal">إضافة طالب</button></form></section>' +
+      '<section class="card scroll"><table class="data"><thead><tr><th>الاسم</th><th>الصف</th><th>الدروس</th><th>النقاط</th><th>النجوم</th><th>الأوسمة</th><th>التقدم</th><th>المستوى</th><th>فتح حتى أسبوع</th><th>إجراءات</th></tr></thead><tbody>' +
+      StudentManager.list().map(s => '<tr><td>' + esc(s.avatar + ' ' + s.name) + '</td><td>' + esc(s.grade) + '</td><td>' + toArNum(ProgressManager.total(s)) + '</td><td>' + toArNum(s.points) + '</td><td>' + toArNum(s.stars) + '</td><td>' + toArNum(s.badges.length) + '</td><td>' + toArNum(ProgressManager.pct(s)) + '٪</td><td>' + GamificationManager.level(s.points).name + '</td><td><select data-input="unlock" data-id="' + s.id + '">' + options([1, 2, 3, 4].map(w => [String(w), toArNum(w)]), String(s.unlockOverride)) + '</select></td><td class="row"><button type="button" class="small-reset-btn" data-action="editStudent" data-id="' + s.id + '">تعديل</button><button type="button" class="small-reset-btn" data-action="delStudent" data-id="' + s.id + '">حذف</button></td></tr>').join('') + '</tbody></table></section>';
+  },
+  content() {
+    const c = StorageManager.db.content, key = TeacherManager.key, m = /^w([1-4])d([0-4])$/.exec(key);
+    const list = [1, 2, 3, 4].flatMap(w => [0, 1, 2, 3, 4].map(d => ['w' + w + 'd' + d, WEEK_META[w].label + ' - ' + DAY_META[d].name + (c.hidden['w' + w + 'd' + d] ? ' (مخفي)' : '')])).concat(c.extra.map(l => [l.id, 'إضافي: ' + l.title]), [['new', '+ درس جديد']]);
+    const l = m ? ProgressManager.lesson(+m[1], +m[2]) : c.extra.find(x => x.id === key) || { title: '', lessonText: '', qs: [], difficulty: 'easy' };
+    const ov = c.overrides[key] || {};
+    return '<section class="card"><select class="login-input" data-input="lessonKey">' + options(list, key) + '</select><form data-form="lesson">' + field('عنوان الدرس', 'title', l.title, 'required') +
+      (m ? field('الهدف', 'goal', l.goal) + field('الوقت', 'time', l.time) : '<label class="login-label">الصعوبة</label><select class="login-input" name="difficulty">' + options(Object.entries(DIFF).map(([k, v]) => [k, v[0]]), l.difficulty) + '</select>') +
+      area(m ? 'نص الشرح (اتركوه فارغًا للإبقاء على الشرح الأصلي)' : 'نص الشرح', 'lessonText', m ? ov.lessonText || '' : l.lessonText) + area('الأسئلة، سطر لكل سؤال: السؤال | الإجابة الصحيحة | خيار | خيار', 'qs', TeacherManager.toText(l.qs)) +
+      (m ? area('نشاط التصنيف، سطر لكل سلة: اسم السلة: كلمة، كلمة (فارغ = بلا نشاط)', 'sort', TeacherManager.sortText(l.sort)) : '') +
+      '<div class="row"><button class="btn-teal">حفظ الدرس</button>' + (m ? '<button type="button" class="btn-neutral" data-action="hideLesson">' + (c.hidden[key] ? 'إظهار الدرس' : 'حذف (إخفاء) الدرس') + '</button>' + (c.overrides[key] ? '<button type="button" class="btn-neutral" data-action="revertLesson">استعادة الأصلي</button>' : '') : key !== 'new' ? '<button type="button" class="btn-danger" data-action="delLesson">حذف الدرس</button>' : '') + '</div></form></section>';
+  },
+  tests() {
+    const tests = StorageManager.db.tests;
+    return '<section class="card"><h3>إنشاء اختبار</h3><form data-form="test">' + field('اسم الاختبار', 'title', '', 'required maxlength="60"') + field('عدد الأسئلة', 'count', 10, 'type="number" min="1" max="30" required') + field('الدرجة النهائية', 'mark', 20, 'type="number" min="1" max="100" required') + '<label class="login-label">الصعوبة</label><select class="login-input" name="difficulty">' + options(Object.entries(DIFF).map(([k, v]) => [k, v[0]]), 'easy') + '</select><button class="btn-teal">إنشاء</button></form></section>' +
+      tests.map(t => '<section class="card"><div class="q-meta"><h3>' + esc(t.title) + '</h3><button type="button" class="small-reset-btn" data-action="delTest" data-id="' + t.id + '">حذف</button></div><p class="muted">' + toArNum(t.qs.length) + ' سؤال • من ' + toArNum(t.mark) + '</p>' + (StudentManager.list().flatMap(s => s.results.filter(r => r.ref === t.id).map(r => '<p>' + esc(s.name) + ': <b>' + toArNum(r.score) + ' / ' + toArNum(r.max) + '</b> (' + arDate(r.date) + ')</p>')).join('') || '<p class="muted">لا نتائج بعد.</p>') + '</section>').join('');
+  },
+  reports() {
+    return '<section class="card"><h3>تقارير الطلاب</h3>' + (StudentManager.list().map(s => '<div class="q-meta"><span>' + esc(s.name) + '</span><span class="row"><button type="button" class="small-reset-btn" data-action="report" data-id="' + s.id + '" data-days="7">طباعة أسبوعي</button><button type="button" class="small-reset-btn" data-action="report" data-id="' + s.id + '" data-days="30">طباعة شهري</button></span></div>').join('') || '<p class="muted">لا يوجد طلاب.</p>') + '<div class="row"><button type="button" class="btn-teal" data-action="exportCsv">تصدير CSV</button><button type="button" class="btn-neutral" data-action="exportJson">تصدير JSON</button></div></section>';
+  },
+  errors() {
+    const map = TeacherManager.allQuestions(), agg = {};
+    StudentManager.list().forEach(s => Object.entries(s.stats).forEach(([id, t]) => { if (!map[id]) return; const a = agg[id] || (agg[id] = { r: 0, w: 0, who: new Set() }); a.r += t.r; a.w += t.w; if (t.w) a.who.add(s.name); }));
+    const worst = Object.entries(agg).filter(([, a]) => a.w).sort((a, b) => b[1].w - a[1].w).slice(0, 10);
+    const skills = DAY_META.slice(0, 5).map((d, i) => { const l = Object.entries(agg).filter(([id]) => map[id].skill === i); const r = l.reduce((n, [, a]) => n + a.r, 0), w = l.reduce((n, [, a]) => n + a.w, 0); return { name: d.short, pct: r + w ? Math.round(w / (r + w) * 100) : null }; });
+    const weak = skills.filter(s => s.pct >= 30);
+    return '<section class="card"><h3>نسبة الخطأ حسب المهارة (أسئلة الدروس)</h3>' + skills.map(s => '<p>' + s.name + ': <b>' + (s.pct === null ? 'لا بيانات' : toArNum(s.pct) + '٪') + '</b></p>').join('') + (weak.length ? '<div class="tip-box">اقتراح: خصصوا تدريبًا إضافيًا في ' + weak.map(s => s.name).join('، ') + '، واستخدموا «مختبر الإملاء» وألعاب المحقق اللغوي.</div>' : '') + '</section><section class="card"><h3>أكثر الأسئلة خطأً</h3>' + (worst.map(([id, a]) => '<div class="q-card"><b>' + esc(map[id].p) + '</b><p>أخطاء: ' + toArNum(a.w) + ' • صحيحة: ' + toArNum(a.r) + ' • الطلاب: ' + esc([...a.who].join('، ')) + '</p></div>').join('') || '<p class="muted">لا أخطاء مسجلة بعد.</p>') + '</section>';
+  }
+};
+Views.teacher = () => {
+  const t = TeacherManager, pin = StorageManager.db.teacher.pin;
+  if (!t.unlocked) return '<h2 class="page-title">لوحة المعلمة</h2><section class="card"><p class="tip-box">هذا رمز محلي لمنع الدخول العارض فقط، وليس نظام حماية حقيقيًا.</p><form data-form="pin" class="row"><input class="login-input" type="password" name="pin" minlength="4" placeholder="' + (pin ? 'رمز المعلمة' : 'أنشئوا رمزًا (٤ خانات على الأقل)') + '" required><button class="btn-teal">دخول</button></form>' + (pin ? '<button type="button" class="small-reset-btn" data-action="forgotPin">نسيت الرمز</button>' : '') + '</section>';
+  const tabs = [['students', 'الطلاب والأداء'], ['content', 'المحتوى'], ['tests', 'الاختبارات'], ['reports', 'التقارير'], ['errors', 'تحليل الأخطاء']];
+  return '<h2 class="page-title">لوحة المعلمة</h2><div class="row">' + tabs.map(x => '<button type="button" class="fill-btn ' + (t.tab === x[0] ? 'correct' : '') + '" data-action="tTab" data-t="' + x[0] + '">' + x[1] + '</button>').join('') + '<button type="button" class="small-reset-btn" data-action="tLock">خروج المعلمة</button></div>' + TeacherTabs[t.tab]();
+};
+
+/* ═════════ اختبارات الطالب ═════════ */
+const TestRunner = { id: null, answers: {} };
+Views.tests = s => {
+  const test = StorageManager.db.tests.find(t => t.id === TestRunner.id);
+  if (test) return '<h2 class="page-title">' + esc(test.title) + '</h2><form data-form="submitTest">' + test.qs.map((q, i) => '<fieldset class="q-card"><legend class="q-prompt">' + toArNum(i + 1) + '. ' + esc(q.p) + '</legend>' + q.opts.map((o, j) => '<label class="radio"><input type="radio" name="' + esc(q.id) + '" value="' + j + '" required> ' + esc(o) + '</label>').join('') + '</fieldset>').join('') + '<button class="btn-teal">تسليم الاختبار</button></form>';
+  return '<h2 class="page-title">اختباراتي</h2>' + (StorageManager.db.tests.map(t => { const r = s.results.find(x => x.ref === t.id); return '<section class="card q-meta"><div><h3>' + esc(t.title) + '</h3><span class="muted">' + toArNum(t.qs.length) + ' سؤال</span></div>' + (r ? '<b>' + toArNum(r.score) + ' / ' + toArNum(r.max) + '</b>' : '<button type="button" class="btn-teal" data-action="takeTest" data-id="' + t.id + '">ابدأ</button>') + '</section>'; }).join('') || '<section class="card"><p class="muted">لم تنشئ المعلمة اختبارات بعد.</p></section>');
+};
+const submitTest = f => {
+  const s = StudentManager.current(), t = StorageManager.db.tests.find(x => x.id === TestRunner.id);
+  if (!t || s.results.some(r => r.ref === t.id)) return;
+  let right = 0;
+  t.qs.forEach(q => { const ok = +f.elements[q.id].value === q.ans; if (ok) right++; QuizManager.track(s, q.id, ok); });
+  const score = Math.round(right / t.qs.length * t.mark * 10) / 10;
+  s.results.push({ type: 'test', ref: t.id, title: t.title, score, max: t.mark, date: dateKey() });
+  GamificationManager.award('test:' + t.id, right * 3, 1, 'تم تسليم الاختبار');
+  TestRunner.id = null; StorageManager.save();
+  Modal.open('<h3>نتيجتكم</h3><div class="score-big">' + toArNum(score + ' / ' + t.mark) + '</div><div class="modal-actions"><button type="button" class="btn-teal" data-action="modalClose">حسنًا</button></div>');
+};
+Object.assign(Actions, {
+  takeTest(el) { TestRunner.id = el.dataset.id; },
+  tTab(el) { TeacherManager.tab = el.dataset.t; },
+  tLock() { TeacherManager.unlocked = false; if (!StorageManager.db.session) { LoginGate.show(); return false; } },
+  forgotPin() { Modal.confirm('إعادة تعيين رمز المعلمة؟ لا تُحذف أي بيانات.', () => { StorageManager.db.teacher.pin = ''; StorageManager.save(); App.render(); }); return false; },
+  editStudent(el) {
+    const s = StorageManager.db.students[el.dataset.id];
+    Modal.open('<h3>تعديل الطالب</h3><form data-form="editStudent" data-id="' + s.id + '">' + field('الاسم', 'name', s.name, 'required maxlength="32"') + '<label class="login-label">الصف</label><select class="login-input" name="grade">' + options([['', '—']].concat(GRADES.map(g => [g, g])), s.grade) + '</select><div class="modal-actions"><button class="btn-teal">حفظ</button><button type="button" class="btn-neutral" data-action="modalClose">إلغاء</button></div></form>'); return false;
+  },
+  delStudent(el) {
+    const s = StorageManager.db.students[el.dataset.id];
+    Modal.confirm('حذف الطالب «' + s.name + '» وكل تقدمه نهائيًا؟', () => { StudentManager.remove(s.id); App.render(); }, 'حذف'); return false;
+  },
+  hideLesson() { const h = StorageManager.db.content.hidden, k = TeacherManager.key; h[k] ? delete h[k] : h[k] = true; StorageManager.save(); },
+  revertLesson() { Modal.confirm('استعادة الدرس الأصلي وحذف تعديلاتكم عليه؟', () => { delete StorageManager.db.content.overrides[TeacherManager.key]; StorageManager.save(); App.render(); }); return false; },
+  delLesson() { Modal.confirm('حذف هذا الدرس نهائيًا؟', () => { const c = StorageManager.db.content; c.extra = c.extra.filter(l => l.id !== TeacherManager.key); TeacherManager.key = 'w1d0'; StorageManager.save(); App.render(); }, 'حذف'); return false; },
+  delTest(el) { const id = el.dataset.id; Modal.confirm('حذف الاختبار؟ تبقى النتائج في ملفات الطلاب.', () => { StorageManager.db.tests = StorageManager.db.tests.filter(t => t.id !== id); StorageManager.save(); App.render(); }, 'حذف'); return false; },
+  report(el) { ReportsManager.print(ReportsManager.student(StorageManager.db.students[el.dataset.id], +el.dataset.days)); return false; },
+  exportCsv() { ReportsManager.download('nadi-aldad-students-' + dateKey() + '.csv', ReportsManager.csv(), 'text/csv;charset=utf-8'); return false; }
+});
+const Forms = {
+  pin(f) {
+    const t = StorageManager.db.teacher, h = hashPin(f.pin.value);
+    if (!t.pin) { t.pin = h; StorageManager.save(); }
+    if (t.pin !== h) return NotificationManager.toast('الرمز غير صحيح', 'err');
+    TeacherManager.unlocked = true;
+  },
+  addStudent(f) {
+    const name = f.elements.name.value.trim();
+    if (!name || StudentManager.findByName(name)) return NotificationManager.toast('الاسم فارغ أو موجود', 'err');
+    StudentManager.create(name, f.grade.value); StorageManager.save();
+  },
+  editStudent(f) {
+    const s = StorageManager.db.students[f.dataset.id], name = f.elements.name.value.trim(), other = StudentManager.findByName(name);
+    if (!name || (other && other !== s)) return NotificationManager.toast('الاسم فارغ أو موجود', 'err');
+    s.name = name; s.grade = f.grade.value; Modal.close(); StorageManager.save();
+  },
+  lesson(f) { try { TeacherManager.saveLesson(f.elements); NotificationManager.toast('حُفظ الدرس', 'ok'); } catch (e) { NotificationManager.toast(e.message, 'err'); return false; } },
+  test(f) {
+    const e = f.elements, diff = e.difficulty.value, bank = shuffle(TeacherManager.bank(diff)), count = Math.min(+e.count.value, bank.length);
+    StorageManager.db.tests.push({ id: uid('e'), title: e.title.value.trim(), difficulty: diff, mark: +e.mark.value, qs: bank.slice(0, count) });
+    StorageManager.save();
+    NotificationManager.toast('أُنشئ الاختبار بعدد ' + toArNum(count) + ' سؤال', 'ok');
+  },
+  submitTest(f) { submitTest(f); },
+  game(f) { GamesManager.answer(f.v.value); },
+  challenge(f) { Challenges.submit(f.v.value); },
+  ai(f) { AIHelper.ask(f.v.value.trim()).then(() => App.render()); return false; }
+};
+
+/* ═════════ App: التنقل والأحداث ═════════ */
+const NAV = [['dashboard', '🏠', 'لوحتي'], ['lessons', '📖', 'الدروس'], ['calendar', '🗓️', 'التقويم'], ['challenges', '🔥', 'تحدي اليوم'], ['games', '🎮', 'ألعاب نادي الضاد'], ['dictionary', '🔎', 'قاموس الضاد'], ['stories', '📚', 'مكتبة القصص'], ['writing', '✍️', 'ركن الكتابة'], ['tests', '📝', 'اختباراتي'], ['achievements', '🏅', 'إنجازاتي'], ['leaderboard', '🏆', 'الترتيب'], ['certificates', '🎓', 'الشهادات'], ['ai', '🤖', 'معلّم الضاد'], ['settings', '⚙️', 'الإعدادات'], ['teacher', '👩‍🏫', 'لوحة المعلمة']];
+
+const App = {
+  view: 'dashboard',
+  go(v) {
+    if (v !== 'games') GamesManager.leave();
+    if (v !== 'teacher') TeacherManager.unlocked = false;
+    TestRunner.id = null; Challenges.cur = null;
+    this.view = v;
+    document.body.classList.remove('menu-open');
+    this.render();
+    scrollTo(0, 0);
+  },
+  render() {
+    const s = StudentManager.current(), db = StorageManager.db;
+    if (this.view !== 'teacher' && (!s || !db.session)) return;
+    $('#sidebar').innerHTML = NAV.map(n => '<button type="button" class="nav-btn ' + (n[0] === this.view ? 'active' : '') + '" data-action="nav" data-v="' + n[0] + '"' + (!db.session && n[0] !== 'teacher' ? ' disabled' : '') + '><span>' + n[1] + '</span>' + n[2] + '</button>').join('');
+    const unread = s ? s.notes.filter(n => !n.r).length : 0;
+    $('#who').textContent = s && db.session ? s.avatar + ' ' + s.name + ' • ' + toArNum(s.points) + ' XP' : 'وضع المعلمة';
+    $('#bell').textContent = '🔔' + (unread ? ' ' + toArNum(unread) : '');
+    $('#themeBtn').textContent = db.theme === 'dark' ? '☀️' : '🌙';
+    $('#soundBtn').textContent = db.sound ? '🔊' : '🔇';
+    const n = new Date();
+    $$('.js-copyright-year').forEach(el => { el.textContent = toArNum(n.getFullYear()); });
+    $('#liveDateText').textContent = DAY_META[n.getDay()].name + ' ' + toArNum(n.getDate()) + ' ' + MONTHS[n.getMonth()];
+    const main = $('#main');
+    main.innerHTML = Views[this.view](s);
+    if (this.view === 'writing') Writing.updateCount();
+    const chat = $('#chat'); if (chat) chat.scrollTop = chat.scrollHeight;
+  },
+  async boot() {
+    const notice = await StorageManager.load();
+    ThemeManager.apply();
+    Modal.close();
+    TeacherManager.unlocked = false; GamesManager.leave();
+    $('#gradeInput').innerHTML = options([['', 'اختاروا الصف']].concat(GRADES.map(g => [g, g])), '');
+    if (StorageManager.db.session && StudentManager.current()) { $('#loginOverlay').classList.add('hidden'); this.go('dashboard'); }
+    else { $('#main').textContent = ''; LoginGate.show(); }
+    $('#loading').classList.add('hidden');
+    if (notice) NotificationManager.toast(notice, 'err');
+  }
+};
+
+Object.assign(Actions, {
+  nav(el) { App.go(el.dataset.v); return false; },
+  menu() { document.body.classList.toggle('menu-open'); return false; },
+  theme() { ThemeManager.toggle(); },
+  sound() { StorageManager.db.sound = !StorageManager.db.sound; StorageManager.save(); NotificationManager.sound('ok'); },
+  logout() { AuthManager.logout(); GamesManager.leave(); AIHelper.log = []; AIHelper.quiz = null; Writing.draft = ''; Writing.report = null; StoryManager.open = null; $('#main').textContent = ''; LoginGate.show(); return false; },
+  bell(el, s) {
+    if (!s) return false;
+    Modal.open('<h3>الإشعارات</h3><div class="notes">' + (s.notes.map(n => '<p>' + esc(n.m) + ' <span class="muted">' + arDate(n.d) + '</span></p>').join('') || '<p class="muted">لا إشعارات.</p>') + '</div><div class="modal-actions"><button type="button" class="btn-teal" data-action="modalClose">إغلاق</button></div>');
+    s.notes.forEach(n => { n.r = true; }); StorageManager.save();
+  }
+});
+
+/* أمر واحد لكل الأزرار؛ الدالة التي تعيد false لا تعيد رسم الصفحة */
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-action]');
+  if (!el || el.disabled) return;
+  const f = Actions[el.dataset.action];
+  if (f && f(el, StudentManager.current()) !== false) App.render();
+});
+document.addEventListener('submit', e => {
+  e.preventDefault();
+  if (e.target.id === 'loginForm') return LoginGate.submit();
+  const f = Forms[e.target.dataset.form];
+  if (f && f(e.target) !== false) App.render();
+});
+document.addEventListener('input', e => {
+  const el = e.target;
+  if (el.id === 'masteryInput') return LoginGate.tiles(el.value);
+  if (el.dataset.input === 'dict') { DictionaryManager.q = el.value; $('#dictResults').innerHTML = DictionaryManager.results(StudentManager.current()); }
+  if (el.dataset.input === 'draft') { Writing.draft = el.value; Writing.updateCount(); }
+});
+document.addEventListener('change', e => {
+  const el = e.target, kind = el.dataset.input;
+  if (kind === 'topic') Writing.topic = el.value;
+  if (kind === 'lessonKey') { TeacherManager.key = el.value; App.render(); }
+  if (kind === 'unlock') { StorageManager.db.students[el.dataset.id].unlockOverride = +el.value; StorageManager.save(); NotificationManager.toast('حُفظ', 'ok'); }
+  if (kind === 'import') { importBackup(el.files[0]); el.value = ''; }
+});
+/* ترتيب الجمل بالسحب والإفلات */
+document.addEventListener('dragstart', e => { const c = e.target.closest && e.target.closest('[data-action="move"]'); if (c) e.dataTransfer.setData('text/plain', c.dataset.from + ':' + c.dataset.k); });
+document.addEventListener('dragover', e => { if (e.target.closest && e.target.closest('[data-zone]')) e.preventDefault(); });
+document.addEventListener('drop', e => {
+  const zone = e.target.closest && e.target.closest('[data-zone]');
+  if (!zone || !GamesManager.cur) return;
+  e.preventDefault();
+  const [from, k] = e.dataTransfer.getData('text/plain').split(':'), g = GamesManager.cur;
+  if (!g[from]) return;
+  const i = g[from].findIndex(x => x.i === +k);
+  if (i < 0) return;
+  const before = e.target.closest('[data-k]');
+  const item = g[from].splice(i, 1)[0], to = g[zone.dataset.zone];
+  const at = before ? to.findIndex(x => x.i === +before.dataset.k) : -1;
+  to.splice(at < 0 ? to.length : at, 0, item);
+  App.render();
+});
+['copy', 'cut', 'contextmenu'].forEach(ev => $('#targetWordCard').addEventListener(ev, e => e.preventDefault()));
+['paste', 'drop'].forEach(ev => $('#masteryInput').addEventListener(ev, e => { e.preventDefault(); LoginGate.fail('اكْتُبُوا الكَلِمَةَ بِأَنْفُسِكُمْ دُونَ نَسْخٍ أَوْ لَصْقٍ!'); }));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { Modal.close(); document.body.classList.remove('menu-open'); } });
+/* لسان آخر غيّر البيانات: نعيد التحميل حتى لا نكتب فوقها */
+addEventListener('storage', e => {
+  if (e.key !== StorageManager.KEY || !e.newValue) return;
+  const db = StorageManager.parse(e.newValue);
+  if (!db) return;
+  StorageManager.db = db; StorageManager.lastRaw = e.newValue;
+  ThemeManager.apply();
+  if (!db.session && App.view !== 'teacher') LoginGate.show(); else App.render();
+});
+App.boot();
+/* تغيّر اليوم والصفحة مفتوحة: نحدّث التاريخ والتحديات */
+let lastDay = dateKey();
+const checkDay = () => { if (dateKey() !== lastDay) { lastDay = dateKey(); QuizManager.day = new Date().getDay(); Challenges.cur = null; App.render(); } };
+setInterval(checkDay, 30000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) checkDay(); });
+
+})();
   </script>
 </body>
 </html>
